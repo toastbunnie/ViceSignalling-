@@ -1,0 +1,22 @@
+﻿Vice Signalling 简体中文补丁
+
+翻译：Toastbunnie/兔司
+
+【安装】
+1. 关闭游戏。解压本压缩包，将整个补丁文件夹放入游戏安装目录，使该文件夹与 Vice Signalling.exe 位于同一级。
+2. 双击补丁文件夹中的 Install.cmd。安装前会检查游戏版本和目标文件；发现不一致的已有文件时会停止并保留原文件。
+3. 启动游戏，在 Settings / 设置的语言选项中选择“简体中文”。可在同一菜单切换回英文等语言，选择会保存。
+
+【启动与 Direct3D 11】（非必须）
+Steam：右键游戏 → 属性 → 通用 → 启动选项，填入 -force-d3d11，之后从 Steam 启动。
+也可双击游戏目录中的 Start Vice Signalling DX11.cmd。建议保持 Steam 已运行。
+该选项针对测试中出现的 Direct3D 12 设备异常；运行稳定性还取决于电脑和显卡驱动。
+
+【卸载】
+关闭游戏，双击本补丁文件夹中的 Uninstall.cmd。工具根据安装记录删除本次安装且未被修改的文件，其他文件与已修改文件会保留。需要时，在 Steam 启动选项中移除 -force-d3d11。
+如已安装其他 BepInEx、翻译器或汉化补丁，请先检查兼容性。安装器遇到不同的同名文件会停止，不覆盖已有文件。
+
+【内容与兼容性】
+面向 Windows 64 位 Mono 版 Vice Signalling；只接受测试版本的游戏程序集。剧情对白使用编号及原文共同匹配，界面使用离线固定译文，翻译覆盖已提取的剧情、本地化表及已发现界面文本；图片文字、动态拼接或尚未捕获的文本可能保留原文。
+补丁包含 BepInEx 5.4.23.4、XUnity.AutoTranslator 5.6.3.1、Unity Doorstop 和相关依赖。相应许可证及 XUnity 使用说明在 licenses 文件夹中。
+组件来源：https://github.com/BepInEx/BepInEx 、https://github.com/bbepis/XUnity.AutoTranslator 、https://github.com/NeighTools/UnityDoorstop 、https://github.com/BepInEx/HarmonyX 、https://github.com/MonoMod/MonoMod 、https://github.com/jbevain/cecil 。字体许可证随包提供。
