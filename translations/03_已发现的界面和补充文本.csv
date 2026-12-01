@@ -1,0 +1,113 @@
+﻿编号,原文,中文译文
+UI-0001,Start game,开始游戏
+UI-0002,New game,新游戏
+UI-0003,English (en),简体中文 (zh-CN)
+UI-0004,Reset tutorial,重置教程
+UI-0005,Credits,制作人员
+UI-0006,Localization,本地化
+UI-0007,"Ah! You have an existing autosave, I see. Do you want to continue or shall we start the game anew?",啊！看来你有一份现成的自动存档。你打算继续先前的进度，还是重新开始一局？
+UI-0008,Continue,继续游戏
+UI-0009,"Arabic – Locavera
+
+","阿拉伯语 – Locavera
+
+"
+UI-0010,Settings,设置
+UI-0011,Memento H team,Memento H 团队
+UI-0012,Close,关闭
+UI-0013,"murlocslasher
+Ivan ""Dogshroom"" Abramov
+Luka420
+Sergey Ermokhin
+Victoria-Mylene ""Muraena"" Popkova
+Yaroslav ""pt."" Mikhailov
+Olga Melnikova
+","murlocslasher
+Ivan ""Dogshroom"" Abramov
+Luka420
+Sergey Ermokhin
+Victoria-Mylene ""Muraena"" Popkova
+Yaroslav ""pt."" Mikhailov
+Olga Melnikova
+"
+UI-0014,SFX Volume,音效音量
+UI-0015,Film grain,胶片颗粒
+UI-0016,Fullscreen,全屏显示
+UI-0017,Music Volume,音乐音量
+UI-0018,Change language,切换语言
+UI-0019,Show tutorial,显示教程
+UI-0020,Language,语言
+UI-0021,"<i>And it would be nice to <b>pause</b> the conversation and take a moment to think… Or <b>rewind</b> and listen again. And if it gets boring, <b>speed the whole thing up</b>. There would even be a hotkey! ‘Space’ to pause… ‘Tab’ to speed up… Ahhh… That would have been so convenient.</i>",<i>要是能把对话<b>暂停</b>下来，好让我花点时间仔细思忖……又或是<b>倒回</b>去重新听一遍，那该多好。倘若听腻了，还能<b>把整段对话快进</b>。甚至还有快捷键呢！按“空格键”暂停……按“Tab 键”加速……啊啊……若真有这等本事，该有多方便啊。</i>
+UI-0022,<i>Ah! They started signalling. I heard Stulti et Avari’s messages may include <b>up to three signals</b>. That’s… so many potential combinations!</i>,<i>啊！他们开始打暗号了。听说“愚昧与贪婪之徒”的一条讯息里最多可以包含<b>三个暗号</b>。那可真是……有数不清的组合方式啊！</i>
+UI-0023,Commence the Secret Mission,开始秘密任务
+UI-0024,"<noparse></noparse>As concerned citizens, we—Stulti et Avari— must stay vigilant and attune ourselves to the opinions of the public.",<noparse></noparse>身为心系国事的公民，我们“愚昧与贪婪之徒”理应时刻保持警觉，体察民意动向。
+UI-0025,Reply,回答
+UI-0026,I,I
+UI-0027,"Thank you for playing Vice Signalling!
+
+The story has three different outcomes.
+If you dare witness all of them, Stulti et Avari eagerly await your return…","感谢游玩《Vice Signalling》！
+
+本故事共有三种不同结局。
+倘若您有胆量亲眼见证全部结局，“愚昧与贪婪之徒”正翘首期盼您的归来……"
+UI-0028,<noparse></noparse><i>The other members are here. Unfortunately the masks conceal their faces…</i>,<noparse></noparse><i>其他成员都已经到齐了。只可惜假面遮住了他们的面容……</i>
+UI-0029,Return to Menu,返回主菜单
+UI-0030,Clear,清空
+UI-0031,<i>I wish I had a convenient <b>translation tool</b>. I’d input the signals and instantly have them interpreted into a message. Alas! Such a handy gadget does not exist…</i>,<i>真希望我手头有一件趁手的<b>破译工具</b>。只需把暗号输入进去，便能瞬间将其解读为完整的讯息。唉！世上哪有这么方便的妙物呢……</i>
+UI-0032,<noparse></noparse>DialogTextDialogTextDialogTextDialogTextDialogTextDialogTextDialogTextDialogTextDialogTextDialogTextDialogText,<noparse></noparse>DialogTextDialogTextDialogTextDialogTextDialogTextDialogTextDialogTextDialogTextDialogTextDialogTextDialogText
+UI-0033,brewing conspiracy spells <b>the Emperor’s demise</b>… It is my mission as a loyal servant of the <b>Inquisition</b> to stop the attempt on his life at all costs.,一场暗中酝酿的阴谋正昭示着<b>皇帝陛下的死劫</b>……身为<b>异端审判庭</b>忠心耿耿的仆役，不惜一切代价挫败这场弑君图谋，乃是我的使命。
+UI-0034,<noparse></noparse><i>And their words will no doubt conceal their intentions as well.</i>,<noparse></noparse><i>而他们的言辞，无疑也会将真实意图掩藏起来。</i>
+UI-0035,"Today, with rigorous effort, I have infiltrated the den of the conspiracy—<b>Stulti et Avari</b>—<b>a secret society</b> of the rich and powerful, who play with the fate of the Empire from the shadows.
+
+Alas, I do not know which of the members is the conspirator aiming to eliminate the Emperor… I must <b>identify</b> and <b>swiftly dispose</b> of the vile schemer.
+
+My task, however, is far from simple. Stulti et Avari highly values privacy: not a single soul knows who the members are—even the associates themselves. They <b>do not reveal their faces</b> and <b>never speak their mind clearly</b>. Instead, they use <b>secret signals</b> to communicate their true intentions.
+
+I have to blend in to gain the trust of the conspirator, and when the time is right, I shall strike them down!","今日，历经周密筹谋，我终于潜入了这场阴谋的巢穴——<b>“愚昧与贪婪之徒”</b>——一个由权贵豪富组成的<b>秘密结社</b>，这群人正藏身暗影之中，肆意操弄着帝国的命运。
+
+然而，我并不知道这些成员之中究竟谁才是企图谋害皇帝陛下的逆谋主使……我必须将这卑劣的阴谋家<b>揪出</b>，并<b>迅速除掉</b>。
+
+但我的任务绝非易事。“愚昧与贪婪之徒”对隐秘性极度看重：世上无一人知晓成员的真实身份——就连社中同伙彼此亦不知情。他们<b>从不显露真容</b>，也<b>从不直言心迹</b>。相反，他们依靠<b>秘密暗号</b>来传递内心的真实意图。
+
+我必须混入其中，博取那名逆谋分子的信任；待时机成熟，我便将其一击毙命！"
+UI-0036,<noparse></noparse><i>I must listen carefully and rely on the <b>secret signals</b> they exchange to decipher the real message.</i>,<noparse></noparse><i>我必须洗耳恭听，凭借他们彼此交换的<b>秘密暗号</b>，破译其中的真正讯息。</i>
+UI-0037,<noparse></noparse><i>I have a general grasp on the complex system of signals Stulti et Avari use.</i>,<noparse></noparse><i>我对“愚昧与贪婪之徒”所使用的繁复暗号体系已有了大致的掌握。</i>
+UI-0038,"<noparse></noparse><i><b>Each signal</b> has a <b>separate meaning</b>, but their <b>combination</b> can produce <b>many complex messages</b>.</i>",<noparse></noparse><i><b>每一个暗号</b>都各有其<b>独立含义</b>，但将其<b>组合</b>起来，便能衍生出<b>诸多复杂的讯息</b>。</i>
+UI-0039,<noparse></noparse><i>Oh! The conclave has commenced…</i>,<noparse></noparse><i>噢！秘密集议开始了……</i>
+UI-0040,"<noparse></noparse>Let us commence the meeting, my fellow Stulti et Avari!",<noparse></noparse>诸位“愚昧与贪婪之徒”的同道，让我们开始集议吧！
+UI-0041,Speed up,加速
+UI-0042,Pause,暂停
+UI-0043,<noparse></noparse>The greetings are in order. For today we welcome a new member!,<noparse></noparse>理当先致问候。因为今日我们迎来了一位新成员！
+UI-0044,Rewind,倒回
+UI-0045,II,II
+UI-0046,III,III
+UI-0047,"<noparse></noparse>He is quite a handsome fellow, don’t you agree?",<noparse></noparse>这位先生可真是英俊不凡，你们说是不是？
+UI-0048,<noparse></noparse>Hee-hee…,<noparse></noparse>嘻嘻……
+UI-0049,<noparse></noparse>Ha-ha-ha! How can you tell with the mask on?,<noparse></noparse>哈哈哈！戴着假面，这也能瞧得出来？
+UI-0050,<noparse></noparse>Wo-ho-ho! No mask may conceal the truth from my judgement.,<noparse></noparse>喔呵呵！任何假面都休想瞒过我的慧眼。
+UI-0051,<noparse></noparse>A lady can tell if a man is handsome or not at a single glance.,<noparse></noparse>男人俊是不俊，淑女只需一眼便知。
+UI-0052,"<noparse></noparse>Just like I can tell at a single glance that you, my fellow Stultus, are a joyless bore!",<noparse></noparse>就像我只需一眼便知，我亲爱的愚人同道，你是个毫无情趣的闷葫芦！
+UI-0053,<noparse></noparse>Wo-ho-ho!,<noparse></noparse>喔呵呵！
+UI-0054,<noparse></noparse>Ee-hee-hee!,<noparse></noparse>咿嘻嘻！
+UI-0055,<noparse></noparse>Ha-ha-ha!,<noparse></noparse>哈哈哈！
+UI-0056,"<noparse></noparse>Well-well, let us not stall any further! How about a quick introduction?",<noparse></noparse>好啦好啦，咱们也别再耽搁了！不如先简单作个自我介绍？
+UI-0057,<noparse></noparse>I am <color=#0a3c52>Stultus Arrogans</color>. The lover of all things grand and gracious.,<noparse></noparse>本人乃<color=#0a3c52>狂妄愚人</color>。钟情于一切宏伟与风雅之物。
+UI-0058,<noparse></noparse>I am <color=#ba2c7e>Stultus Frivolus</color>. The lover of all things lavish and lustful.,<noparse></noparse>本人乃<color=#ba2c7e>轻佻愚人</color>。钟情于一切奢靡与风月之物。
+UI-0059,<noparse></noparse>I am <color=#39a5a8>Stultus Сapriciosus</color>. The lover of all things satirical and serendipitous.,<noparse></noparse>本人乃<color=#39a5a8>怪诞愚人</color>。钟情于一切戏谑与机巧之物。
+UI-0060,"<noparse></noparse>What about you, newcomer? Go on! Introduce yourself!",<noparse></noparse>你呢，新来的？来吧！介绍一下你自己！
+UI-0061,<noparse></noparse><i>Oh no! They’re asking questions now… I-I must swiftly make something up!</i>,<noparse></noparse><i>糟了！他们开始发问了……我、我得赶紧现编一套说辞！</i>
+UI-0062,"<noparse></noparse><i>I need to behave in an inconspicuous manner, so the other members let their guard down. I’ll use <b>secret signals</b> too—so I don’t look suspicious!</i>",<noparse></noparse><i>我必须表现得不露声色，好让其他成员放松戒备。我还要一并打出<b>秘密暗号</b>——免得惹人起疑！</i>
+UI-0063,<noparse></noparse><i>These signals can either <b>reinforce</b> the meaning of the message…</i>,<noparse></noparse><i>这些暗号既可以<b>强化</b>话语的本意……</i>
+UI-0064,I agree with this.,我赞同此事。
+UI-0065,"<noparse></noparse>Pleased to make an acquaintance, fellow Stulti! It is an honor to be present in the company of such esteemed members of high society.",<noparse></noparse>幸会，诸位愚人同道！能与上流社会如此尊贵的诸位名流共聚一堂，实乃本人的荣幸。
+UI-0066,<noparse></noparse><i>…<b>change</b> and <b>enrich</b> it…</i>,<noparse></noparse><i>……加以<b>改变</b>与<b>丰富</b>……</i>
+UI-0067,<noparse></noparse><i>…or completely <b>reverse</b> it!</i>,<noparse></noparse><i>……或是将其彻底<b>颠倒</b>！</i>
+UI-0068,"<noparse></noparse>As per tradition of our glorious society, I solemnly swear to always speak the truth and nothing but the truth.",<noparse></noparse>遵照我们光荣结社的传统，我谨庄严宣誓：定当句句吐露真言，绝无半点虚言。
+UI-0069,I disagree with this.,我反对此事。
+UI-0070,<noparse></noparse><i>So far so good! Now I need to introduce myself.</i>,<noparse></noparse><i>目前一切顺利！现在该作自我介绍了。</i>
+UI-0071,"<noparse></noparse><i>I’ll choose a <b>secret signal</b> first, and then improvise the answer accordingly!</i>",<noparse></noparse><i>我得先选定一个<b>秘密暗号</b>，再顺着它临机应变地回答！</i>
+UI-0072,<noparse></noparse>I am Stultus Obsequens. The lover of all things simple and straightforward.,<noparse></noparse>本人乃顺从愚人。钟情于一切简明与率真之物。
+UI-0073,"<noparse></noparse>We welcome you, Stultus Obsequens!",<noparse></noparse>欢迎你的到来，顺从愚人！
+UI-0074,<noparse></noparse>May you find whatever you seek here.,<noparse></noparse>愿你在此得偿所求。
+UI-0075,<noparse></noparse>May you have a pleasant stay.,<noparse></noparse>愿你在此度过一段愉快的时光。
+UI-0076,<noparse></noparse>May you have fun to your heart’s content!,<noparse></noparse>愿你在此尽兴寻欢！

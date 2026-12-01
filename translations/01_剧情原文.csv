@@ -1,0 +1,1020 @@
+﻿编号,节点,行号,原文,中文译文
+line:0e39010,Emperor_text_1,6,NPC:,NPC:
+line:0b25483,Emperor_text_1,7,NPC:,NPC:
+line:0a31c7d,Emperor_text_1,8,NPC:,NPC:
+line:0efdaeb,Emperor_text_1,9,NPC: <shake>Ha-ha-ha</shake>! How can you tell with the mask on?,NPC: <shake>哈哈哈</shake>！戴着假面，这也能瞧得出来？
+line:0bb3d0f,Emperor_text_1,10,NPC:,NPC:
+line:0920996,Emperor_text_1,11,NPC:,NPC:
+line:0411eb1,Emperor_text_1,12,NPC:,NPC:
+line:0067d38,Emperor_text_1,13,NPC: <shake>Ha-ha-ha</shake>!,NPC: <shake>哈哈哈</shake>！
+line:0b16d10,Emperor_text_1,14,"NPC: Well-well, let us not stall any further! How about a quick introduction?",NPC: 好啦好啦，咱们也别再耽搁了！不如先简单作个自我介绍？
+line:03ec6d7,Emperor_text_1,15,NPC: I am <color=#0a3c52><wave>Stultus Arrogans</wave></color>. The lover of all things grand and gracious.,NPC: 本人乃<color=#0a3c52><wave>狂妄愚人</wave></color>。钟情于一切宏伟与风雅之物。
+line:021bb8a,Emperor_text_1,16,NPC:,NPC:
+line:0f54a17,Emperor_text_1,17,NPC:,NPC:
+line:091f4f4,Emperor_text_1,18,"NPC: What about you, newcomer? Go on! Introduce yourself!",NPC: 你呢，新来的？来吧！介绍一下你自己！
+line:096d3af,Twink_text_1,27,"NPC: Let us commence the meeting, my fellow Stulti et Avari!",NPC: 诸位“愚昧与贪婪之徒”的同道，让我们开始集议吧！
+line:01a7246,Twink_text_1,28,NPC: The greetings are in order. For today we welcome a new member!,NPC: 理当先致问候。因为今日我们迎来了一位新成员！
+line:0c5fcd9,Twink_text_1,29,NPC:,NPC:
+line:0e59acd,Twink_text_1,30,NPC: Hee-hee…,NPC: 嘻嘻……
+line:05b38f4,Twink_text_1,31,NPC:,NPC:
+line:03be298,Twink_text_1,32,NPC:,NPC:
+line:03a7cf6,Twink_text_1,33,NPC:,NPC:
+line:0c6d969,Twink_text_1,34,NPC: <shake>Ee-hee-hee</shake>!,NPC: <shake>咿嘻嘻</shake>！
+line:07e89e7,Twink_text_1,35,NPC:,NPC:
+line:07a4a47,Twink_text_1,36,NPC:,NPC:
+line:0208ae3,Twink_text_1,37,NPC: I am <color=#ba2c7e><wave>Stultus Frivolus</wave></color>. The lover of all things lavish and lustful.,NPC: 本人乃<color=#ba2c7e><wave>轻佻愚人</wave></color>。钟情于一切奢靡与风月之物。
+line:03fbb35,Twink_text_1,38,NPC:,NPC:
+line:09f5be9,Twink_text_1,39,NPC:,NPC:
+line:0ec4a4b,Lady_text_1,47,NPC:,NPC:
+line:07b6d6d,Lady_text_1,48,NPC:,NPC:
+line:0bf4693,Lady_text_1,49,"NPC: He is quite a handsome fellow, don’t you agree?",NPC: 这位先生可真是英俊不凡，你们说是不是？
+line:02f14fa,Lady_text_1,50,NPC:,NPC:
+line:09b93c7,Lady_text_1,51,NPC: Wo-ho-ho! No mask may conceal the truth from my judgement.,NPC: 喔呵呵！任何假面都休想瞒过我的慧眼。
+line:0af2a24,Lady_text_1,52,NPC: A lady can tell if a man is handsome or not at a single glance.,NPC: 男人俊是不俊，淑女只需一眼便知。
+line:0e7b076,Lady_text_1,53,"NPC: Just like I can tell at a single glance that you, my fellow Stultus, is a joyless bore!",NPC: 就像我只需一眼便知，我亲爱的愚人同道，你是个毫无情趣的闷葫芦！
+line:0082d5a,Lady_text_1,54,NPC: <shake>Wo-ho-ho</shake>!,NPC: <shake>喔呵呵</shake>！
+line:073c6da,Lady_text_1,55,NPC:,NPC:
+line:0e41f27,Lady_text_1,56,NPC:,NPC:
+line:06e3f59,Lady_text_1,57,NPC:,NPC:
+line:01e5350,Lady_text_1,58,NPC: I am <color=#39a5a8><wave>Stultus Сapriciosus</wave></color>. The lover of all things satirical and serendipitous.,NPC: 本人乃<color=#39a5a8><wave>怪诞愚人</wave></color>。钟情于一切戏谑与机巧之物。
+line:04f0aa0,Lady_text_1,59,NPC:,NPC:
+line:0c309bd,Emperor_reply_1,67,"NPC: We welcome you, <shake>{0}</shake>!",NPC: 欢迎你的到来，<shake>{0}</shake>！
+line:0a1c7e7,Emperor_reply_1,68,NPC: May you find whatever you seek here.,NPC: 愿你在此得偿所求。
+line:0f51b02,Emperor_reply_1,69,NPC:,NPC:
+line:00dfe2c,Emperor_reply_1,70,NPC:,NPC:
+line:025c8a3,Twink_reply_1,81,"NPC: We welcome you, <shake>{0}</shake>!",NPC: 欢迎你的到来，<shake>{0}</shake>！
+line:0bd8bb9,Twink_reply_1,82,NPC:,NPC:
+line:0d962ee,Twink_reply_1,83,NPC: May you have a pleasant stay.,NPC: 愿你在此度过一段愉快的时光。
+line:048c774,Twink_reply_1,84,NPC:,NPC:
+line:096ee2f,Lady_reply_1,94,"NPC: We welcome you, <shake>{0}</shake>!",NPC: 欢迎你的到来，<shake>{0}</shake>！
+line:0028475,Lady_reply_1,95,NPC:,NPC:
+line:0e0b521,Lady_reply_1,96,NPC:,NPC:
+line:0e2119d,Lady_reply_1,97,NPC: May you have fun to your heart’s content!,NPC: 愿你在此尽兴寻欢！
+line:08d0f78,Emperor_text_2,105,NPC:,NPC:
+line:088ca1f,Emperor_text_2,106,NPC:,NPC:
+line:034dc8d,Emperor_text_2,107,NPC:,NPC:
+line:0894455,Emperor_text_2,108,NPC: Tragic…,NPC: 何等不幸……
+line:0650628,Emperor_text_2,109,NPC: …or having to remember the secret password.,NPC: ……又或是非得记住那些秘密暗语。
+line:0380a3b,Emperor_text_2,110,NPC: It’s so inconvenient because you have to remember a separate password for each secret society you belong to.,NPC: 实在太不方便了，每加入一个秘密结社，就得单记一套暗语。
+line:0829199,Emperor_text_2,111,NPC:,NPC:
+line:0b01fb6,Emperor_text_2,112,"NPC: Always use separate passwords, my lady.",NPC: 千万要分别使用不同的暗语，我的夫人。
+line:01be126,Emperor_text_2,113,NPC:,NPC:
+line:0a5bf4b,Emperor_text_2,114,NPC: True… true…,NPC: 倒也是……倒也是……
+line:0c5b144,Emperor_text_2,115,"NPC: And do not mind the masks, {0}. They are but a formality!",NPC: 也别在意这些假面，{0}。不过是走个形式罢了！
+line:04736a5,Emperor_text_2,116,NPC:,NPC:
+line:0825815,Emperor_text_2,117,"NPC: May I use the opportunity to complement your new mask, <color=#39a5a8>Stultus Сapriciosus</color>?",NPC: 容我借此机会赞美一下你的新假面，好吗，<color=#39a5a8>怪诞愚人</color>？
+line:0a33310,Emperor_text_2,118,NPC: It is positively stunning.,NPC: 简直美得令人屏息。
+line:0729165,Emperor_text_2,119,NPC:,NPC:
+line:00d99a1,Emperor_text_2,120,NPC: Such loss…,NPC: 真是一大损失……
+line:089c79a,Emperor_text_2,121,NPC: Well… That mask truly is to die for!,NPC: 唔……看来这副假面当真是美得“要命”啊！
+line:0230cd5,Emperor_text_2,122,NPC: <shake>Ha-ha-ha</shake>!,NPC: <shake>哈哈哈</shake>！
+line:036531e,Emperor_text_2,123,NPC:,NPC:
+line:057bd80,Emperor_text_2,124,NPC:,NPC:
+line:0c7477c,Emperor_text_2,125,NPC: To gain access to our fashion secrets?,NPC: 为了打探我们的时尚秘辛？
+line:00c2e54,Emperor_text_2,126,NPC:,NPC:
+line:078d8db,Emperor_text_2,127,NPC: <shake>Ha-ha-ha</shake>!,NPC: <shake>哈哈哈</shake>！
+line:098b50f,Emperor_text_2,128,"NPC: See, {0}? There are many benefits to being a part of a secret society.",NPC: 瞧见了吧，{0}？加入秘密结社可是大有裨益的。
+line:0d1be66,Emperor_text_2,129,NPC:,NPC:
+line:0708bbb,Twink_text_2,139,"NPC: Yes-yes, welcome to our humble secret society.",NPC: 是极是极，欢迎来到我们这小小的秘密结社。
+line:05481a4,Twink_text_2,140,NPC: The rules might seem quite ridiculous at times…,NPC: 社里的规矩嘛，有时或许显得颇为荒唐……
+line:062ff2a,Twink_text_2,141,NPC: Like… having to rely on secret signals when we are already talking in secret…,NPC: 譬如……明明已经在密谈了，却还非得靠暗号互通心意……
+line:0665846,Twink_text_2,142,NPC:,NPC:
+line:0569475,Twink_text_2,143,NPC: The passwords are so annoying…,NPC: 那些暗语也烦人得很……
+line:0555c1b,Twink_text_2,144,NPC:,NPC:
+line:078e8f8,Twink_text_2,145,NPC:,NPC:
+line:0de9172,Twink_text_2,146,"NPC: Oh no, that’s such a security risk!",NPC: 哎呀，那可太有安全隐患了！
+line:04d035d,Twink_text_2,147,"NPC: That’s just how secret societies are, you know.",NPC: 没办法，秘密结社就是这么回事嘛。
+line:00e844e,Twink_text_2,148,NPC: But thanks to all those security measures we can trust each and every member of Stulti et Avari with our life.,NPC: 但正因为有了这些防范措施，我们才能把性命放心托付给“愚昧与贪婪之徒”的每一位同道。
+line:0266005,Twink_text_2,149,NPC:,NPC:
+line:0b2d3e8,Twink_text_2,150,NPC:,NPC:
+line:07ee905,Twink_text_2,151,NPC:,NPC:
+line:00ec0b1,Twink_text_2,152,"NPC: Mm, yes. Where did you get it?",NPC: 嗯，确实。你从哪儿弄来的？
+line:0ac14eb,Twink_text_2,153,NPC:,NPC:
+line:0ebadc0,Twink_text_2,154,NPC: Oh…,NPC: 噢……
+line:06e339a,Twink_text_2,155,NPC:,NPC:
+line:0332979,Twink_text_2,156,NPC: <shake>Ee-hee-hee</shake>!,NPC: <shake>咿嘻嘻</shake>！
+line:01d4a71,Twink_text_2,157,"NPC: Don’t despair, <color=#39a5a8>Stultus Сapriciosus</color>. I’ll get you in touch with my designer.",NPC: 别灰心，<color=#39a5a8>怪诞愚人</color>。我可以把我的设计师引荐给你。
+line:0dc16a3,Twink_text_2,158,NPC:,NPC:
+line:0ade45d,Twink_text_2,159,NPC:,NPC:
+line:08ba616,Twink_text_2,160,NPC:,NPC:
+line:0829593,Twink_text_2,161,NPC: <shake>Ee-hee-hee</shake>!,NPC: <shake>咿嘻嘻</shake>！
+line:04afa54,Twink_text_2,162,NPC:,NPC:
+line:0cbc94d,Twink_text_2,163,"NPC: Oh, by the way! Why did you want to join, {0}? What is your main objective?",NPC: 噢，对了！{0}，你为何想要入会？你的主要目的是什么？
+line:0beffda,Lady_text_2,171,NPC:,NPC:
+line:073e159,Lady_text_2,172,NPC:,NPC:
+line:0cc3156,Lady_text_2,173,NPC:,NPC:
+line:088f7a1,Lady_text_2,174,NPC: …or having to poison all the attending servants after each conclave.,NPC: ……又或是每次秘密集议过后，都得把伺候的仆役统统毒死。
+line:01aca20,Lady_text_2,175,NPC: Oh I hate that.,NPC: 噢，那桩差事可真叫人讨厌。
+line:080e124,Lady_text_2,176,NPC:,NPC:
+line:00ff144,Lady_text_2,177,NPC: Why not just use one password for all of them?,NPC: 为何不干脆所有结社都用同一个暗语呢？
+line:09c277e,Lady_text_2,178,NPC:,NPC:
+line:0b785ee,Lady_text_2,179,NPC:,NPC:
+line:0f47a6d,Lady_text_2,180,NPC: Absolutely!,NPC: 正是如此！
+line:0e38897,Lady_text_2,181,NPC:,NPC:
+line:01f926f,Lady_text_2,182,NPC: Strictly a fashion choice. One I am very fond of.,NPC: 纯粹是出于时尚品味罢了。而且我个人对此颇为中意。
+line:049c770,Lady_text_2,183,NPC: Wo-ho-ho!,NPC: 喔呵呵！
+line:0c54cb1,Lady_text_2,184,NPC:,NPC:
+line:050632f,Lady_text_2,185,"NPC: Oh, that one famous designer I told you about.",NPC: 噢，就是我跟你们提过的那位名设计师呀。
+line:04cc84c,Lady_text_2,186,NPC: I managed to acquire it right before the poor fellow got executed by the Emperor’s decree.,NPC: 赶在那可怜虫奉皇命被处决前，我好不容易才把这件作品弄到手。
+line:068a532,Lady_text_2,187,NPC:,NPC:
+line:03554b8,Lady_text_2,188,NPC: <shake>Wo-ho-ho</shake>!,NPC: <shake>喔呵呵</shake>！
+line:094aec1,Lady_text_2,189,NPC:,NPC:
+line:04c3160,Lady_text_2,190,"NPC: Why thank you, that’s so generous! This is precisely why I joined Stulti et Avari.",NPC: 哎呀，多谢，你可真大方！我当初正是为了这个才加入“愚昧与贪婪之徒”的。
+line:05ac5b8,Lady_text_2,191,NPC:,NPC:
+line:00ade95,Lady_text_2,192,"NPC: And to flirt with handsome powerful men, of course!",NPC: 当然啦，也是为了和英俊又有权势的男人们打情骂俏！
+line:0144c23,Lady_text_2,193,NPC: <shake>Wo-ho-ho</shake>!,NPC: <shake>喔呵呵</shake>！
+line:08a3e32,Emperor_reply_2,201,"NPC: I see, very insightful.",NPC: 原来如此，颇有见地。
+line:06c0fc0,Emperor_reply_2,202,"NPC: Well, if you don’t mind, we want to ask a few questions.",NPC: 那么，如果你不介意的话，我们想问你几个问题。
+line:05913e1,Emperor_reply_2,203,NPC:,NPC:
+line:0d904da,Twink_reply_2,212,NPC: Much to think about…,NPC: 颇值得玩味……
+line:05b8e69,Twink_reply_2,213,NPC:,NPC:
+line:0bc9e6c,Twink_reply_2,214,"NPC: Yes, we want to know more about you, {0}.",NPC: 是啊，我们想多了解了解你，{0}。
+line:023da09,Lady_reply_2,222,NPC: Indeed.,NPC: 诚然。
+line:0e4e5a4,Lady_reply_2,223,NPC:,NPC:
+line:0d1ec11,Lady_reply_2,224,"NPC: Wo-ho-ho, yes we do!",NPC: 喔呵呵，那是自然！
+line:01804d6,Emperor_text_2_5,231,"NPC: Forgive my curiosity, {0}. But I would like to ask a sensitive question.",NPC: 原谅我的好奇心，{0}。不过我想请教一个有些敏感的问题。
+line:09a8ef8,Emperor_text_2_5,232,NPC: It’s about the most important quality of any man…,NPC: 这关乎任何人最为紧要的一项品格……
+line:097949b,Emperor_text_2_5,233,NPC: His patriotism.,NPC: 那便是爱国之心。
+line:0e17ac2,Emperor_text_2_5,234,"NPC: So tell me, {0}. Are you a patriot of our glorious Empire?",NPC: 告诉我吧，{0}。你是我大帝国的爱国志士吗？
+line:0acb7a1,Twink_text_2_5,243,NPC:,NPC:
+line:05599d0,Twink_text_2_5,244,NPC:,NPC:
+line:032393c,Twink_text_2_5,245,"NPC: Oh, of course!",NPC: 噢，那是自然！
+line:08da32a,Twink_text_2_5,246,NPC:,NPC:
+line:0166ec0,Lady_text_2_5,254,NPC:,NPC:
+line:016ac6a,Lady_text_2_5,255,NPC:,NPC:
+line:0c76316,Lady_text_2_5,256,NPC: Naturally! This is so important!,NPC: 理当如此！这可是头等要事！
+line:01a4644,Lady_text_2_5,257,NPC:,NPC:
+line:0c88c54,Emperor_reply_2_5_1,264,NPC:,NPC:
+line:0cc1b50,Emperor_reply_2_5_1,265,NPC: Ah!,NPC: 啊！
+line:0246c2a,Twink_reply_2_5_1,274,NPC:,NPC:
+line:06ddcc8,Twink_reply_2_5_1,275,NPC: <wave>Hm…</wave>,NPC: <wave>唔……</wave>
+line:0cce742,Lady_reply_2_5_1,283,NPC:,NPC:
+line:08f4e56,Lady_reply_2_5_1,284,NPC: Such an eloquent young man!,NPC: 真是个能言善辩的年轻人！
+line:0453f2a,Emperor_reply_2_5_2,292,NPC:,NPC:
+line:056515e,Emperor_reply_2_5_2,293,NPC: Ah!,NPC: 啊！
+line:0ede6d1,Twink_reply_2_5_2,302,NPC:,NPC:
+line:0fec8f4,Twink_reply_2_5_2,303,NPC: <wave>Hm…</wave>,NPC: <wave>唔……</wave>
+line:0710395,Lady_reply_2_5_2,311,NPC:,NPC:
+line:0b42144,Lady_reply_2_5_2,312,NPC: Such an eloquent young man!,NPC: 真是个能言善辩的年轻人！
+line:05f9535,Emperor_text_2_5_5,321,"NPC: Well said, {0}!",NPC: 说得好，{0}！
+line:041f324,Emperor_text_2_5_5,322,NPC:,NPC:
+line:01ce7e1,Emperor_text_2_5_5,323,"NPC: Of course, the question was a mere formality.",NPC: 当然，这个问题不过是走个过场。
+line:0c1b63e,Emperor_text_2_5_5,324,"NPC: After all, you wouldn’t be here, unless you were a true patriot.",NPC: 毕竟，倘若你不是真正的爱国者，也绝不会坐在这里。
+line:0a7dc4a,Emperor_text_2_5_5,325,NPC:,NPC:
+line:0b462db,Emperor_text_2_5_5,326,NPC:,NPC:
+line:0df8912,Emperor_text_2_5_5,328,"NPC: Well said, {0}!",NPC: 说得好，{0}！
+line:093abe4,Emperor_text_2_5_5,329,NPC:,NPC:
+line:00f94c9,Emperor_text_2_5_5,330,"NPC: Of course, the question was a mere formality.",NPC: 当然，这个问题不过是走个过场。
+line:0119c86,Emperor_text_2_5_5,331,"NPC: After all, you wouldn’t be here, unless you were a true patriot.",NPC: 毕竟，倘若你不是真正的爱国者，也绝不会坐在这里。
+line:0078d98,Emperor_text_2_5_5,332,NPC:,NPC:
+line:0af3877,Emperor_text_2_5_5,333,NPC:,NPC:
+line:02db815,Emperor_text_2_5_5,335,NPC:,NPC:
+line:06ee86d,Emperor_text_2_5_5,336,NPC:,NPC:
+line:0a010ab,Emperor_text_2_5_5,337,"NPC: Ha-ha-ha! Be careful not to scare the newcomer, <color=#ba2c7e>Stultus Frivolus</color>!",NPC: 哈哈哈！当心别把新人吓着了，<color=#ba2c7e>轻佻愚人</color>！
+line:0130b62,Emperor_text_2_5_5,338,NPC:,NPC:
+line:0031b7b,Emperor_text_2_5_5,339,"NPC: Well, who am I to judge, ha-ha-ha!",NPC: 好吧，我哪有资格妄加评判呢，哈哈哈！
+line:0070b97,Emperor_text_2_5_5,340,NPC:,NPC:
+line:035c29f,Twink_text_2_5_5,350,NPC:,NPC:
+line:044194d,Twink_text_2_5_5,351,NPC: Yes-yes.,NPC: 是极，是极。
+line:0437b7e,Twink_text_2_5_5,352,NPC:,NPC:
+line:0fa05df,Twink_text_2_5_5,353,NPC:,NPC:
+line:0c1b1de,Twink_text_2_5_5,354,NPC: Agreed! But this is getting boring…,NPC: 所言极是！不过这话题越来越乏味了……
+line:09ff46f,Twink_text_2_5_5,355,NPC: There are more diverting topics to discuss!,NPC: 还有更有趣的话题可聊呢！
+line:034a7b6,Twink_text_2_5_5,357,NPC:,NPC:
+line:06b2811,Twink_text_2_5_5,358,NPC: Yes-yes.,NPC: 是极，是极。
+line:08ea726,Twink_text_2_5_5,359,NPC:,NPC:
+line:02d5015,Twink_text_2_5_5,360,NPC:,NPC:
+line:0de9adf,Twink_text_2_5_5,361,NPC: Agreed! But this is getting boring…,NPC: 所言极是！不过这话题越来越乏味了……
+line:08e9446,Twink_text_2_5_5,362,NPC: There are more diverting topics to discuss!,NPC: 还有更有趣的话题可聊呢！
+line:0e4053f,Twink_text_2_5_5,364,NPC: Stulti et Avari is—albeit secret—still a society.,NPC: “愚昧与贪婪之徒”虽是秘密结社，却也终归是个交际场。
+line:0193be2,Twink_text_2_5_5,365,NPC: Would you say you’ve come here with an intention to mingle?,NPC: 不知你此番前来，是否也怀着交际寻欢的心思呢？
+line:0298b63,Twink_text_2_5_5,366,"NPC: Oh, please!",NPC: 哎呀，得了吧！
+line:0e37356,Twink_text_2_5_5,367,NPC:,NPC:
+line:081e58c,Twink_text_2_5_5,368,NPC: Ee-hee-hee!,NPC: 咿嘻嘻！
+line:06ac47c,Twink_text_2_5_5,369,"NPC: So… Are you interested in new connections and friendships, {0}?",NPC: 所以……你有兴趣拓展新的人脉与情谊吗，{0}？
+line:038b1ef,Lady_text_2_5_5,378,NPC:,NPC:
+line:07082fe,Lady_text_2_5_5,379,NPC: True patriots are the backbone of the Empire!,NPC: 真正的爱国者乃是帝国的脊梁！
+line:0e5c6e0,Lady_text_2_5_5,380,NPC:,NPC:
+line:0620be5,Lady_text_2_5_5,381,"NPC: Yes, all of us here are true patriots of the Empire.",NPC: 是啊，我们在座的每一个人都是帝国真正的爱国者。
+line:0372358,Lady_text_2_5_5,382,NPC:,NPC:
+line:033b731,Lady_text_2_5_5,383,NPC:,NPC:
+line:00ab17b,Lady_text_2_5_5,385,NPC:,NPC:
+line:0b6efce,Lady_text_2_5_5,386,NPC: True patriots are the backbone of the Empire!,NPC: 真正的爱国者乃是帝国的脊梁！
+line:0c48db7,Lady_text_2_5_5,387,NPC:,NPC:
+line:07533b3,Lady_text_2_5_5,388,"NPC: Yes, all of us here are true patriots of the Empire.",NPC: 是啊，我们在座的每一个人都是帝国真正的爱国者。
+line:04024b2,Lady_text_2_5_5,389,NPC:,NPC:
+line:05dfed4,Lady_text_2_5_5,390,NPC:,NPC:
+line:0ef3dab,Lady_text_2_5_5,392,NPC:,NPC:
+line:03233c8,Lady_text_2_5_5,393,NPC: Ho-ho…,NPC: 呵呵……
+line:05335e2,Lady_text_2_5_5,394,"NPC: No-no, let him speak!",NPC: 不不，让他说下去！
+line:0e6db3a,Lady_text_2_5_5,395,NPC: My female intuition tells me {0} is not so easily scared.,NPC: 我女人的直觉告诉我，{0}可没那么容易被吓倒。
+line:0c90654,Lady_text_2_5_5,396,NPC:,NPC:
+line:02cea47,Lady_text_2_5_5,397,NPC:,NPC:
+line:070a5c5,Emperor_reply_2_5_5_1,404,NPC: <shake>Ha-ha-ha</shake>!,NPC: <shake>哈哈哈</shake>！
+line:0658f56,Emperor_reply_2_5_5_1,405,NPC:,NPC:
+line:0804146,Twink_reply_2_5_5_1,414,NPC: <wave>Oh…</wave>,NPC: <wave>噢……</wave>
+line:07cf372,Twink_reply_2_5_5_1,415,NPC:,NPC:
+line:08d0e87,Lady_reply_2_5_5_1,423,NPC: <shake>Bravo-bravo</shake>!,NPC: <shake>精彩，精彩</shake>！
+line:03cb438,Lady_reply_2_5_5_1,424,NPC:,NPC:
+line:025bbb4,Emperor_reply_2_5_5_2,431,NPC: <shake>Ha-ha-ha</shake>!,NPC: <shake>哈哈哈</shake>！
+line:0b238fc,Emperor_reply_2_5_5_2,432,NPC:,NPC:
+line:0b51105,Twink_reply_2_5_5_2,441,NPC: <wave>Oh…</wave>,NPC: <wave>噢……</wave>
+line:0810082,Twink_reply_2_5_5_2,442,NPC:,NPC:
+line:02d9746,Lady_reply_2_5_5_2,450,NPC: <shake>Bravo-bravo</shake>!,NPC: <shake>精彩，精彩</shake>！
+line:0ee51b6,Lady_reply_2_5_5_2,451,NPC:,NPC:
+line:085ad14,Emperor_reply_2_5_5_5_1,458,NPC:,NPC:
+line:04a44bf,Emperor_reply_2_5_5_5_1,459,NPC: <shake>Ha-ha-ha</shake>!,NPC: <shake>哈哈哈</shake>！
+line:0ed02e1,Twink_reply_2_5_5_5_1,468,NPC:,NPC:
+line:0354c2e,Twink_reply_2_5_5_5_1,469,NPC: Such wit!,NPC: 何等机敏！
+line:0da5972,Lady_reply_2_5_5_5_1,477,NPC:,NPC:
+line:092987d,Lady_reply_2_5_5_5_1,478,NPC: Wo-ho…,NPC: 喔呵……
+line:02144b7,Emperor_reply_2_5_5_5_2,485,NPC:,NPC:
+line:0d3b6ba,Emperor_reply_2_5_5_5_2,486,NPC: Oof…,NPC: 唔……
+line:00cf5f5,Twink_reply_2_5_5_5_2,495,NPC:,NPC:
+line:00fc44d,Twink_reply_2_5_5_5_2,496,NPC: <shake>Ee-hee-hee</shake>!,NPC: <shake>咿嘻嘻</shake>！
+line:0ef5464,Lady_reply_2_5_5_5_2,504,NPC:,NPC:
+line:00ac20f,Lady_reply_2_5_5_5_2,505,NPC: <shake>Ugh</shake>!,NPC: <shake>呃</shake>！
+line:0db66b7,Emperor_text_2_5_5_5,514,NPC:,NPC:
+line:0bf7403,Emperor_text_2_5_5_5,515,"NPC: You got your answer, <color=#ba2c7e>Stultus Frivolus</color>?",NPC: 你得到想要的答案了吗，<color=#ba2c7e>轻佻愚人</color>？
+line:02b035e,Emperor_text_2_5_5_5,516,NPC: Ah…,NPC: 啊……
+line:030a852,Emperor_text_2_5_5_5,517,NPC:,NPC:
+line:03e1269,Emperor_text_2_5_5_5,518,NPC:,NPC:
+line:0ac6717,Emperor_text_2_5_5_5,520,NPC:,NPC:
+line:03b5e63,Emperor_text_2_5_5_5,521,"NPC: You got your answer, <color=#ba2c7e>Stultus Frivolus</color>?",NPC: 你得到想要的答案了吗，<color=#ba2c7e>轻佻愚人</color>？
+line:0fd2a05,Emperor_text_2_5_5_5,522,NPC: Ah…,NPC: 啊……
+line:050358d,Emperor_text_2_5_5_5,523,NPC:,NPC:
+line:0fca11b,Emperor_text_2_5_5_5,524,NPC:,NPC:
+line:072cd90,Emperor_text_2_5_5_5,526,NPC: Indeed. How about we move on to another topic?,NPC: 确实。不如我们换个话题吧？
+line:01c5635,Emperor_text_2_5_5_5,527,NPC:,NPC:
+line:0ea8336,Emperor_text_2_5_5_5,528,NPC: Oh!,NPC: 噢！
+line:0bbbe7d,Emperor_text_2_5_5_5,529,"NPC: The new law that you must give ladies one compliment a day, I assume?",NPC: 我猜，你说的是规定每天必须赞美淑女一句的那条新法令吧？
+line:0e37476,Emperor_text_2_5_5_5,530,"NPC: Such a silly law, I must add! <shake>Ha-ha-ha</shake>!",NPC: 容我多嘴一句，这法令可真够蠢的！<shake>哈哈哈</shake>！
+line:0a912a7,Emperor_text_2_5_5_5,531,NPC:,NPC:
+line:03c5030,Emperor_text_2_5_5_5,532,NPC:,NPC:
+line:084ea5b,Emperor_text_2_5_5_5,533,"NPC: Come on, give her a compliment!",NPC: 来吧，赞美她一句！
+line:07ea62c,Twink_text_2_5_5_5,543,NPC: How positively intriguing!,NPC: 真叫人兴味盎然！
+line:089b0f8,Twink_text_2_5_5_5,544,"NPC: Oh, yes.",NPC: 噢，正是。
+line:0895888,Twink_text_2_5_5_5,545,NPC: I am sure a beautiful friendship might blossom between us.,NPC: 我确信我们之间定能绽放出一段美妙的友谊。
+line:0d63c01,Twink_text_2_5_5_5,546,NPC:,NPC:
+line:0ef869f,Twink_text_2_5_5_5,547,NPC:,NPC:
+line:0f5dff3,Twink_text_2_5_5_5,549,NPC: How positively intriguing!,NPC: 真叫人兴味盎然！
+line:070fbf3,Twink_text_2_5_5_5,550,"NPC: Oh, yes.",NPC: 噢，正是。
+line:0b9f17d,Twink_text_2_5_5_5,551,NPC:,NPC:
+line:057da55,Twink_text_2_5_5_5,552,NPC: Tsk.,NPC: 啧。
+line:0c09d65,Twink_text_2_5_5_5,553,"NPC: Let’s not get ahead of ourselves, <color=#39a5a8>Stultus Сapriciosus</color>.",NPC: 咱们可别操之过急呀，<color=#39a5a8>怪诞愚人</color>。
+line:0c59682,Twink_text_2_5_5_5,555,NPC:,NPC:
+line:0f54f9a,Twink_text_2_5_5_5,556,NPC:,NPC:
+line:01ff451,Twink_text_2_5_5_5,557,NPC: My…,NPC: 哎呀……
+line:060e178,Twink_text_2_5_5_5,558,NPC:,NPC:
+line:0763af1,Twink_text_2_5_5_5,559,NPC:,NPC:
+line:0757f36,Twink_text_2_5_5_5,560,"NPC: Oh, me too!",NPC: 噢，我也是！
+line:0a18cbb,Twink_text_2_5_5_5,561,NPC:,NPC:
+line:0cd9a84,Twink_text_2_5_5_5,562,NPC:,NPC:
+line:011b0d9,Lady_text_2_5_5_5,571,NPC:,NPC:
+line:0f51362,Lady_text_2_5_5_5,572,NPC:,NPC:
+line:0742693,Lady_text_2_5_5_5,573,NPC:,NPC:
+line:008a9ee,Lady_text_2_5_5_5,574,"NPC: Wo-ho-ho! Do not get too excited, fellow Scultus.",NPC: 喔呵呵！别太激动嘛，愚人同道。
+line:045a21f,Lady_text_2_5_5_5,575,NPC: You tend to get ahead of yourself.,NPC: 你总是这么急不可耐。
+line:0306d40,Lady_text_2_5_5_5,577,NPC:,NPC:
+line:09e1c29,Lady_text_2_5_5_5,578,NPC:,NPC:
+line:0890bf8,Lady_text_2_5_5_5,579,NPC: And such an amusing answer it was!,NPC: 这回答当真妙趣横生！
+line:0d7772f,Lady_text_2_5_5_5,580,"NPC: We will surely forge indestructible bonds of friendship. Right, {0}?",NPC: 我们定能结下牢不可破的深厚情谊。对吧，{0}？
+line:0d0acab,Lady_text_2_5_5_5,581,NPC:,NPC:
+line:04ac8f7,Lady_text_2_5_5_5,583,NPC:,NPC:
+line:01e9af5,Lady_text_2_5_5_5,584,NPC: Agreed. I also have a question…,NPC: 赞成。我也正好有个问题……
+line:0af2407,Lady_text_2_5_5_5,585,"NPC: Surely, you’ve heard of the Emperor’s new decree?",NPC: 皇帝陛下新颁的诏令，诸位想必都有所耳闻吧？
+line:078320f,Lady_text_2_5_5_5,586,"NPC: The very one, ho-ho.",NPC: 正是那条，呵呵。
+line:097668a,Lady_text_2_5_5_5,587,NPC:,NPC:
+line:0880b99,Lady_text_2_5_5_5,588,NPC: I find it charming!,NPC: 我倒觉得挺迷人的！
+line:0911e20,Lady_text_2_5_5_5,589,"NPC: Well then, {0}!",NPC: 那么，{0}！
+line:065a36b,Lady_text_2_5_5_5,590,NPC: Are you properly following the Emperor's new law?,NPC: 你可有好好遵行皇帝陛下的新法令？
+line:0816987,Emperor_text_3,598,NPC:,NPC:
+line:0052ab5,Emperor_text_3,599,NPC:,NPC:
+line:0cfed64,Emperor_text_3,600,NPC: That is a law abiding citizen indeed!,NPC: 当真是一位奉公守法的良民！
+line:035236b,Emperor_text_3,602,NPC:,NPC:
+line:0bfac5e,Emperor_text_3,603,NPC:,NPC:
+line:08420eb,Emperor_text_3,604,NPC: E-hem. You are a law abiding citizen indeed.,NPC: 咳哼。你当真是一位奉公守法的良民。
+line:0548cc1,Emperor_text_3,606,NPC: The Emperor would be very proud of you.,NPC: 皇帝陛下定会为你深感自豪。
+line:07ac0fe,Emperor_text_3,607,NPC:,NPC:
+line:0379382,Emperor_text_3,608,NPC:,NPC:
+line:05ae5f3,Emperor_text_3,609,NPC: Dreary.,NPC: 真是沉闷。
+line:0dcacca,Emperor_text_3,610,NPC:,NPC:
+line:011ec17,Emperor_text_3,611,NPC:,NPC:
+line:0a61b43,Emperor_text_3,612,NPC: It’s quite simple. All men over the age of 20 must wear a mustache.,NPC: 很简单。凡年满二十岁的男子，皆须蓄留八字胡。
+line:07503ff,Emperor_text_3,613,"NPC: What a silly law, don’t you agree?",NPC: 多么愚蠢的法令，你们说是不是？
+line:01a31c1,Emperor_text_3,614,"NPC: Good to know, <shake>ha-ha</shake>!",NPC: 很高兴听你这么说，<shake>哈哈</shake>！
+line:015d9f1,Emperor_text_3,615,NPC:,NPC:
+line:09761ce,Emperor_text_3,616,NPC:,NPC:
+line:0473ccd,Emperor_text_3,617,NPC: Naturally!,NPC: 那是自然！
+line:010c3c8,Emperor_text_3,618,NPC: How about you wear a fake one?,NPC: 不如戴一撮假胡子如何？
+line:075fc3d,Emperor_text_3,619,NPC: You are welcome.,NPC: 不客气。
+line:0440ed9,Emperor_text_3,620,NPC: Oh yes.,NPC: 噢，正是。
+line:058eb47,Emperor_text_3,621,"NPC: And what do you think of the Emperor’s latest decrees, {0}?",NPC: 那么{0}，你对皇帝陛下最近的几道诏令有何高见？
+line:0381fd8,Twink_text_3,631,NPC:,NPC:
+line:0667aa6,Twink_text_3,632,NPC:,NPC:
+line:01e68c4,Twink_text_3,633,NPC: <shake>Hee-hee…</shake>,NPC: <shake>嘻嘻……</shake>
+line:0a04f48,Twink_text_3,635,NPC:,NPC:
+line:06f2886,Twink_text_3,636,NPC:,NPC:
+line:0393f5f,Twink_text_3,637,NPC: Pfft!,NPC: 噗！
+line:011795d,Twink_text_3,639,NPC:,NPC:
+line:04d6472,Twink_text_3,640,NPC: Speaking of which…,NPC: 说起来……
+line:05de90f,Twink_text_3,641,NPC: The latest laws the Emperor passed were…,NPC: 皇帝陛下最近颁布的那些法令真是……
+line:097e8b8,Twink_text_3,642,NPC: Interesting…,NPC: 耐人寻味……
+line:0cfc357,Twink_text_3,643,NPC: Huh? Mustaches?,NPC: 咦？八字胡？
+line:0109786,Twink_text_3,644,NPC: I haven’t heard about that one yet.,NPC: 这条我倒还没听说过呢。
+line:0f415af,Twink_text_3,645,NPC: Oh…,NPC: 噢……
+line:09c6205,Twink_text_3,646,NPC: It is… amusing.,NPC: 还真是……颇为逗趣。
+line:0fdad1f,Twink_text_3,647,NPC:,NPC:
+line:0dc8d6d,Twink_text_3,648,NPC:,NPC:
+line:0356703,Twink_text_3,649,NPC: Wait… What does one do if he can’t grow a mustache?,NPC: 等等……倘若有人天生蓄不起胡子，那该如何是好？
+line:0f005a7,Twink_text_3,650,"NPC: Hypothetically speaking, of course!",NPC: 当然，我纯粹是作个假设！
+line:0b41d2c,Twink_text_3,651,NPC:,NPC:
+line:0cae120,Twink_text_3,652,"NPC: Oh, a brilliant solution! Thank you.",NPC: 噢，真是妙计！多谢指点。
+line:0f8d9bd,Twink_text_3,653,NPC: Truly!,NPC: 当真如此！
+line:0433635,Twink_text_3,654,NPC:,NPC:
+line:0ac5f2e,Lady_text_3,663,"NPC: My, thank you…",NPC: 哎呀，多谢夸奖……
+line:0c58b17,Lady_text_3,664,"NPC: I humbly accept your compliment, {0}.",NPC: 我就恭敬不如从命，收下你的赞美了，{0}。
+line:02a9167,Lady_text_3,665,NPC: <shake>Wo-ho…</shake>,NPC: <shake>喔呵……</shake>
+line:0d5c4f7,Lady_text_3,667,NPC: Ah. Thank you kindly.,NPC: 啊，真是盛情难却。
+line:0046933,Lady_text_3,668,"NPC: You are a true gentleman, {0}.",NPC: 你真是一位彻头彻尾的绅士，{0}。
+line:0994a15,Lady_text_3,669,NPC:,NPC:
+line:0e0d041,Lady_text_3,671,NPC:,NPC:
+line:05029bc,Lady_text_3,672,NPC:,NPC:
+line:07747d1,Lady_text_3,673,NPC:,NPC:
+line:01b21e3,Lady_text_3,674,NPC: Amusing!,NPC: 妙趣横生！
+line:0219492,Lady_text_3,675,NPC: Especially the one about the mustaches.,NPC: 尤其是关于八字胡的那条。
+line:0287e3f,Lady_text_3,676,NPC:,NPC:
+line:0cd0add,Lady_text_3,677,NPC: <shake>Wo-ho-ho</shake>!,NPC: <shake>喔呵呵</shake>！
+line:06972bd,Lady_text_3,678,NPC: I like it.,NPC: 我很喜欢。
+line:016baa7,Lady_text_3,679,"NPC: Personally, I adore men with a mustache.",NPC: 就我个人而言，我向来倾慕蓄胡子的男人。
+line:01f5d16,Lady_text_3,680,"NPC: But on the other hand, having more options is better.",NPC: 不过话说回来，选择多一些总归是好事。
+line:014f865,Lady_text_3,681,NPC:,NPC:
+line:01b4d61,Lady_text_3,682,NPC: Of course!,NPC: 那还用说！
+line:06947a0,Lady_text_3,683,NPC: Good idea!,NPC: 好主意！
+line:0ea2f10,Lady_text_3,684,NPC:,NPC:
+line:0fcfce3,Lady_text_3,685,NPC: The Emperor is truly a wise man and his laws are impervious to criticism.,NPC: 皇帝陛下果真圣明无比，他的法令更是无可挑剔。
+line:044c411,Lady_text_3,686,NPC:,NPC:
+line:04228bf,Emperor_reply_3,694,NPC: You are a paragon of wisdom!,NPC: 你真是智慧的楷模！
+line:09583bd,Emperor_reply_3,695,NPC:,NPC:
+line:080ee50,Twink_reply_3,704,NPC: So well-said…,NPC: 说得太妙了……
+line:07dcfbc,Twink_reply_3,705,NPC:,NPC:
+line:0182cd1,Lady_reply_3,713,NPC: Words worth hearing!,NPC: 真是一番金玉良言！
+line:0bad460,Lady_reply_3,714,NPC:,NPC:
+line:011d5c9,Emperor_text_3_5,722,NPC: Pardon?,NPC: 你说什么？
+line:020be20,Emperor_text_3_5,723,NPC:,NPC:
+line:0c1df10,Emperor_text_3_5,724,NPC: Khm. Nothing wrong with a little… modesty!,NPC: 咳。稍微讲究一点……端庄稳重，也没什么不好嘛！
+line:0792db8,Emperor_text_3_5,725,NPC: <shake>Ha-ha-ha</shake>!,NPC: <shake>哈哈哈</shake>！
+line:060118a,Emperor_text_3_5,726,NPC:,NPC:
+line:0f4e9a2,Twink_text_3_5,735,"NPC: Oh, but last week’s law was truly ridiculous!",NPC: 噢，可上礼拜那条法令就真是荒谬绝伦了！
+line:0ba1b78,Twink_text_3_5,736,NPC: Prohibiting hussars from unbuttoning their uniform while on duty? Truly?,NPC: 严禁骠骑兵在当值时解开军服衣扣？当真如此？
+line:058ddac,Twink_text_3_5,737,NPC:,NPC:
+line:075bde0,Twink_text_3_5,738,NPC: <shake>Ee-hee-hee!</shake>!,NPC: <shake>咿嘻嘻！</shake>！
+line:099638e,Twink_text_3_5,739,"NPC: And what’s your stance on the issue, {0}?",NPC: 在这件事上，你的立场如何呢，{0}？
+line:034d62c,Lady_text_3_5,747,NPC:,NPC:
+line:0782f47,Lady_text_3_5,748,NPC: There is a limit to everything…,NPC: 凡事总该有个限度……
+line:06c9431,Lady_text_3_5,749,NPC:,NPC:
+line:00dbf53,Lady_text_3_5,750,NPC: <shake>Wo-ho-ho!</shake>!,NPC: <shake>喔呵呵！</shake>！
+line:020a0e6,Lady_text_3_5,751,NPC:,NPC:
+line:0b4a174,Emperor_reply_3_5_1,759,NPC: A sensible opinion…,NPC: 颇为明智的见解……
+line:0ef02f3,Emperor_reply_3_5_1,760,NPC:,NPC:
+line:0cb976f,Twink_reply_3_5_1,769,NPC: Yes!,NPC: 就是说呀！
+line:0cf5727,Twink_reply_3_5_1,770,NPC:,NPC:
+line:0943a62,Lady_reply_3_5_1,778,NPC: Wo-ho-ho!,NPC: 喔呵呵！
+line:0c5d2c6,Lady_reply_3_5_1,779,NPC:,NPC:
+line:01609ed,Emperor_reply_3_5_2,786,"NPC: Yes, quite sensible!",NPC: 是啊，相当明智！
+line:0db0d41,Emperor_reply_3_5_2,787,NPC:,NPC:
+line:098cfcb,Twink_reply_3_5_2,796,NPC: <shake>No-o-o…</shake>,NPC: <shake>不要啊——</shake>
+line:0619980,Twink_reply_3_5_2,797,NPC:,NPC:
+line:00eaaad,Lady_reply_3_5_2,805,NPC: Wo-ho-ho!,NPC: 喔呵呵！
+line:0463951,Lady_reply_3_5_2,806,NPC:,NPC:
+line:0679b1c,Emperor_text_4,815,NPC: A sensible opinion…,NPC: 颇为明智的见解……
+line:0836258,Emperor_text_4,817,"NPC: Yes, quite sensible!",NPC: 是啊，相当明智！
+line:0950da9,Emperor_text_4,819,NPC:,NPC:
+line:054d6a7,Emperor_text_4,820,NPC: Oh… True…,NPC: 噢……倒也是……
+line:0869977,Emperor_text_4,821,"NPC: Yes, perhaps some buttons are meant to stay unbuttoned after all…",NPC: 是啊，或许有些衣扣终究还是敞着更合适……
+line:0811d44,Emperor_text_4,822,NPC:,NPC:
+line:025fbe1,Emperor_text_4,823,"NPC: Even the Emperor makes mistakes, ha-ha…",NPC: 即便是皇帝，也难免会有失策的时候嘛，哈哈……
+line:03e53f2,Emperor_text_4,824,NPC:,NPC:
+line:05689b0,Emperor_text_4,825,NPC:,NPC:
+line:05942d2,Emperor_text_4,826,NPC: No.,NPC: 不知道。
+line:0a866da,Emperor_text_4,827,"NPC: Some neighboring country is stirring a ruckus, I bet.",NPC: 我敢打赌，八成又是哪个邻国在寻衅滋事。
+line:0c86cb5,Emperor_text_4,828,NPC:,NPC:
+line:0d8213a,Emperor_text_4,829,NPC:,NPC:
+line:0af5744,Emperor_text_4,830,NPC:,NPC:
+line:0bddcfb,Emperor_text_4,831,NPC:,NPC:
+line:0a99f35,Emperor_text_4,832,NPC: <shake>Ha-ha-ha</shake>!,NPC: <shake>哈哈哈</shake>！
+line:07b94d7,Emperor_text_4,833,"NPC: Yes, well… With all that said, war is a serious matter.",NPC: 是啊，不过……话虽如此，战事终究非同儿戏。
+line:0e67735,Emperor_text_4,834,NPC:,NPC:
+line:0f11858,Emperor_text_4,835,NPC:,NPC:
+line:07d9ade,Emperor_text_4,836,NPC: Khm…,NPC: 咳……
+line:0ef3d90,Emperor_text_4,837,"NPC: Surely, such a dangerous individual does not exist!",NPC: 这般危险的狂徒，想必是绝不存在的！
+line:024232b,Emperor_text_4,838,"NPC: Besides, everyone loves the Emperor!",NPC: 再说了，万民莫不爱戴皇帝陛下！
+line:08d874a,Emperor_text_4,839,NPC:,NPC:
+line:0a680ca,Emperor_text_4,840,"NPC: A-hem… And what do you think about the war, {0}?",NPC: 咳哼……那么{0}，你对这场战事怎么看？
+line:0b556e0,Twink_text_4,850,NPC: Your opinion is a balm for the sorrowful soul!,NPC: 你的高见真是抚慰忧伤灵魂的良药！
+line:0ae7894,Twink_text_4,852,NPC: I cannot believe it…,NPC: 真不敢相信……
+line:083f26f,Twink_text_4,855,NPC: Do not misunderstand. I wholeheartedly support our Emperor.,NPC: 千万别误会。我自然是全心全意拥护咱们皇帝陛下的。
+line:0f5019a,Twink_text_4,856,NPC: However… His fashion sense is far from impeccable.,NPC: 只不过……他的时尚品味实在算不上无可挑剔。
+line:0fbcbdc,Twink_text_4,857,NPC:,NPC:
+line:045b0df,Twink_text_4,858,NPC:,NPC:
+line:0290f45,Twink_text_4,859,NPC: No one is perfect!,NPC: 人无完人嘛！
+line:0179438,Twink_text_4,860,NPC:,NPC:
+line:05166dc,Twink_text_4,861,NPC:,NPC:
+line:0aeb051,Twink_text_4,862,NPC: Not a clue.,NPC: 毫无头绪。
+line:052805c,Twink_text_4,863,NPC:,NPC:
+line:0d57b54,Twink_text_4,864,NPC: There’s going to be all that bloodshed again…,NPC: 又免不了一番腥风血雨了……
+line:0e0b037,Twink_text_4,865,NPC:,NPC:
+line:0448ce7,Twink_text_4,866,NPC:,NPC:
+line:0ae3cb4,Twink_text_4,867,NPC: Well… All the ugly ones are gone too.,NPC: 唔……不过那些丑八怪也一并被送走啦。
+line:0f71203,Twink_text_4,868,NPC: <shake>Ee-hee-hee!</shake>!,NPC: <shake>咿嘻嘻！</shake>！
+line:046984f,Twink_text_4,869,NPC:,NPC:
+line:0cf6b60,Twink_text_4,870,"NPC: If there is someone who opposes the Emperor, now is their chance to strike…",NPC: 倘若有人心怀异志、反对皇帝，眼下正是他们下手的大好时机……
+line:0ca1735,Twink_text_4,871,NPC:,NPC:
+line:05b5ea2,Twink_text_4,872,"NPC: Yes, very dangerous!",NPC: 是啊，极其凶险！
+line:0469c19,Twink_text_4,873,NPC:,NPC:
+line:0032aba,Twink_text_4,874,NPC:,NPC:
+line:0f735ec,Twink_text_4,875,"NPC: Yes, of course. The whole Empire wholeheartedly supports the war.",NPC: 是啊，那是自然。举国上下无不全心拥护这场战事。
+line:0e4e31d,Twink_text_4,876,NPC:,NPC:
+line:007f5ca,Lady_text_4,885,NPC: Yes to unbuttoning! Wo-ho-ho!,NPC: 敞开衣扣万岁！喔呵呵！
+line:06c6ab7,Lady_text_4,887,"NPC: Don’t despair, at least I agree with you! Yes to unbuttoning! <shake>Wo-ho-ho</shake>!",NPC: 别灰心，至少我站在你这边！敞开衣扣万岁！<shake>喔呵呵</shake>！
+line:05f786a,Lady_text_4,889,NPC:,NPC:
+line:0b25895,Lady_text_4,890,NPC: Unfortunately…,NPC: 可惜啊……
+line:0708127,Lady_text_4,891,NPC: As they should.,NPC: 本该如此。
+line:0910fce,Lady_text_4,892,NPC: I suppose a repeal could still happen.,NPC: 我想，这道法令说不定还有废止的余地。
+line:056fbc1,Lady_text_4,893,NPC: Mhm.,NPC: 嗯哼。
+line:04377f0,Lady_text_4,894,NPC: While we are on the topic of the Emperor’s mistakes…,NPC: 既然咱们正聊着皇帝陛下的失策之举……
+line:0f5db0d,Lady_text_4,895,NPC: What is that new war all about? I am so confused.,NPC: 这一场新战事究竟是怎么回事？我真是百思不得其解。
+line:0ee8cde,Lady_text_4,896,NPC: Does anyone have an idea?,NPC: 有谁知道内情吗？
+line:09f7fc6,Lady_text_4,897,NPC:,NPC:
+line:0d820e2,Lady_text_4,898,NPC:,NPC:
+line:0fd2ad4,Lady_text_4,899,NPC: I do not care about bloodshed.,NPC: 流血死人我可不管。
+line:030fa47,Lady_text_4,900,NPC: But the Emperor sent all the handsome hussars to war!,NPC: 可皇帝陛下竟把那些英俊的骠骑兵统统派上前线去了！
+line:0428815,Lady_text_4,901,NPC:,NPC:
+line:010d8d1,Lady_text_4,902,NPC: Wo-ho-ho! Oh I hope all the uglies don’t come back!,NPC: 喔呵呵！我倒巴不得那些丑八怪一个也别回来！
+line:030338c,Lady_text_4,903,NPC:,NPC:
+line:090d2a1,Lady_text_4,904,NPC:,NPC:
+line:07705d8,Lady_text_4,905,NPC: The Emperor’s position is at its weakest. He might become easy prey…,NPC: 皇帝陛下的处境眼下最为脆弱。只怕会沦为他人轻易得手的猎物……
+line:02970e9,Lady_text_4,906,NPC: How precarious…,NPC: 当真是岌岌可危……
+line:05cd6e8,Lady_text_4,907,NPC:,NPC:
+line:0e861a6,Lady_text_4,908,NPC:,NPC:
+line:0c8eefe,Lady_text_4,909,NPC:,NPC:
+line:03707ef,Lady_text_4,910,NPC:,NPC:
+line:0383a80,Emperor_reply_4,917,NPC: A model answer…,NPC: 堪称典范的回答……
+line:0fa0654,Twink_reply_4,926,NPC: I admire your eloquence.,NPC: 我很钦佩你的雄辩。
+line:037028f,Lady_reply_4,934,NPC: Your answers are always amusing!,NPC: 你的回答总是这般妙趣横生！
+line:01fd22f,Emperor_text_4_5,942,NPC:,NPC:
+line:05a0bf5,Emperor_text_4_5,943,NPC:,NPC:
+line:03228a8,Emperor_text_4_5,944,NPC:,NPC:
+line:05fe4b1,Emperor_text_4_5,945,NPC:,NPC:
+line:0b22c25,Twink_text_4_5,954,NPC:,NPC:
+line:0b742a8,Twink_text_4_5,955,NPC:,NPC:
+line:09f0f51,Twink_text_4_5,956,NPC:,NPC:
+line:0ed0bcf,Twink_text_4_5,957,NPC:,NPC:
+line:08f6125,Lady_text_4_5,965,NPC: But still…,NPC: 不过话又说回来……
+line:0e63875,Lady_text_4_5,966,"NPC: Let us imagine that—purely hypothetically—you were against the war, {0}.",NPC: 不妨设想一下——纯粹是假设——倘若你反对这场战争，{0}。
+line:076b6b0,Lady_text_4_5,967,NPC: And you had an opportunity to influence the Emperor’s stance.,NPC: 而且你恰好有机会左右皇帝陛下的立场。
+line:0a71311,Lady_text_4_5,968,NPC: How would you make him change his mind?,NPC: 你会如何劝他回心转意？
+line:0c0570d,Emperor_reply_4_5_1,976,NPC:Hoh…,NPC:呵……
+line:057b48f,Emperor_reply_4_5_1,977,NPC:,NPC:
+line:00f086b,Twink_reply_4_5_1,986,NPC:Curious…,NPC:有意思……
+line:0dfa047,Twink_reply_4_5_1,987,NPC:,NPC:
+line:0f22358,Lady_reply_4_5_1,995,NPC:How intriguing!,NPC:真叫人兴味盎然！
+line:0a50d21,Lady_reply_4_5_1,996,NPC:,NPC:
+line:0d61bd2,Emperor_reply_4_5_2,1004,NPC:Well-said!,NPC:说得好！
+line:0f9e72f,Emperor_reply_4_5_2,1005,NPC:,NPC:
+line:0159e08,Twink_reply_4_5_2,1014,NPC:Curious…,NPC:有意思……
+line:08ce34b,Twink_reply_4_5_2,1015,NPC:,NPC:
+line:0b93e64,Lady_reply_4_5_2,1023,"NPC:You truly are diverting, {0}.",NPC:你真是个妙人，{0}。
+line:02b2b16,Lady_reply_4_5_2,1024,NPC:,NPC:
+line:0b5c977,Emperor_text_4_5_5,1033,NPC:,NPC:
+line:08c24e1,Emperor_text_4_5_5,1035,NPC:,NPC:
+line:0cdc503,Emperor_text_4_5_5,1037,NPC: It’s true that the Empire is not a monolith.,NPC: 帝国确实并非铁板一块。
+line:0880c35,Emperor_text_4_5_5,1038,NPC: Disagreements are bound to occur.,NPC: 意见分歧在所难免。
+line:01f9423,Emperor_text_4_5_5,1039,NPC:,NPC:
+line:0a37bb9,Emperor_text_4_5_5,1040,NPC:,NPC:
+line:028707a,Emperor_text_4_5_5,1041,NPC:,NPC:
+line:07a1e14,Emperor_text_4_5_5,1042,NPC:,NPC:
+line:0767ad2,Emperor_text_4_5_5,1043,NPC: He has firm beliefs…,NPC: 他自有坚定的信念……
+line:05a0d3f,Emperor_text_4_5_5,1044,NPC:,NPC:
+line:0372991,Emperor_text_4_5_5,1045,NPC: Politics are hard!,NPC: 为政之道，难呐！
+line:0e96bfb,Emperor_text_4_5_5,1046,"NPC: There are no alternatives to the Emperor, after all!",NPC: 说到底，皇帝陛下是无人可以替代的！
+line:0c3b265,Emperor_text_4_5_5,1047,"NPC: Do you agree, {0}?",NPC: 你赞同吗，{0}？
+line:08ea82d,Twink_text_4_5_5,1057,NPC:,NPC:
+line:0ed53a0,Twink_text_4_5_5,1059,NPC:,NPC:
+line:020de3a,Twink_text_4_5_5,1061,NPC:,NPC:
+line:05e1b82,Twink_text_4_5_5,1062,NPC: Sometimes…,NPC: 有时候……
+line:043ee78,Twink_text_4_5_5,1063,"NPC: As concerned citizens, we—Stulti et Avari—must stay vigilant and attune ourselves to the opinions of the public.",NPC: 身为心系国事的公民，我们“愚昧与贪婪之徒”理应时刻保持警觉，体察民意动向。
+line:0b326f0,Twink_text_4_5_5,1064,NPC: And then… perhaps… we could stir the Emperor’s opinion in the right direction.,NPC: 然后……说不定……我们便能将皇帝陛下的圣意引向正确的方向。
+line:02aa05c,Twink_text_4_5_5,1065,NPC:,NPC:
+line:0b97cdb,Twink_text_4_5_5,1066,NPC:,NPC:
+line:0e9bf90,Twink_text_4_5_5,1067,NPC: He is a man of conviction.,NPC: 他是个意志坚定的人。
+line:0b6aecb,Twink_text_4_5_5,1068,NPC: Even if it was absolutely impossible to change the Emperor’s mind…,NPC: 纵使完全无法改变皇帝陛下的心意……
+line:0d1bc59,Twink_text_4_5_5,1069,NPC: We have no means to influence the Empire’s political climate.,NPC: 我们也根本无从左右帝国的政治风向。
+line:04dce7c,Twink_text_4_5_5,1070,NPC:,NPC:
+line:008c15f,Twink_text_4_5_5,1071,NPC:,NPC:
+line:0d6cba5,Lady_text_4_5_5,1080,NPC: I find that kind of approach admirable.,NPC: 我倒觉得这种做法颇为可取。
+line:091face,Lady_text_4_5_5,1082,NPC: I find that kind of approach admirable.,NPC: 我倒觉得这种做法颇为可取。
+line:0621eae,Lady_text_4_5_5,1084,NPC:,NPC:
+line:0001f25,Lady_text_4_5_5,1085,NPC: It happens.,NPC: 常有的事。
+line:0216487,Lady_text_4_5_5,1086,NPC:,NPC:
+line:092eee4,Lady_text_4_5_5,1087,NPC:,NPC:
+line:0a0cd90,Lady_text_4_5_5,1088,NPC: But could it truly be so easy?,NPC: 可事情当真会如此轻而易举吗？
+line:006fd91,Lady_text_4_5_5,1089,NPC: The Emperor is quite stubborn…,NPC: 皇帝陛下可是相当固执的……
+line:0aa1b39,Lady_text_4_5_5,1090,NPC:,NPC:
+line:0260744,Lady_text_4_5_5,1091,NPC:,NPC:
+line:0e97da4,Lady_text_4_5_5,1092,NPC: You are correct.,NPC: 所言甚是。
+line:017031c,Lady_text_4_5_5,1093,NPC:,NPC:
+line:0cd77ab,Lady_text_4_5_5,1094,NPC:,NPC:
+line:0ebe56b,Emperor_reply_4_5_5_1,1101,NPC: Remarkable!,NPC: 了不起！
+line:0bdc7fa,Emperor_reply_4_5_5_1,1102,NPC:,NPC:
+line:0fc989c,Twink_reply_4_5_5_1,1111,NPC: You have such a keen sense of duty…,NPC: 你的责任感可真强……
+line:030983e,Twink_reply_4_5_5_1,1112,NPC:,NPC:
+line:06649ce,Lady_reply_4_5_5_1,1120,"NPC: A pillar of the society, <shake>wo-ho</shake>!",NPC: 真乃社稷之栋梁，<shake>喔呵</shake>！
+line:0208afe,Lady_reply_4_5_5_1,1121,NPC:,NPC:
+line:0259c70,Emperor_reply_4_5_5_2,1128,NPC: Khm…,NPC: 咳……
+line:01bede1,Emperor_reply_4_5_5_2,1129,NPC:,NPC:
+line:0637b2b,Twink_reply_4_5_5_2,1138,NPC: You have such a keen sense of duty…,NPC: 你的责任感可真强……
+line:0b7b980,Twink_reply_4_5_5_2,1139,NPC:,NPC:
+line:0b53d98,Lady_reply_4_5_5_2,1147,"NPC: A pillar of the society, <shake>wo-ho</shake>!",NPC: 真乃社稷之栋梁，<shake>喔呵</shake>！
+line:09bcbac,Lady_reply_4_5_5_2,1148,NPC:,NPC:
+line:0d1af8f,Emperor_text_5,1157,NPC: I too believe the Emperor is irreplaceable.,NPC: 我同样认为皇帝陛下无可替代。
+line:0d9bc5a,Emperor_text_5,1159,NPC: I think we all agree the Emperor is irreplaceable.,NPC: 我想我们在座诸位都认同皇帝陛下无可替代。
+line:08e9e08,Emperor_text_5,1161,NPC:,NPC:
+line:071ae3a,Emperor_text_5,1162,NPC:,NPC:
+line:0cc09e7,Emperor_text_5,1163,NPC:,NPC:
+line:0d57616,Emperor_text_5,1164,NPC: Precisely! There is no reason or method to make that happen.,NPC: 正是！既无这般理由，亦无这般手段能让此事发生。
+line:0fc08a9,Emperor_text_5,1165,NPC:,NPC:
+line:03a3db8,Emperor_text_5,1166,NPC:,NPC:
+line:016d2c3,Emperor_text_5,1167,NPC: <shake>…</shake>,NPC: <shake>……</shake>
+line:0ccb014,Emperor_text_5,1168,NPC: But… hypothetically speaking…,NPC: 不过……纯粹是假设……
+line:09675ac,Emperor_text_5,1169,NPC: What kind of method are we talking?,NPC: 我们说的会是什么样的手段呢？
+line:017ff65,Emperor_text_5,1170,NPC:,NPC:
+line:0765bac,Emperor_text_5,1171,NPC: Retirement? Hm…,NPC: 退位颐养？唔……
+line:038a8b7,Emperor_text_5,1172,NPC: A-ha…,NPC: 啊哈……
+line:0a43aad,Emperor_text_5,1173,NPC: <shake>…</shake>,NPC: <shake>……</shake>
+line:0489e6a,Emperor_text_5,1174,NPC: Khm…,NPC: 咳……
+line:0bcb4d3,Emperor_text_5,1175,"NPC: What about you, {0}?",NPC: 你怎么看，{0}？
+line:0e48cf3,Emperor_text_5,1176,NPC: Do you believe the Emperor should retire?,NPC: 你认为皇帝陛下应当退位吗？
+line:0c74c5c,Twink_text_5,1186,NPC:,NPC:
+line:0376095,Twink_text_5,1188,NPC:,NPC:
+line:0471865,Twink_text_5,1190,NPC: The Emperor is undoubtedly the heart of the Empire.,NPC: 皇帝陛下无疑是帝国的心脏。
+line:07676cc,Twink_text_5,1191,"NPC: Still, we must not ignore the possibility that he might be… forced out of the picture.",NPC: 尽管如此，我们也不能忽视另一种可能——他或许会被人……强行请下舞台。
+line:0c74185,Twink_text_5,1192,NPC:,NPC:
+line:06cd862,Twink_text_5,1193,NPC:,NPC:
+line:0bce43f,Twink_text_5,1194,NPC: No-no!,NPC: 不不！
+line:0b92751,Twink_text_5,1195,NPC:,NPC:
+line:05064fc,Twink_text_5,1196,NPC: <shake>…</shake>,NPC: <shake>……</shake>
+line:0b1315b,Twink_text_5,1197,NPC:,NPC:
+line:028320c,Twink_text_5,1198,NPC:,NPC:
+line:0ecd37d,Twink_text_5,1199,"NPC: An illegal one, perchance?",NPC: 莫非是……非法的手段？
+line:0735079,Twink_text_5,1200,NPC:,NPC:
+line:0da414d,Twink_text_5,1201,"NPC: Permanent retirement, yes.",NPC: 永久退位，正是。
+line:0ace116,Twink_text_5,1202,NPC: <shake>…</shake>,NPC: <shake>……</shake>
+line:0645379,Twink_text_5,1203,NPC: I see…,NPC: 原来如此……
+line:04fb4f7,Twink_text_5,1204,"NPC: What about you, {0}?",NPC: 你怎么看，{0}？
+line:0b9328a,Twink_text_5,1205,NPC: Do you believe the Emperor could be retired?,NPC: 你认为皇帝陛下有可能“被退位”吗？
+line:0122f88,Lady_text_5,1214,NPC:,NPC:
+line:0954f56,Lady_text_5,1216,NPC:,NPC:
+line:0de1152,Lady_text_5,1218,NPC:,NPC:
+line:050912d,Lady_text_5,1219,NPC:,NPC:
+line:0ed74fb,Lady_text_5,1220,"NPC: Surely, no one would dare something so outrageous…",NPC: 想必绝无人敢行此大逆不道之事……
+line:0dcc564,Lady_text_5,1221,NPC:,NPC:
+line:0b6a4e7,Lady_text_5,1222,NPC: No one would even dream of it!,NPC: 这种事连做梦都不敢想！
+line:01f3557,Lady_text_5,1223,NPC: Personally I can’t think of a single method to force the Emperor out of the picture.,NPC: 就我个人而言，我可想不出任何能把皇帝陛下强行请下舞台的手段。
+line:027524d,Lady_text_5,1224,NPC: <shake>…</shake>,NPC: <shake>……</shake>
+line:0e49936,Lady_text_5,1225,NPC:,NPC:
+line:0ba3c92,Lady_text_5,1226,NPC:,NPC:
+line:02da117,Lady_text_5,1227,NPC: Definitely a legal one.,NPC: 自然是合法的手段。
+line:07c5050,Lady_text_5,1228,"NPC: Something akin to retirement, maybe?",NPC: 譬如，类似于退位颐养之类的方式？
+line:0dcfe05,Lady_text_5,1229,NPC:,NPC:
+line:05f390e,Lady_text_5,1230,NPC: <shake>…</shake>,NPC: <shake>……</shake>
+line:07eee38,Lady_text_5,1231,"NPC: Well, this is awkward.",NPC: 哎呀，这气氛可有点尴尬了。
+line:0f06d24,Lady_text_5,1232,"NPC: What about you, {0}?",NPC: 你怎么看，{0}？
+line:07ddd02,Lady_text_5,1233,NPC: Do you believe the Emperor should be retired?,NPC: 你认为皇帝陛下应当“被退位”吗？
+line:054b346,Emperor_reply_5,1240,NPC: …,NPC: ……
+line:05b38c3,Twink_reply_5,1249,NPC: …,NPC: ……
+line:0127ad5,Lady_reply_5,1257,NPC: …,NPC: ……
+line:021c5a6,Emperor_text_6_Emperor,1265,"NPC: Well, I am positively famished…",NPC: 唉，我真是饥肠辘辘了……
+line:0b4c9fb,Emperor_text_6_Emperor,1266,NPC:,NPC:
+line:012e295,Emperor_text_6_Emperor,1267,NPC: <shake>Ha-ha-ha</shake>!,NPC: <shake>哈哈哈</shake>！
+line:085111a,Emperor_text_6_Emperor,1268,NPC: How about a little break to clear our minds?,NPC: 不如稍事歇息，醒醒脑子如何？
+line:04ad74d,Emperor_text_6_Emperor,1269,"NPC: {0}! You don’t mind, do you?",NPC: {0}！你不会介意吧？
+line:0120bab,Emperor_text_6_Emperor,1270,"NPC: I will be in the adjacent room, if anyone needs me…",NPC: 我就在隔壁房间，谁若有事尽管找我……
+line:029ff46,Twink_text_6_Emperor,1279,NPC: I believe a break is in order.,NPC: 我看是该歇息片刻了。
+line:0595f9a,Twink_text_6_Emperor,1280,NPC: At least there is something we can all agree on.,NPC: 至少在这件事上，咱们大伙儿还能达成共识。
+line:0bc345e,Twink_text_6_Emperor,1281,NPC: <shake>Ee-hee-hee</shake>!,NPC: <shake>咿嘻嘻</shake>！
+line:06b1e4f,Twink_text_6_Emperor,1282,NPC: Yes.,NPC: 好。
+line:0120833,Twink_text_6_Emperor,1283,NPC:,NPC:
+line:0e8f3c0,Twink_text_6_Emperor,1284,NPC:,NPC:
+line:0eb0823,Lady_text_6_Emperor,1292,NPC: We should put the discussion on hold for now.,NPC: 眼下我们还是暂且搁置这场讨论吧。
+line:0366ee1,Lady_text_6_Emperor,1293,NPC:,NPC:
+line:027657c,Lady_text_6_Emperor,1294,NPC: <shake>Wo-ho-ho</shake>!,NPC: <shake>喔呵呵</shake>！
+line:0067ba0,Lady_text_6_Emperor,1295,NPC: Definitely.,NPC: 正合我意。
+line:076bb2e,Lady_text_6_Emperor,1296,NPC:,NPC:
+line:049eb9a,Lady_text_6_Emperor,1297,NPC:,NPC:
+line:06a5300,Emperor_text_6_Twink,1305,"NPC: Well, I am positively famished…",NPC: 唉，我真是饥肠辘辘了……
+line:0bfd1e4,Emperor_text_6_Twink,1306,NPC:,NPC:
+line:0a80c2d,Emperor_text_6_Twink,1307,NPC: <shake>Ha-ha-ha</shake>!,NPC: <shake>哈哈哈</shake>！
+line:0458614,Emperor_text_6_Twink,1308,NPC: Yes.,NPC: 好。
+line:0d84b09,Emperor_text_6_Twink,1309,NPC:,NPC:
+line:0feeabf,Emperor_text_6_Twink,1310,NPC:,NPC:
+line:022c3e5,Twink_text_6_Twink,1319,NPC: I believe a break is in order.,NPC: 我看是该歇息片刻了。
+line:034e10b,Twink_text_6_Twink,1320,NPC: At least there is something we can all agree on.,NPC: 至少在这件事上，咱们大伙儿还能达成共识。
+line:04b3407,Twink_text_6_Twink,1321,NPC: <shake>Ee-hee-hee</shake>!,NPC: <shake>咿嘻嘻</shake>！
+line:08d9a6f,Twink_text_6_Twink,1322,NPC: How about a little break to clear our minds?,NPC: 不如稍事歇息，醒醒脑子如何？
+line:0f46240,Twink_text_6_Twink,1323,"NPC: {0}! You don’t mind, do you?",NPC: {0}！你不会介意吧？
+line:0e9d429,Twink_text_6_Twink,1324,"NPC: I will be in the adjacent room, if anyone needs me…",NPC: 我就在隔壁房间，谁若有事尽管找我……
+line:02f0413,Lady_text_6_Twink,1332,NPC: We should put the discussion on hold for now.,NPC: 眼下我们还是暂且搁置这场讨论吧。
+line:00fa032,Lady_text_6_Twink,1333,NPC:,NPC:
+line:0f47c34,Lady_text_6_Twink,1334,NPC: <shake>Wo-ho-ho</shake>!,NPC: <shake>喔呵呵</shake>！
+line:0a6b7b4,Lady_text_6_Twink,1335,NPC: Definitely.,NPC: 正合我意。
+line:0f069e2,Lady_text_6_Twink,1336,NPC:,NPC:
+line:0e0855b,Lady_text_6_Twink,1337,NPC:,NPC:
+line:0cb2ebd,Emperor_text_6_Lady,1345,"NPC: Well, I am positively famished…",NPC: 唉，我真是饥肠辘辘了……
+line:0cb8013,Emperor_text_6_Lady,1346,NPC:,NPC:
+line:0a29dad,Emperor_text_6_Lady,1347,NPC: <shake>Ha-ha-ha</shake>!,NPC: <shake>哈哈哈</shake>！
+line:0cab9b9,Emperor_text_6_Lady,1348,NPC: Yes.,NPC: 好。
+line:08ca5a1,Emperor_text_6_Lady,1349,NPC:,NPC:
+line:0c5d5bc,Emperor_text_6_Lady,1350,NPC:,NPC:
+line:06b1dee,Twink_text_6_Lady,1359,NPC: I believe a break is in order.,NPC: 我看是该歇息片刻了。
+line:0797ae7,Twink_text_6_Lady,1360,NPC: At least there is something we can all agree on.,NPC: 至少在这件事上，咱们大伙儿还能达成共识。
+line:0a8345e,Twink_text_6_Lady,1361,NPC: <shake>Ee-hee-hee</shake>!,NPC: <shake>咿嘻嘻</shake>！
+line:044ad56,Twink_text_6_Lady,1362,NPC: Definitely.,NPC: 正合我意。
+line:091482d,Twink_text_6_Lady,1363,NPC:,NPC:
+line:0a68f23,Twink_text_6_Lady,1364,NPC:,NPC:
+line:037d391,Lady_text_6_Lady,1372,NPC: We should put the discussion on hold for now.,NPC: 眼下我们还是暂且搁置这场讨论吧。
+line:0787298,Lady_text_6_Lady,1373,NPC:,NPC:
+line:079b1f6,Lady_text_6_Lady,1374,NPC: <shake>Wo-ho-ho</shake>!,NPC: <shake>喔呵呵</shake>！
+line:033f168,Lady_text_6_Lady,1375,NPC: How about a little break to clear our minds?,NPC: 不如稍事歇息，醒醒脑子如何？
+line:0ea6046,Lady_text_6_Lady,1376,"NPC: {0}! You don’t mind, do you?",NPC: {0}！你不会介意吧？
+line:09b66de,Lady_text_6_Lady,1377,"NPC: I will be in the adjacent room, if anyone needs me…",NPC: 我就在隔壁房间，谁若有事尽管找我……
+line:06a6ea7,scene1_intro,10,Inquisitor: <i>The other members are here. Unfortunately the masks conceal their faces…</i>,Inquisitor: <i>其他成员都已经到齐了。只可惜假面遮住了他们的面容……</i>
+line:0dc3f91,scene1_intro,11,Inquisitor: <i>And their words will no doubt conceal their intentions as well.</i>,Inquisitor: <i>而他们的言辞，无疑也会将真实意图掩藏起来。</i>
+line:0dc7ef2,scene1_intro,12,Inquisitor: <i>I must listen carefully and rely on the <wave><b>secret signals</b></wave> they exchange to decipher the real message.</i>,Inquisitor: <i>我必须洗耳恭听，凭借他们彼此交换的<wave><b>秘密暗号</b></wave>，破译其中的真正讯息。</i>
+line:013f7d6,scene1_intro,13,Inquisitor: <i>I have a general grasp on the complex system of signals Stulti et Avari use.</i>,Inquisitor: <i>我对“愚昧与贪婪之徒”所使用的繁复暗号体系已有了大致的掌握。</i>
+line:0624d34,scene1_intro,14,"Inquisitor: <i><b>Each signal</b> has a <b>separate meaning</b>, but their <b>combination</b> can produce <b>many complex messages</b>.</i>",Inquisitor: <i><b>每一个暗号</b>都各有其<b>独立含义</b>，但将其<b>组合</b>起来，便能衍生出<b>诸多复杂的讯息</b>。</i>
+line:015f642,scene1_intro,15,Inquisitor: <i>Oh! <shake>The conclave has commenced</shake>…</i>,Inquisitor: <i>噢！<shake>秘密集议开始了</shake>……</i>
+line:0c6d7a3,scene1_outro,24,"Inquisitor: <i>I need to reply in an inconspicuous manner, so the other members let their guard down.</i>",Inquisitor: <i>我的回答必须不露声色，好让其他成员放松戒备。</i>
+line:09c64d6,scene1_outro,25,Inquisitor: <i>But it’s impossible to please everyone. I should choose a strategy with my replies and follow it closely.</i>,Inquisitor: <i>但想要面面俱到是不可能的。我得为自己的回答选定一套策略，并贯彻到底。</i>
+line:064fd59,scene1_outro,26,Inquisitor: <i>I’ll use the <wave><b>secret signals</b></wave> to better convey my message.</i>,Inquisitor: <i>我要借助<wave><b>秘密暗号</b></wave>来更好地传达我的心意。</i>
+line:0d26034,playername_1,37,Inquisitor: I am {0}. The lover of all things simple and straightforward.,Inquisitor: 本人乃{0}。钟情于一切简明与率真之物。
+line:03c1a3b,playername_2,48,Inquisitor: I am {0}. The lover of all things dubious and disputable.,Inquisitor: 本人乃{0}。钟情于一切存疑与思辨之物。
+line:0026801,playername_3,59,Inquisitor: I am {0}. The lover of all things covert and cryptic.,Inquisitor: 本人乃{0}。钟情于一切隐秘与玄奥之物。
+line:0f4778b,playername_4,70,Inquisitor: I am {0}. The lover of all things fluid and fickle.,Inquisitor: 本人乃{0}。钟情于一切流变与无常之物。
+line:044506e,playername_5,81,Inquisitor: I am {0}. The lover of all things safe and stable.,Inquisitor: 本人乃{0}。钟情于一切稳妥与恒常之物。
+line:04604ff,playername_6,92,Inquisitor: I am {0}. The lover of all things destructive and detrimental.,Inquisitor: 本人乃{0}。钟情于一切毁灭与灾厄之物。
+line:046e021,scene2_intro,102,Inquisitor: <i>Whew! I think that went well…</i>,Inquisitor: <i>呼！看来方才应付得还不错……</i>
+line:03b4ce3,scene2_intro,103,Inquisitor: <i>Yet I shouldn’t let my guard down!</i>,Inquisitor: <i>但我绝不能掉以轻心！</i>
+line:0ab3b1a,scene2_intro,104,Inquisitor: <i>One of the members of Stulti et Avari is the <shake>harbinger of the Emperor’s death</shake>!</i>,Inquisitor: <i>“愚昧与贪婪之徒”当中，有一名成员正是<shake>谋害皇帝陛下的凶兆先驱</shake>！</i>
+line:0a74dec,scene2_intro,105,Inquisitor: <i>I must be vigilant to figure out the members’ true intentions and then find a way to dispose of the conspirator.</i>,Inquisitor: <i>我必须擦亮眼睛，摸清诸位成员的真实企图，再设法除掉那个逆谋分子。</i>
+line:09f9947,scene2_outro,114,Inquisitor: <i>This is precarious. If I say something out of place I will reveal my true agenda…</i>,Inquisitor: <i>局势如履薄冰。一旦失言，我便会暴露真正的底牌……</i>
+line:0332c43,scene2_outro,115,Inquisitor: <i>I must remember that in Stulti et Avari <b>words alone don’t carry the whole message</b>.</i>,Inquisitor: <i>我必须牢记，在“愚昧与贪婪之徒”社中，<b>单凭言辞绝不足以传达全部深意</b>。</i>
+line:0e23670,scene2_outro,116,"Inquisitor: <i>The <wave><b>secret signal</b></wave> I show while speaking will either <b>reinforce</b> the meaning, <b>change</b> it or completely <b>reverse</b> it.</i>",Inquisitor: <i>我开口时所打出的<wave><b>秘密暗号</b></wave>，要么会<b>强化</b>话语的含义，要么会将其<b>改变</b>，甚至彻底<b>颠倒</b>。</i>
+line:0da6825,scene2_outro,117,Inquisitor: <i>I’ll decide on which <wave><b>secret signal</b></wave> to use first.</i>,Inquisitor: <i>我得先决定好要打出哪一个<wave><b>秘密暗号</b></wave>。</i>
+line:05ed022,scene2_outro,118,"Inquisitor: <i>That way I can stay polite and superficial in words, while the intended message is conveyed through signals.</i>",Inquisitor: <i>如此一来，我便能在言辞上保持客套与敷衍，同时借由暗号传递真正的意思。</i>
+line:056b660,scene2_outro,119,Inquisitor: <i>Oh! And I must be sly and use the signals that will attract the attention of the conspirator…</i>,Inquisitor: <i>噢！而且我还得用点巧劲，打出能够引起那名逆谋分子注意的暗号……</i>
+line:0de168e,scene2_outro,120,Inquisitor: <i>But it’s impossible to please everyone. I should choose a strategy with my replies and follow it closely.</i>,Inquisitor: <i>但想要面面俱到是不可能的。我得为自己的回答选定一套策略，并贯彻到底。</i>
+line:0a398dd,scene2_reply_1,129,"Inquisitor: Yes, the benefits of joining Stulti et Avari are numerous! Every noble gentleman of the Empire who wishes to be in the know strives to join the society.",Inquisitor: 是啊，加入“愚昧与贪婪之徒”的益处数不胜数！帝国内凡是渴望通晓内情的体面绅士，无不梦寐以求能够跻身本社。
+line:0a4a4e3,scene2_reply_2,139,Inquisitor: I must confess I also have a keen interest in fashion! I am looking forward to taking pointers from the vogue members of Stulti et Avari.,Inquisitor: 实不相瞒，我对时尚同样兴致盎然！正盼着向“愚昧与贪婪之徒”中诸位引领风潮的同道讨教一二呢。
+line:055c6de,scene2_reply_3,149,Inquisitor: Oh… The reasons are numerous! I shall be delighted to speak on this in more detail later.,Inquisitor: 噢……缘由可谓不胜枚举！容我稍后再与诸位细细道来，定当奉告。
+line:07befa8,scene2_reply_4,159,Inquisitor: Stulti et Avari is the frontline of the Empire’s political battle. And I am but a humble conscript…,Inquisitor: “愚昧与贪婪之徒”乃是帝国政治角力的最前线。而我，不过是一名受召入伍的区区小卒罢了……
+line:0702233,scene2_reply_5,169,Inquisitor: My reason is simple. I have always been interested in the political life of the Empire. Its twists and turns are a great concern of mine…,Inquisitor: 我的理由很简单。我向来对帝国的政治生态深感兴趣。其中的风云变幻，无不令我牵肠挂肚……
+line:0fb12ab,scene2_reply_6,179,Inquisitor: My reasons aren’t unique. I will assure you they align with all of yours perfectly!,Inquisitor: 我的理由并无特别之处。但我敢向诸位保证，我的目标与在座各位可谓不谋而合！
+line:0253feb,scene2_5_reply_1,189,Inquisitor: Patriotism is a virtue. And virtues is what our glorious Empire has been built on.,Inquisitor: 爱国乃是一种美德。而我们荣耀的帝国，正是建立在美德的基石之上。
+line:0591555,scene2_5_reply_2,200,Inquisitor: Patriotism is a noble idea. And our glorious Empire has been built on the noble ideas of its noble people.,Inquisitor: 爱国乃是一种高尚的理念。而我们荣耀的帝国，正是建立在其高尚臣民的高尚理念之上。
+line:03c490d,scene2_5_reply_3,211,Inquisitor: I tirelessly serve the Empire. As is the duty of each and every one of her citizens.,Inquisitor: 我不知疲倦地为帝国效劳。正如她的每一位公民皆当尽此本分。
+line:0142a50,scene2_5_reply_4,222,Inquisitor: My duty is to serve the Empire with all I have! As is the duty of each and every one of her citizens.,Inquisitor: 倾尽所有为帝国效命，乃是我的天职！亦是她的每一位公民理当恪守的本分。
+line:0040668,scene2_5_reply_5,233,Inquisitor: Our glorious Empire has been around for millenia. And I firmly believe it is our duty as her sons and daughters to preserve its rich history and culture.,Inquisitor: 我们荣耀的帝国已屹立千载。我坚信，守护她底蕴深厚的历史与文化，是我们身为帝国儿女的职责所在。
+line:0b736e6,scene2_5_reply_6,244,Inquisitor: Our glorious Empire has been around for millenia. Our duty as her sons and daughters is to protect her.,Inquisitor: 我们荣耀的帝国已屹立千载。保卫她的安全，正是我们身为帝国儿女的职责所在。
+line:06932df,scene2_5_5_reply_1,254,"Inquisitor: All connections are beneficial, of course. This is the reason I have been so delighted to join Stulti et Avari.",Inquisitor: 广结人脉自然有百利而无一害。正因如此，能够加入“愚昧与贪婪之徒”，我才深感荣幸。
+line:08ca76a,scene2_5_5_reply_2,265,Inquisitor: Most… connections are beneficial. This is the reason I have been so delighted to join Stulti et Avari.,Inquisitor: 大多数……人脉都是大有裨益的。正因如此，能够加入“愚昧与贪婪之徒”，我才深感荣幸。
+line:003e215,scene2_5_5_reply_3,276,"Inquisitor: The more… discreet the friendship, the more diverting it becomes to indulge, do you not agree?",Inquisitor: 情谊越是……隐秘，沉溺其中便越是妙趣横生，诸位以为然否？
+line:0f040ca,scene2_5_5_reply_4,287,"Inquisitor: To put it frankly, I have an aptitude for seeking new connections and I do so with aggressive vigor.",Inquisitor: 坦白说，我天生擅长结交新朋友，且在这方面向来是不遗余力、锐意进取的。
+line:060d862,scene2_5_5_reply_5,298,"Inquisitor: Oh, absolutely! My current connections have been incredibly beneficial and would prefer it to stay that way.",Inquisitor: 噢，那是自然！我现有的人脉早已令我获益匪浅，而我也更愿意维持这一现状。
+line:098bdba,scene2_5_5_reply_6,309,"Inquisitor: Oh, new connections don’t scare me. The way they can lead to friendship just as easily as they lead to conflict… is rather diverting.",Inquisitor: 噢，结交新人脉可吓不倒我。人际关系既能轻易化作友谊，亦能随时演变成冲突……这本身就颇为耐人寻味。
+line:03d60ab,scene2_5_5_5_reply_1,335,"Inquisitor: The Emperor is a wise man… If he hadn’t passed that law, I might have had to lobby for it, so I would have an excuse to give you compliments every day.",Inquisitor: 皇帝陛下当真圣明……倘若他没有颁布这条法令，只怕我也得亲自去游说促成此事，好让我每天都有借口向您献上赞美。
+line:0a5cc5d,scene2_5_5_5_reply_2,346,"Inquisitor: I find this new law quite charming. As well as you, <color=#39a5a8>Stultus Сapriciosus</color>.",Inquisitor: 我觉得这条新法令实在迷人得很。正如您一样迷人，<color=#39a5a8>怪诞愚人</color>。
+line:05035cb,scene2_5_5_5_reply_3,357,"Inquisitor: You are a witty woman, <color=#39a5a8>Stultus Сapriciosus</color>! I wonder if you can make other men fall for this elaborate trap…",Inquisitor: 您真是一位机敏过人的女子，<color=#39a5a8>怪诞愚人</color>！只是不知，您这精心编织的圈套，是否也能让其他男人乖乖中计呢……
+line:04cf7be,scene2_5_5_5_reply_4,368,Inquisitor: That law is hardly necessary when I have the pleasure of conversing with a woman of such wit and beauty!,Inquisitor: 有幸与如此才貌双全的佳人畅谈，又何须什么法令来催促我献上赞美呢！
+line:0608a24,scene2_5_5_5_reply_5,379,"Inquisitor: Well, I consider myself a lawful citizen, of course. Especially if it gives me an excuse to shower you with compliments, my fair lady.",Inquisitor: 唔，我自然自诩为奉公守法的良民。尤其当这条法令能让我名正言顺地向您倾吐赞美之词时，更是如此，我美丽的夫人。
+line:0f0f36f,scene2_5_5_5_reply_6,390,"Inquisitor: Breaking the laws of the Empire means earning yourself a death penalty. And you are to die for, <color=#39a5a8>Stultus Сapriciosus</color>.",Inquisitor: 违抗帝国律法意味着招致死罪。而您当真是美得“要命”，<color=#39a5a8>怪诞愚人</color>。
+line:03d25b4,scene3_reply_1,400,Inquisitor: I believe in the Emperor’s wisdom! He has the best interests of our nation in mind. I can’t wait for him to pass more of those equitable and beneficial laws!,Inquisitor: 我深信皇帝陛下的圣明！他一心为江山社稷着想。我简直迫不及待想看到他颁布更多这般公正而又利国利民的法令了！
+line:0ce76db,scene3_reply_2,410,Inquisitor: I believe in the Emperor’s wisdom! He has the best interests of our nation in mind. I can’t wait for him to pass more of those equitable and beneficial laws!,Inquisitor: 我深信皇帝陛下的圣明！他一心为江山社稷着想。我简直迫不及待想看到他颁布更多这般公正而又利国利民的法令了！
+line:08ca37b,scene3_reply_3,420,"Inquisitor: I do not wish to challenge the Emperor’s decisions… After all, he has the best interests of our nation in mind. I can’t wait for him to pass more of those equitable and beneficial laws!",Inquisitor: 我绝无质疑皇帝陛下圣断之意……毕竟，他一心为江山社稷着想。我简直迫不及待想看到他颁布更多这般公正而又利国利民的法令了！
+line:04ac6ff,scene3_reply_4,431,Inquisitor: It’s the Emperor’s duty to pass more of those equitable and beneficial laws. And it is our duty to… react to them accordingly.,Inquisitor: 颁布更多这般公正而又利国利民的法令，乃是皇帝陛下的职责。而我们的职责，则是……对此作出相应的回应。
+line:0683a9a,scene3_reply_5,441,Inquisitor: I believe in the Emperor’s wisdom! He has the best interests of our nation in mind. I can’t wait for him to pass more of those equitable and beneficial laws!,Inquisitor: 我深信皇帝陛下的圣明！他一心为江山社稷着想。我简直迫不及待想看到他颁布更多这般公正而又利国利民的法令了！
+line:0883836,scene3_reply_6,451,Inquisitor: The Emperor’s wisdom is indubitable. I wonder what we can do as a nation to help him come up with even more equitable and beneficial laws…,Inquisitor: 皇帝陛下的圣明毋庸置疑。我倒在想，举国上下该做些什么，才能协助陛下想出更多公正而又利国利民的法令呢……
+line:001d76c,scene3_5_reply_1,461,"Inquisitor: Modesty is a virtue, therefore no unbuttoning hussar’s uniforms… I suppose? The logic escapes me, but I am certain it exists.",Inquisitor: 端庄克己乃是一种美德，所以才严禁解开骠骑兵的军服衣扣……大概是这样吧？其中的逻辑我虽参不透，但想必定有其深意。
+line:07daed0,scene3_5_reply_2,472,"Inquisitor: The Emperor knows best, of course. If there is to be no unbuttoning… I suppose there is nothing we, common folk, can do…",Inquisitor: 皇帝陛下自然最清楚孰是孰非。既然圣意不许解开衣扣……那我们这些升斗小民，怕也是无能为力了……
+line:0bd4176,scene3_5_reply_3,483,Inquisitor: I do not believe I possess enough qualifications to judge the Emperor’s choices. …Or his fashion sense.,Inquisitor: 我自忖才疏学浅，不配对皇帝陛下的决断妄加评判。……对他的时尚品味亦然。
+line:08436a6,scene3_5_reply_4,494,Inquisitor: I believe there is nothing wrong with a little unbuttoning. Maybe there is a way to repeal the law?,Inquisitor: 我倒觉得，稍稍解开几颗衣扣也无伤大雅。不知是否有什么法子能废止这条法令？
+line:0725d65,scene3_5_reply_5,505,Inquisitor: The Emperor is a paragon of modesty. All hussars should follow his example and forget all about unbuttoning!,Inquisitor: 皇帝陛下乃是端庄克己的典范。所有骠骑兵都当以陛下为楷模，把解开衣扣的念头彻底抛诸脑后！
+line:02232c0,scene3_5_reply_6,516,"Inquisitor: The Emperor knows best, of course. However, I believe there is nothing wrong with a little unbuttoning…",Inquisitor: 皇帝陛下自然最清楚孰是孰非。不过，我倒觉得稍稍解开几颗衣扣也无伤大雅……
+line:0469df8,scene4_reply_1,525,Inquisitor: I am but a humble citizen. The Emperor is my guiding light and I support his decisions with every fiber of my being.,Inquisitor: 我不过是一介草民。皇帝陛下便是指引我的明灯，我愿倾尽全副身心拥护他的每一项决断。
+line:0e90db1,scene4_reply_2,536,Inquisitor: I am but a humble citizen. The Emperor is my guiding light and I support his decisions with every fiber of my being.,Inquisitor: 我不过是一介草民。皇帝陛下便是指引我的明灯，我愿倾尽全副身心拥护他的每一项决断。
+line:0623e01,scene4_reply_3,546,Inquisitor: The Emperor’s mind works in mysterious ways… It is not my place to question his decisions…,Inquisitor: 皇帝陛下的圣心高深莫测……我可不敢越俎代庖，妄议他的决断……
+line:041078f,scene4_reply_4,557,"Inquisitor: The times of war require that the whole Empire comes together. We must support the Emperor, with words and actions alike.",Inquisitor: 值此战时，更需举国上下同心协力。无论是言辞还是行动，我们都必须坚定拥护皇帝陛下。
+line:0dd2815,scene4_reply_5,567,"Inquisitor: The Empire has been prosperous thanks to tradition and unity, which the Emperor upholds. All his decisions will surely bring us success and prosperity.",Inquisitor: 帝国之所以繁荣昌盛，皆赖皇帝陛下所捍卫的传统与团结。他的一切决断，定能为我们带来胜利与强盛。
+line:09b6236,scene4_reply_6,577,"Inquisitor: The Empire has been prosperous thanks to tradition and unity, which the Emperor upholds. However… some unruly individuals are still willing to stir conflict…",Inquisitor: 帝国之所以繁荣昌盛，皆赖皇帝陛下所捍卫的传统与团结。然而……仍有一些不法之徒蠢蠢欲动，妄图挑起争端……
+line:0080761,scene4_5_reply_1,588,Inquisitor: Like you said—purely hypothetically—I believe there are many methods to influence the Emperor’s stance. I would just have to be… a little <wave>creative</wave>.,Inquisitor: 正如您所言——纯粹是假设——我相信能够左右皇帝陛下立场的手段不在少数。只需我稍微……发挥一点<wave>巧思</wave>罢了。
+line:031daae,scene4_5_reply_2,600,Inquisitor: Surely there are methods to change the Emperor’s mind. Perhaps something could be done.,Inquisitor: 想必总有办法能改变皇帝陛下的心意。或许我们真能做些什么。
+line:042d9b8,scene4_5_reply_3,611,Inquisitor: Like you said—purely hypothetically—I believe there are many methods to influence the Emperor’s stance. Alas! I do not have an opinion on the matter whatsoever!,Inquisitor: 正如您所言——纯粹是假设——我相信能够左右皇帝陛下立场的手段不在少数。只可惜！本人在这件事上毫无主见可言！
+line:08415fc,scene4_5_reply_4,622,Inquisitor: Hmm… I wonder if it is possible to influence the Emperor’s stance. If only there was a way to act…,Inquisitor: 唔……我倒真想知道，究竟有没有可能左右皇帝陛下的立场。倘若真有办法采取行动就好了……
+line:042083b,scene4_5_reply_5,634,Inquisitor: The Emperor’s stance is final. I do not believe it could be influenced so easily.,Inquisitor: 皇帝陛下的立场一经决断便不可动摇。我以为，圣意绝非那般容易受人左右的。
+line:01aa682,scene4_5_reply_6,646,Inquisitor: The Emperor’s stance is not to be questioned. I would not recommend doubting him…,Inquisitor: 皇帝陛下的立场不容置疑。我劝诸位还是莫要轻易怀疑陛下为妙……
+line:09bb731,scene4_5_5_reply_1,657,"Inquisitor: Naturally, I agree! The Emperor is the heart of the Empire. Without him the nation will fall into chaos.",Inquisitor: 我自然深表赞同！皇帝陛下乃是帝国的心脏。一旦失去陛下，江山必将陷入一片混乱。
+line:042eb78,scene4_5_5_reply_2,668,"Inquisitor: Naturally, I agree! The Emperor is the heart of the Empire. Without him the nation will fall into chaos.",Inquisitor: 我自然深表赞同！皇帝陛下乃是帝国的心脏。一旦失去陛下，江山必将陷入一片混乱。
+line:0815e0e,scene4_5_5_reply_3,679,"Inquisitor: Naturally, I agree! Who knows what will happen if the Empire loses its Emperor…",Inquisitor: 我自然深表赞同！一旦帝国失去了皇帝陛下，天知道会闹出什么乱子来……
+line:041aa6b,scene4_5_5_reply_4,691,"Inquisitor: Naturally, I agree! The Emperor is the heart of the Empire. I would do anything in my power to maintain his authority.",Inquisitor: 我自然深表赞同！皇帝陛下乃是帝国的心脏。为了维护陛下的威权，我愿竭尽全力，在所不惜。
+line:0216f76,scene4_5_5_reply_5,703,"Inquisitor: Naturally, I agree! The Emperor is the heart of the Empire. It is our duty to maintain his authority.",Inquisitor: 我自然深表赞同！皇帝陛下乃是帝国的心脏。维护陛下的威权，正是我辈的本分。
+line:0b0ea02,scene4_5_5_reply_6,714,"Inquisitor: Naturally, I agree! The Emperor is the heart of the Empire. We cannot possibly <shake>remove</shake> the heart… Can we?",Inquisitor: 我自然深表赞同！皇帝陛下乃是帝国的心脏。我们总不可能把心脏给<shake>摘除</shake>吧……难道不是吗？
+line:08de0c3,scene5_reply_1,724,Inquisitor: …,Inquisitor: ……
+line:056a11e,scene5_reply_2,735,Inquisitor: …,Inquisitor: ……
+line:0441abf,scene5_reply_3,745,Inquisitor: …,Inquisitor: ……
+line:064d36e,scene5_reply_4,756,Inquisitor: …,Inquisitor: ……
+line:03ec9f3,scene5_reply_5,766,Inquisitor: …,Inquisitor: ……
+line:0a1ab58,scene5_reply_6,776,Inquisitor: …,Inquisitor: ……
+line:06e6f30,scene6_outro_Emperor,785,Inquisitor: <i>Those signals… “I offer a rendezvous.”</i>,Inquisitor: <i>那些暗号是……“我提议私下密会。”</i>
+line:0da78ec,scene6_outro_Emperor,786,Inquisitor: <i><color=#0a3c52><b>Stultus Arrogans</b></color> is inviting me to meet in secret!</i>,Inquisitor: <i><color=#0a3c52><b>狂妄愚人</b></color>在邀我私下密会！</i>
+line:0f0daba,scene6_outro_Emperor,787,"Inquisitor: <i>To be honest, with all those secret signals and masks…</i>",Inquisitor: <i>老实说，隔着这一重重秘密暗号和假面……</i>
+line:0b410d6,scene6_outro_Emperor,788,Inquisitor: <i>I still have no idea who the real conspirator behind the Emperor's impending assasination is!</i>,Inquisitor: <i>我到现在也还没摸清，究竟谁才是企图行刺皇帝陛下的幕后真凶！</i>
+line:01252e4,scene6_outro_Emperor,789,Inquisitor: <i>But this is my chance to strike! <color=#0a3c52>Stultus Arrogans</color> and I will be alone so no one can interfere.</i>,Inquisitor: <i>但这正是我出手的大好时机！届时只有我与<color=#0a3c52>狂妄愚人</color>独处，绝无人能够阻挠。</i>
+line:0865798,scene6_outro_Emperor,790,Inquisitor: <i>Let’s hope he is the right choice!</i>,Inquisitor: <i>但愿我没有找错目标！</i>
+line:0f9f570,scene6_outro_Emperor,792,Inquisitor: Inquisitor: Away from prying eyes at last…,Inquisitor: 总算避开所有耳目了……
+line:0e4fc38,scene6_outro_Emperor,793,"Inquisitor: Inquisitor: Die, you foul conspirator! You shall not harm the Emperor!",Inquisitor: 受死吧，你这卑劣的逆贼！休想伤及皇帝陛下分毫！
+line:01a4a05,scene6_outro_Emperor,795,Inquisitor: Inquisitor: Whew… The danger has passed.,Inquisitor: 呼……危机总算解除了。
+line:0e1af55,scene6_outro_Emperor,796,"Inquisitor: Inquisitor: Thanks to my swift actions, the conspirator was timely disposed of.",Inquisitor: 幸得我果断出手，及时除掉了这名逆贼。
+line:0a9a2d2,scene6_outro_Emperor,797,Inquisitor: Inquisitor: I wonder what that vile bastard looked like…,Inquisitor: 我倒要瞧瞧，这个卑鄙的混账究竟长什么模样……
+line:077cab1,scene6_outro_Emperor,799,Inquisitor: Inquisitor: This can’t be… <shake>The Emperor</shake>?!,Inquisitor: 怎么可能……<shake>皇帝陛下</shake>？！
+line:0367fb8,scene6_outro_Emperor,800,Inquisitor: Inquisitor: Oh no…,Inquisitor: 糟了……
+line:0fc591b,scene6_outro_Emperor,801,Inquisitor: Regrettably… the Inquisition had failed its secret mission…,Inquisitor: 遗憾的是……异端审判庭的秘密任务终究以失败告终……
+line:0c8a447,scene6_outro_Emperor,802,Inquisitor: <shake>And the Emperor was assassinated</shake>.,Inquisitor: <shake>而皇帝陛下也遇刺身亡了</shake>。
+line:0b4d394,scene6_outro_Twink,811,Inquisitor: <i>Those signals… “I offer a rendezvous.”</i>,Inquisitor: <i>那些暗号是……“我提议私下密会。”</i>
+line:044f05d,scene6_outro_Twink,812,Inquisitor: <i><color=#ba2c7e><b>Stultus Frivolus</b></color> is inviting me to meet in secret!</i>,Inquisitor: <i><color=#ba2c7e><b>轻佻愚人</b></color>在邀我私下密会！</i>
+line:02eaf75,scene6_outro_Twink,813,"Inquisitor: <i>To be honest, with all those secret signals and masks…</i>",Inquisitor: <i>老实说，隔着这一重重秘密暗号和假面……</i>
+line:0ae19b6,scene6_outro_Twink,814,Inquisitor: <i>I still have no idea who the real conspirator behind the Emperor's impending assasination is!</i>,Inquisitor: <i>我到现在也还没摸清，究竟谁才是企图行刺皇帝陛下的幕后真凶！</i>
+line:0b90fb8,scene6_outro_Twink,815,Inquisitor: <i>But this is my chance to strike! <color=#ba2c7e>Stultus Frivolus</color> and I will be alone so no one can interfere. </i>,Inquisitor: <i>但这正是我出手的大好时机！届时只有我与<color=#ba2c7e>轻佻愚人</color>独处，绝无人能够阻挠。 </i>
+line:08c6ea0,scene6_outro_Twink,816,Inquisitor: <i>Let’s hope he is the right choice!</i>,Inquisitor: <i>但愿我没有找错目标！</i>
+line:071fcf9,scene6_outro_Twink,818,Inquisitor: Inquisitor: Away from prying eyes at last…,Inquisitor: 总算避开所有耳目了……
+line:0af0fcd,scene6_outro_Twink,819,"Inquisitor: Inquisitor: Die, you foul conspirator! You shall not harm the Emperor!",Inquisitor: 受死吧，你这卑劣的逆贼！休想伤及皇帝陛下分毫！
+line:0254f22,scene6_outro_Twink,821,"Stultus Frivolus: <color=#ba2c7e>Stultus Frivolus</color>: I’m not a conspirator, you moron! I’m with the Inquisition!",Stultus Frivolus: <color=#ba2c7e>轻佻愚人</color>：我可不是什么逆贼，你这蠢货！我是异端审判庭的人！
+line:006da28,scene6_outro_Twink,822,Inquisitor: Inquisitor: That can’t be! I’m with the Inquisition too!,Inquisitor: 怎么可能！我也是异端审判庭的人！
+line:0c02d00,scene6_outro_Twink,823,Stultus Frivolus: <color=#ba2c7e>Stultus Frivolus</color>: But I thought you were a conspirator!,Stultus Frivolus: <color=#ba2c7e>轻佻愚人</color>：可我还以为你才是逆贼呢！
+line:05c3f59,scene6_outro_Twink,824,Inquisitor: Inquisitor: Oh no…,Inquisitor: 糟了……
+line:00c5773,scene6_outro_Twink,826,Inquisitor: Regrettably… the Inquisition had failed its secret mission…,Inquisitor: 遗憾的是……异端审判庭的秘密任务终究以失败告终……
+line:0f655e2,scene6_outro_Twink,827,Inquisitor: <shake>And the Emperor was assassinated</shake>.,Inquisitor: <shake>而皇帝陛下也遇刺身亡了</shake>。
+line:01bbc46,scene6_outro_Lady,836,Inquisitor: <i>Those signals… “I offer a rendezvous.”</i>,Inquisitor: <i>那些暗号是……“我提议私下密会。”</i>
+line:0de1800,scene6_outro_Lady,837,Inquisitor: <i><color=#39a5a8><b>Stultus Сapriciosus</b></color> is inviting me to meet in secret!</i>,Inquisitor: <i><color=#39a5a8><b>怪诞愚人</b></color>在邀我私下密会！</i>
+line:0e1ca89,scene6_outro_Lady,838,"Inquisitor: <i>To be honest, with all those secret signals and masks…</i>",Inquisitor: <i>老实说，隔着这一重重秘密暗号和假面……</i>
+line:0aa43bd,scene6_outro_Lady,839,Inquisitor: <i>I still have no idea who the real conspirator behind the Emperor's impending assasination is!</i>,Inquisitor: <i>我到现在也还没摸清，究竟谁才是企图行刺皇帝陛下的幕后真凶！</i>
+line:0c092a9,scene6_outro_Lady,840,Inquisitor: <i>But this is my chance to strike! <color=#39a5a8>Stultus Сapriciosus</color> and I will be alone so no one can interfere.</i>,Inquisitor: <i>但这正是我出手的大好时机！届时只有我与<color=#39a5a8>怪诞愚人</color>独处，绝无人能够阻挠。</i>
+line:0d2985f,scene6_outro_Lady,841,Inquisitor: <i>Let’s hope she is the right choice!</i>,Inquisitor: <i>但愿她正是我要找的目标！</i>
+line:002af28,scene6_outro_Lady,843,Inquisitor: Inquisitor: Away from prying eyes at last…,Inquisitor: 总算避开所有耳目了……
+line:0aa877b,scene6_outro_Lady,844,"Inquisitor: Inquisitor: Die, you foul conspirator! You shall not harm the Emperor!",Inquisitor: 受死吧，你这卑劣的逆贼！休想伤及皇帝陛下分毫！
+line:053f68a,scene6_outro_Lady,846,"Stultus Сapriciosus: <color=#39a5a8>Stultus Сapriciosus</color>: You are so clever, {0}… You’ve figured me out!",Stultus Сapriciosus: <color=#39a5a8>怪诞愚人</color>：你可真聪明呀，{0}……居然把我看穿了！
+line:01f87c9,scene6_outro_Lady,847,"Stultus Сapriciosus: <color=#39a5a8>Stultus Сapriciosus</color>: Unfortunately, I have figured you out as well…",Stultus Сapriciosus: <color=#39a5a8>怪诞愚人</color>：只可惜，我也同样把你看穿了……
+line:0bc8220,scene6_outro_Lady,848,"Stultus Сapriciosus: <color=#39a5a8>Stultus Сapriciosus</color>: Had you been just a bit cleverer, you wouldn’t have meddled in my affairs.",Stultus Сapriciosus: <color=#39a5a8>怪诞愚人</color>：倘若你还能再聪明那么一点点，当初就不该多管我的闲事。
+line:08a208c,scene6_outro_Lady,849,Inquisitor: Inquisitor: Gah! Oh no…,Inquisitor: 呃啊！不好……
+line:05d0c02,scene6_outro_Lady,851,Inquisitor: Regrettably… the Inquisition had failed its secret mission…,Inquisitor: 遗憾的是……异端审判庭的秘密任务终究以失败告终……
+line:0005c7d,scene6_outro_Lady,852,Inquisitor: And the Emperor was assassinated.,Inquisitor: 而皇帝陛下也遇刺身亡了。
+line:0404f98,Emissary_office_bookshelf,14,Inquisitor: <i>The Emissary's library is so vast and rich… A genuine marvel!</i>,Inquisitor: <i>圣使大人的藏书室如此浩瀚丰赡……当真是一大奇观！</i>
+line:0b89fac,Emissary_office_bookshelf,16,Inquisitor: <i>I can only hope to get my hands on these tomes someday.</i>,Inquisitor: <i>真盼着有朝一日，我也能亲手翻阅这些宏篇巨著。</i>
+line:0f1b8d0,Emissary_office_bookshelf,24,"""Holy Voice"": Don’t succumb to envy, my child. His Holiness’s hands have not touched those either. E-he-he!","""Holy Voice"": 莫要心生嫉妒，我的孩子。即便是圣座大人的双手，也从未碰过这些书卷呢。咿嘻嘻！"
+line:0be3022,Emissary_office_bookshelf,26,"Inquisitor: <i>Huh? What do you mean, augur?</i>",Inquisitor: <i>咦？神谕使，您这话是什么意思？</i>
+line:02cca64,Emissary_office_bookshelf,27,"""Holy Voice"": See the layer of dust? Emissary hasn’t laid a finger on the books.","""Holy Voice"": 瞧见那层积灰了吗？圣使连一根指头都没碰过这些书。"
+line:0485d9f,Emissary_office_bookshelf,28,Inquisitor: <i>I’m… sure he’s read them a thousand times already.</i>,Inquisitor: <i>我……我确信他老人家早就把这些书读过上千遍了。</i>
+line:0d51cbf,Emissary_office_bookshelf,29,"""Holy Voice"": Ah, look! The pages aren’t even cut yet.","""Holy Voice"": 啊，你瞧！这些书连书页都还没裁开呢。"
+line:05a6b36,Emissary_office_bookshelf,30,Inquisitor: <i>Let me see! …You’re right. These are unopened…</i>,Inquisitor: <i>让我看看！……您说得没错，确实还未开封……</i>
+line:069eed4,Emissary_office_bookshelf,32,"Inquisitor: <i>Ahem! Well, His Holiness is a busy man who rarely finds time for a leisurely read.</i>",Inquisitor: <i>咳哼！不管怎么说，圣座大人日理万机，难得有闲暇品读书卷。</i>
+line:0e3584a,Emissary_office_bookshelf,33,"""Holy Voice"": Wonder if he finds time for a work read either. You think he’s going to at least skim your report or just have you recite it?","""Holy Voice"": 就是不知他有没有时间读一读公务文书喽。你说，他好歹会粗略翻翻你的报告呢，还是干脆让你当面背诵一遍？"
+line:05b40a3,Emissary_office_bookshelf,35,"Inquisitor: <i>A-ah, look! That’s um… a limited copy of the tome I was hoping to acquire!</i>",Inquisitor: <i>啊——快看！那、那不是我梦寐以求想要收藏的限量版典籍吗！</i>
+line:0e50349,Emissary_office_bookshelf,36,"""Holy Voice"": Huh? Oh, that famous Philosopher who wrote of the Iron Mother’s teachings?","""Holy Voice"": 嗯？噢，就是阐发“钢铁圣母”教义的那位著名“哲人”所著之书？"
+line:0e871cf,Emissary_office_bookshelf,38,Inquisitor: <i>He’s not just famous! He’s the father of the Church’s ideology!</i>,Inquisitor: <i>他可不只是著名而已！他乃是教会思想体系的奠基之父！</i>
+line:0ab8a73,Emissary_office_bookshelf,39,Inquisitor: <i>The way he interprets the Iron Mother’s postulates in his “Doctrine of the Concreteness of Goddess and Humanity” is...</i>,Inquisitor: <i>他在《神与人具体性之教义》中对钢铁圣母三大诫律的阐释，简直是……</i>
+line:0195981,Emissary_office_bookshelf,40,"""Holy Voice"": Ugh, now I’ve done it! There he goes again…","""Holy Voice"": 呃，这下我可自讨苦吃了！他又开始滔滔不绝了……"
+line:09f7f2f,Emissary_office_bookshelf,41,Inquisitor: <i>…but it’s “On Resistance to Evil by Force” that truly made his genius shine! Philosopher’s work is astounding!</i>,Inquisitor: <i>……但真正令其天才大放异彩的，还要数那部《论以武力抗击邪恶》！哲人的著作实在令人叹为观止！</i>
+line:07be7f6,Emissary_office_bookshelf,43,Inquisitor: <i>I bet this book right here is a personal gift from Philosopher to Emissary…</i>,Inquisitor: <i>我敢说，眼前这一本定是哲人亲手赠予圣使大人的私谊厚礼……</i>
+line:0e031ea,Emissary_office_bookshelf,44,"""Holy Voice"": He-he! Jealous?","""Holy Voice"": 嘻嘻！眼红啦？"
+line:0ddf33f,Emissary_office_bookshelf,46,Inquisitor: <i>Simply stating I’d be happy to meet Philosopher someday too.</i>,Inquisitor: <i>我只是说，倘若哪天我也能有幸拜会哲人一面，便心满意足了。</i>
+line:0c38a87,Emissary_office_bookshelf,48,Inquisitor: <i>But rumor has it he has retired somewhere far away from the Capital. I wonder where he’s now…</i>,Inquisitor: <i>不过坊间传闻，他早已隐退到远离帝都的某处去了。也不知他如今身在何方……</i>
+line:015c438,Emissary_office_bookshelf,58,Inquisitor: <i>Emissary’s bookshelf is so vast and impressive!</i>,Inquisitor: <i>圣使大人的书架真是浩如烟海，令人敬畏！</i>
+line:0bf3c9d,Emissary_office_bookshelf,60,Inquisitor: <i>Though it could use a bit of dusting…</i>,Inquisitor: <i>虽说确实该稍微掸掸灰了……</i>
+line:014887b,Emissary_office_emissary,83,"Emissary: Huh? Oh, Inquisitor. I suppose that report of yours is due.",Emissary: 嗯？噢，审判官。想来你那份报告已经到呈交的期限了。
+line:0244f50,Emissary_office_emissary,85,Emissary: Are you ready to recite it?,Emissary: 准备好向我口述了吗？
+line:0f3cc87,Emissary_office_emissary,87,I’m ready.,我准备好了。
+line:00249a1,Emissary_office_emissary,89,"Inquisitor: I’m ready, Your Holiness.",Inquisitor: 我准备好了，圣座大人。
+line:0e0224c,Emissary_office_emissary,91,"Emissary: Let’s hear it, my child.",Emissary: 说来听听吧，我的孩子。
+line:0a33987,Emissary_office_emissary,92,"Inquisitor: First, let me express my condolences. The Emperor was not only the nation’s light but also a dear friend to Your Holiness.",Inquisitor: 首先，请容我谨致哀悼。先皇陛下不仅是照耀帝国的明灯，更是圣座大人您的挚友。
+line:08a2289,Emissary_office_emissary,93,Inquisitor: Your loss is immeasurable and…,Inquisitor: 您的丧友之痛难以估量，而且……
+line:09bab25,Emissary_office_emissary,95,"Emissary: Yes, unfortunate, indeed.",Emissary: 是啊，确属不幸。
+line:069ab36,Emissary_office_emissary,97,Emissary: But the Emperor was a man of action. He would not have us dwell on these circumstances when there’re matters of state to discuss.,Emissary: 但先皇陛下向来是个实干之人。如今军国大事当前，他泉下有知，也绝不愿见我们沉溺于悲痛之中。
+line:08112fa,Emissary_office_emissary,98,Emissary: Ah… And I haven’t had the time to read the report but there’s no need for details. Give me a quick summary.,Emissary: 啊……我还没腾出工夫批阅你那份报告，不过也不必拘泥于枝节了。简明扼要地给我总结一下吧。
+line:0024f5b,Emissary_office_emissary,100,"Inquisitor: Naturally, Your Holiness… I’ll be brief.",Inquisitor: 谨遵钧命，圣座大人……容我长话短说。
+line:0cdbfde,Emissary_office_emissary,101,"Inquisitor: First of all, the general public’s opinion of the Church has been…",Inquisitor: 首先，坊间大众对教会的舆论风向近来一直……
+line:019b49a,Emissary_office_emissary,103,Emissary: Who cares about the general public? Tell me what those <shake>government rats</shake> have been up to. I know they’re plotting something.,Emissary: 谁管坊间大众怎么想？告诉我那帮<shake>官府鼠辈</shake>近来在搞什么名堂。我深知他们定在图谋不轨。
+line:0d96200,Emissary_office_emissary,105,"Inquisitor: Your judgement is sharp as ever, Your Holiness! The secular officials have indeed been conspiring behind your back.",Inquisitor: 圣座大人明察秋毫，一如既往！那帮世俗官僚确在背地里暗结阴谋。
+line:0b41401,Emissary_office_emissary,107,Inquisitor: They are already aware of your initiative to become a <color=#a33345>custodian for the future Empress</color>.,Inquisitor: 他们已经获悉您有意出任<color=#a33345>未来女皇的监护摄政</color>一职。
+line:07c95fb,Emissary_office_emissary,109,Inquisitor: And some have expressed their… <shake>dissent</shake>.,Inquisitor: 其中一些人已经流露出了……<shake>异议</shake>。
+line:002c6e1,Emissary_office_emissary,110,Emissary: Ah! Naturally. These short-sighted power-hungry paper pushers think I’m after the throne!,Emissary: 哈！意料之中。这帮目光短浅、贪恋权位的文牍蠢材，竟以为我是在觊觎皇位！
+line:0d1d692,Emissary_office_emissary,111,Emissary: While my concern is solely the young Princess’s well-being.,Emissary: 殊不知我一心挂念的，唯有年幼公主殿下的福祉安危。
+line:09a8e4a,Emissary_office_emissary,113,Emissary: I gave my word to the Emperor on his dying bed that I would guide his daughter.,Emissary: 先皇临终病榻之前，我曾亲口向他许诺，定会悉心辅佐他的女儿。
+line:0aefb95,Emissary_office_emissary,114,"Emissary: ...Until she is ready to fully take on all the responsibilities of a monarch, of course.",Emissary: ……当然，直至她羽翼丰满，足以独自肩负起君主的一切重任为止。
+line:0a0358b,Emissary_office_emissary,116,"Inquisitor: Your noble intentions are indisputable and do not require justification, Your Holiness.",Inquisitor: 圣座大人的一片丹心日月可鉴，断无自证之必要。
+line:03d93fa,Emissary_office_emissary,118,"Inquisitor: However, the government officials are convinced your ambition is to rule not alongside the young Empress, but in her stead.",Inquisitor: 然而，那帮朝廷官员却一口咬定，您的野心绝非辅佐年幼的女皇共治天下，而是企图取而代之。
+line:0b9586d,Emissary_office_emissary,120,Inquisitor: They are conspiring to weaken the Church’s influence.,Inquisitor: 他们正在暗中串联，图谋削弱教会的威权。
+line:005608c,Emissary_office_emissary,122,Emissary: I see... I suspect there’s been an urgent development?,Emissary: 原来如此……看样子，莫非又出了什么棘手的突发事态？
+line:0b0ced8,Emissary_office_emissary,126,"Inquisitor: Yes. An incident in the Capital, yesterday night.",Inquisitor: 是的。昨夜帝都发生了一起事端。
+line:0cb7032,Emissary_office_emissary,129,Inquisitor: A <color=#a33345>Rookie Inquisitor</color> was charged with murder and arrested.,Inquisitor: 一名<color=#a33345>新晋审判官</color>被冠以谋杀罪名，遭到了逮捕。
+line:062a824,Emissary_office_emissary,130,Emissary: Ha! What nonsense! The allegations are undoubtedly false.,Emissary: 哈！简直一派胡言！这等指控无疑是栽赃陷害。
+line:067ea1c,Emissary_office_emissary,132,Inquisitor: Undoubtedly! The investigation was all too swift and the trial is being held right now at the <color=#a33345>Metropolitan Court</color>.,Inquisitor: 千真万确！此案的侦办神速得反常，眼下正在<color=#a33345>帝都高等法院</color>开庭受审。
+line:050a339,Emissary_office_emissary,134,Inquisitor: What’s even more suspicious is that the mere rookie is trialled by none other than <dangle><color=#a33345>Procurator General</color></dangle> and <dangle><color=#a33345>Chief Justice</color></dangle>.,Inquisitor: 更令人起疑的是，负责审理这区区一名新人的，竟是<dangle><color=#a33345>总检察长</color></dangle>与<dangle><color=#a33345>首席大法官</color></dangle>这两位本人。
+line:0a4f7f6,Emissary_office_emissary,135,"Inquisitor: A bit too much for a routine trial of a third-rate servant of the Church, in my humble opinion.",Inquisitor: 依属下愚见，不过是一桩审理三流教会仆役的寻常案件，未免有些兴师动众了。
+line:0412b9f,Emissary_office_emissary,136,Emissary: Hm...,Emissary: 唔……
+line:0c7d73b,Emissary_office_emissary,137,"Emissary: This requires a proper investigation... By an unbiased, independent party.",Emissary: 此事必须彻查清楚……而且得交由公正不阿的独立一方来办。
+line:0f80579,Emissary_office_emissary,139,"Inquisitor: If I may be so bold, I’d be honored to volunteer for the task, Your Holiness.",Inquisitor: 属下斗胆，愿毛遂自荐担此重任，圣座大人。
+line:0ad3430,Emissary_office_emissary,141,"Emissary: I didn’t doubt you’d be willing, my child.",Emissary: 我早知你定会挺身而出，我的孩子。
+line:03edfe8,Emissary_office_emissary,142,Emissary: You are the Inquisition’s most valued and devout acolyte.,Emissary: 你乃是异端审判庭最受器重、也最为虔诚的侍从。
+line:06ffa4d,Emissary_office_emissary,143,Emissary: You always pursue <wave>the real truth</wave> and execute <color=#a33345>justice</color> with remarkable ruthlessness. And this is exactly what I require of you in this investigation!,Emissary: 你素来追寻<wave>真正的真相</wave>，更以雷厉风行的冷酷手腕践行<color=#a33345>正义</color>。而在这桩调查中，我所需要的正是你这等魄力！
+line:064ba3c,Emissary_office_emissary,145,"Emissary: Uncover the <color=#a33345>real truth</color>, Inquisitor. And <color=#a33345>execute justice</color>.",Emissary: 去揭开<color=#a33345>真正的真相</color>吧，审判官。然后<color=#a33345>践行正义</color>。
+line:0555ab2,Emissary_office_emissary,147,"Inquisitor: That goes without saying, Your Holiness, but…",Inquisitor: 自当万死不辞，圣座大人，只是……
+line:0b7f5f5,Emissary_office_emissary,148,Inquisitor: <color=#a33345>Procurator General</color> and <color=#a33345>Chief Justice</color>… Would it even be possible to pass holy judgement upon individuals of such magnitude?,Inquisitor: <color=#a33345>总检察长</color>与<color=#a33345>首席大法官</color>……似这等位高权重的人物，当真能够对其施以神圣裁决吗？
+line:0a59078,Emissary_office_emissary,149,Emissary: Absolutely.,Emissary: 绝无问题。
+line:0222285,Emissary_office_emissary,151,Inquisitor: ...,Inquisitor: ……
+line:0a92297,Emissary_office_emissary,153,"Emissary: I see there’s still doubt in your heart, my child…",Emissary: 我看得出，你心中尚存疑虑，我的孩子……
+line:041329e,Emissary_office_emissary,154,Emissary: Tell me: what are the Iron Mother’s <wave>three postulates</wave>?,Emissary: 告诉我：钢铁圣母的<wave>三大诫律</wave>是什么？
+line:0711f0a,Emissary_office_emissary,156,Inquisitor: <wave>“<color=#a33345>Violence</color> is forbidden unless committed in the name of the Iron Mother.”</wave>,Inquisitor: <wave>“除奉钢铁圣母之名所行者外，禁止一切<color=#a33345>暴力</color>。”</wave>
+line:011a999,Emissary_office_emissary,158,Inquisitor: <wave>“<color=#a33345>Pleasure</color> is forbidden unless indulged to glorify the Iron Mother.”</wave>,Inquisitor: <wave>“除为颂扬钢铁圣母之荣光而享者外，禁止一切<color=#a33345>欢愉</color>。”</wave>
+line:020f079,Emissary_office_emissary,159,Inquisitor: <wave>“<color=#a33345>Knowledge</color> is forbidden unless it deepens the understanding of the Iron Mother’s teachings.”</wave>,Inquisitor: <wave>“除能加深对钢铁圣母教义之领悟者外，禁止一切<color=#a33345>求知</color>。”</wave>
+line:096c329,Emissary_office_emissary,161,"Emissary: Very good. Like always, these postulates are all you need to investigate and pass judgement.",Emissary: 很好。一如既往，你只需奉此三大诫律便可展开调查、降下裁决。
+line:0a427c5,Emissary_office_emissary,163,Emissary: You are the Inquisitor of the Church. Your goal is to <color=#a33345>exterminate heretics</color>. And this case is no different from any other.,Emissary: 你乃是教会的审判官。你的使命便是<color=#a33345>铲除异端</color>。而此案与过往任何案件并无二致。
+line:0c1f521,Emissary_office_emissary,164,Emissary: <color=#a33345>Procurator General</color> or <color=#a33345>Chief Justice</color>… One of them is undoubtedly a heretic working against the Church.,Emissary: <color=#a33345>总检察长</color>与<color=#a33345>首席大法官</color>……他们二人之中，必有一人是暗中与教会作对的异端分子。
+line:0f65152,Emissary_office_emissary,165,"Emissary: I don’t care which one is to blame, but someone has to answer for this.",Emissary: 究竟谁是罪魁祸首我并不在乎，但总得有人为此付出代价。
+line:06e0560,Emissary_office_emissary,166,Emissary: Uncover the culprit’s plot and bring their crimes to light.,Emissary: 去挖出真凶的阴谋，将他们的罪行昭告天下。
+line:0ac3a6b,Emissary_office_emissary,168,Inquisitor: Understood. Then I shall ready my Executors for work.,Inquisitor: 谨遵钧命。属下这便召集行刑官准备行事。
+line:053eaca,Emissary_office_emissary,170,"Emissary: Good, good. Finish your investigation by <color=#a33345>20:00</color>.",Emissary: 好，很好。务必在<color=#a33345>20:00</color>之前结束调查。
+line:07cf7e4,Emissary_office_emissary,172,"Emissary: By then I shall arrive to personally sanction the execution. Rest assured, my authority won’t be questioned.",Emissary: 届时我将亲临现场，批准处决。尽管放心，无人敢质疑我的威权。
+line:05711cc,Emissary_office_emissary,174,"Inquisitor: Ah! Forgive my moment of weakness, Your Holiness. It was foolish of me to doubt your indomitable influence.",Inquisitor: 啊！请宽恕属下一时的软弱，圣座大人。属下竟敢怀疑您那不可动摇的威望，实在愚不可及。
+line:0d6f481,Emissary_office_emissary,175,Inquisitor: I was simply worried since there hadn’t been a precedent yet.,Inquisitor: 属下只是有些忧心，只因此前从未有过这等先例。
+line:06af6e2,Emissary_office_emissary,177,"Emissary: Then we must create a precedent. Today we make history, my child!",Emissary: 那我们就亲手开创先例。今日，我们将共同书写历史，我的孩子！
+line:0ee6bfb,Emissary_office_emissary,179,"Inquisitor: Words most inspiring, Your Holiness! I’ll take my leave at once.",Inquisitor: 圣座大人一席话真令属下振聋发聩！属下这便告退。
+line:0517ac9,Emissary_office_emissary,182,Emissary: I’ll see you at <color=#a33345>20:00</color>. Now go.,Emissary: <color=#a33345>20:00</color>见。去吧。
+line:014b219,Emissary_office_emissary,189,"""Holy Voice"": What did I tell you? His Holiness values you highly!","""Holy Voice"": 我说什么来着？圣座大人对你可是器重得很呐！"
+line:0409162,Emissary_office_emissary,191,"Inquisitor: <i>Yes-yes, but there’s no time to dwell on my success. I need to focus on the new mission, augur!</i>",Inquisitor: <i>是啊是啊，不过眼下可没工夫沾沾自喜。我必须全神贯注投入新任务了，神谕使！</i>
+line:022386d,Emissary_office_emissary,192,"""Holy Voice"": E-he-he! That’s the spirit, pup!","""Holy Voice"": 咿嘻嘻！这才像话嘛，小家伙！"
+line:04b07ec,Emissary_office_emissary,193,"""Holy Voice"": Oh I sense a fi-i-ine execution coming! I can see it now—the bloody mess, the screams of despair, the <shake>righteous triumph</shake>!","""Holy Voice"": 噢，我已经嗅到一场精——彩绝伦的处决啦！那一幕仿佛已近在眼前——血肉模糊的惨状、绝望凄厉的哀嚎，还有<shake>正义的凯旋</shake>！"
+line:0c4b33f,Emissary_office_emissary,194,"""Holy Voice"": Whew, I can’t wait! But first let’s round up those Executors of yours.","""Holy Voice"": 呼，我简直等不及了！不过首先，咱们还是先把你手下那些行刑官召集起来吧。"
+line:03fe75a,Emissary_office_emissary,196,Inquisitor: <i>I’ll send a word to meet me at the Metropolitan Court immediately.</i>,Inquisitor: <i>我这就传令下去，叫他们即刻前往帝都高等法院与我汇合。</i>
+line:03a781f,Emissary_office_emissary,198,"""Holy Voice"": A fine start! Let’s do that, then hurry there ourselves.","""Holy Voice"": 好的开始！就这么办，然后咱们也赶紧动身过去吧。"
+line:0d5ba65,Emissary_office_emissary,207,Not yet...,还没准备好……
+line:06c8069,Emissary_office_emissary,209,"Inquisitor: Forgive me, I need a few more moments to prepare, Your Holiness…",Inquisitor: 请恕罪，属下还需要片刻时间准备，圣座大人……
+line:09a8217,Emissary_office_emissary,211,Emissary: Hurry it up!,Emissary: 动作快点！
+line:04419b4,Emissary_office_emissary,217,"Inquisitor: Your Holiness, if you may look at the report…",Inquisitor: 圣座大人，不知您是否方便过目一下这份报告……
+line:017dbbf,Emissary_office_emissary,218,Emissary: Need I repeat myself? I’m busy. Find something to occupy yourself with.,Emissary: 要我把话重复第二遍吗？我正忙着。自己找点事情打发时间去。
+line:0b65051,Emissary_office_garb,242,"Inquisitor: <i>Ah, Emissary’s official attire, a familiar sight.</i>",Inquisitor: <i>啊，圣使大人的正式礼袍，真是熟悉的景致。</i>
+line:023f8f2,Emissary_office_garb,248,"""Holy Voice"": Yes, he wears this thing to all ceremonies and official visits.","""Holy Voice"": 是啊，但凡遇上庆典仪轨或正式出访，他总要披挂这一身行头。"
+line:0a47b88,Emissary_office_garb,250,Inquisitor: <i>But to see it up close… The elegance of it…</i>,Inquisitor: <i>可如今近距离端详……这般雍容气度……</i>
+line:0536864,Emissary_office_garb,251,"""Holy Voice"": Does wonders for his height as well!","""Holy Voice"": 对他的身高更是大有裨益呢！"
+line:094499d,Emissary_office_garb,253,Inquisitor: <i>Hm?</i>,Inquisitor: <i>嗯？</i>
+line:05886c4,Emissary_office_garb,254,"""Holy Voice"": The headpiece! It’s so tall. Way to compensate, eh?","""Holy Voice"": 你瞧那顶冠冕！高耸入云。用来弥补身高不足倒是绝妙，是吧？"
+line:057a454,Emissary_office_garb,255,"""Holy Voice"": Makes sense why no one in the Church is allowed to wear tall hats.","""Holy Voice"": 也难怪教会上下严禁旁人佩戴高帽了。"
+line:0981841,Emissary_office_garb,257,Inquisitor: ...,Inquisitor: ……
+line:048c9ff,Emissary_office_garb,258,"Inquisitor: <i>As I was saying… Indeed, it’s an honor to be granted an audience with His Holiness in a less official setting.</i>",Inquisitor: <i>正如我方才所言……能在较为随意的私下场合蒙圣座大人赐见，实乃莫大的荣幸。</i>
+line:0ac450e,Emissary_office_garb,259,"""Holy Voice"": Indeed!","""Holy Voice"": 那可不！"
+line:044cdbd,Emissary_office_garb,268,Inquisitor: <i>The Emissary’s garb is so much flashier than any other Church robe.</i>,Inquisitor: <i>圣使大人的礼袍比起教会里任何其他法衣都要华贵夺目得多。</i>
+line:0aaddd5,Emissary_office_garb,270,"Inquisitor: <i>Naturally, the quality of my inquisitor’s garb can also hardly compare.</i>",Inquisitor: <i>我这身审判官制服的质地，自然更是难以望其项背。</i>
+line:0f23205,Emissary_office_news,292,Inquisitor: <i>Unrest across the Empire after the Emperor’s passing worries me.</i>,Inquisitor: <i>先皇驾崩后，帝国各地暗流涌动，实在令我忧心忡忡。</i>
+line:013f8f4,Emissary_office_news,294,Inquisitor: <i>What if our enemies dare attack the soon to be crowned Empress?</i>,Inquisitor: <i>倘若我们的敌人胆敢向即将加冕的女皇陛下发难，那该如何是好？</i>
+line:0eeb057,Emissary_office_news,300,"""Holy Voice"": There probably won’t be any conspiracies against the future Empress…","""Holy Voice"": 针对未来女皇的阴谋多半是不会有的……"
+line:0b077c3,Emissary_office_news,301,"""Holy Voice"": …but there’s an ongoing one against the Emissary and the Church.","""Holy Voice"": ……但针对圣使与教会的阴谋，眼下可正紧锣密鼓地进行着呢。"
+line:07d89c5,Emissary_office_news,303,Inquisitor: <i>And it’s all in my report! I have got to give it to His Holiness as soon as possible! Explain how serious the situation is.</i>,Inquisitor: <i>而这一切全都写在我的报告里了！我得尽快呈交圣座大人！向他陈明局势究竟有多严峻。</i>
+line:0760922,Emissary_office_news,304,Inquisitor: <i>And time is running out! The Emissary must be anxious to hear the news…</i>,Inquisitor: <i>而且时间紧迫！圣使大人定然也正焦急地等待着消息……</i>
+line:072e74d,Emissary_office_news,305,"""Holy Voice"": I don’t know, he looks quite relaxed. That chair seems so comfortable he might even doze off.","""Holy Voice"": 这我可说不准，他瞧着倒是悠闲得很。那把交椅看着舒坦极了，他怕是随时都会打起盹来呢。"
+line:070cc42,Emissary_office_news,307,"Inquisitor: <i>Rest assured, Your Holiness, I will fight with everything I’ve got against the foul conspirators!</i>",Inquisitor: <i>请圣座大人安心，属下必当倾尽全力，与那帮卑劣的逆谋分子死战到底！</i>
+line:07e10fd,Emissary_office_news,308,Inquisitor: <i>The Church will prevail.</i>,Inquisitor: <i>教会必胜。</i>
+line:0ee7915,Emissary_office_news,309,"""Holy Voice"": I’m pretty sure he’s snoring…","""Holy Voice"": 我敢笃定他已经在打呼噜了……"
+line:02bf379,Emissary_office_news,318,Inquisitor: <i>The latest news is concerning. The Emperor’s death has left the nation grieving and the Emissary’s enemies are plotting something big...</i>,Inquisitor: <i>最近的消息令人忧心。先皇驾崩令举国悲恸，而圣使大人的政敌们正在暗中酝酿一场大风暴……</i>
+line:0f74758,Emissary_office_news,320,"Inquisitor: <i><shake>Let them come!</shake> As long as I’m alive, nothing will harm His Holiness!</i>",Inquisitor: <i><shake>放马过来吧！</shake>只要我还有一口气在，就绝不容任何宵小伤及圣座大人分毫！</i>
+line:0469a1f,Emissary_office_portrait,344,"Inquisitor: <i>Did you know, augur? I was personally acquainted with the Artist, who drew this very portrait of the Emperor!</i>",Inquisitor: <i>神谕使，您可知道？绘制这幅先皇御像的画师，我曾与他有过私交呢！</i>
+line:00df186,Emissary_office_portrait,352,"""Holy Voice"": Ah, right. You had him tortured and executed, yes?","""Holy Voice"": 啊，对极了。后来正是你下令将他严刑拷打并处决的，是也不是？"
+line:0046fc9,Emissary_office_portrait,354,"""Holy Voice"": Did you at least ask for his autograph before the poor fellow croaked?","""Holy Voice"": 在那可怜虫断气之前，你好歹找他要过一张亲笔签名没有？"
+line:06ac442,Emissary_office_portrait,356,Inquisitor: <i>Um… No? I suppose I forgot.</i>,Inquisitor: <i>呃……没有吧？我想我大概是忘了。</i>
+line:0606b20,Emissary_office_portrait,357,"""Holy Voice"": Ha! You’re so impractical. Could have scored a good sum for it after the execution!","""Holy Voice"": 哈！你可真不讲究实际。等处决之后拿去转手，原本能卖出一大笔好价钱呢！"
+line:0e78c08,Emissary_office_portrait,359,"Inquisitor: <i>Hm… You’re right, augur!</i>",Inquisitor: <i>唔……您说得有理，神谕使！</i>
+line:040c15d,Emissary_office_portrait,361,"Inquisitor: <i>If I ever have to execute my favorite Musician too, I’ll remember to ask for his autograph first.</i>",Inquisitor: <i>倘若将来哪天我不得不处决我最喜爱的那位乐师，我一定记得先找他要张签名。</i>
+line:09ce5e0,Emissary_office_portrait,362,"""Holy Voice"": The portrait is a marvel though! Makes the Emperor look noble.","""Holy Voice"": 不过这幅肖像画确是一绝！把皇帝画得威严高贵极了。"
+line:03ef64c,Emissary_office_portrait,363,Inquisitor: <i>Yes-yes! Such a dignified figure…</i>,Inquisitor: <i>是啊是啊！何等凛然的王者风范……</i>
+line:07d2d13,Emissary_office_portrait,365,"Inquisitor: <i>Truly, the Emperor was taken before his time.</i>",Inquisitor: <i>先皇陛下当真是英年早逝，天不假年。</i>
+line:0ac8100,Emissary_office_portrait,366,Inquisitor: <i>An exemplary leader who brought his nation to greatness and prosperity.</i>,Inquisitor: <i>他是一位堪为表率的伟大君主，引领整个国家走向了强盛与繁荣。</i>
+line:03ac98d,Emissary_office_portrait,367,"""Holy Voice"": Oh yes! And he waged a fi-i-ine string of wars while at it! Bloody, gory, and oh so brutal!","""Holy Voice"": 噢，那可不！顺带还打了一连串精——彩绝伦的仗呢！血雨腥风、尸山血海，当真是残酷至极呀！"
+line:053d85b,Emissary_office_portrait,370,Inquisitor: <i>“Bloody”? “Gory”? And what do you mean “brutal”?</i>,Inquisitor: <i>“血雨腥风”？“尸山血海”？还有，您说“残酷至极”是什么意思？</i>
+line:05e1158,Emissary_office_portrait,372,"Inquisitor: <i>Those were holy wars, augur! Heroically fought for the greater cause.</i>",Inquisitor: <i>那些可都是神圣的战争，神谕使！是为了崇高大义而英勇奋战的壮举。</i>
+line:0af8dbb,Emissary_office_portrait,373,"""Holy Voice"": Sure, but they were also wickedly bloody! Outright demonic! And that’s a good thing, of course!","""Holy Voice"": 是是是，可那些仗打得也确实血腥邪门得很呐！简直如恶魔降世一般！当然啦，这可是一件大好事！"
+line:06f9b7b,Emissary_office_portrait,375,Inquisitor: <i>A good—?! Would you elaborate?</i>,Inquisitor: <i>大好——？！您能把话说清楚些吗？</i>
+line:08906b3,Emissary_office_portrait,376,"""Holy Voice"": U-u-uh… Sure. Let me try and phrase it better.","""Holy Voice"": 呃——好吧。容我换个更妥当的说法。"
+line:012bf14,Emissary_office_portrait,377,"""Holy Voice"": Remind me again: what does Iron Mother teach us about <color=#a33345>Violence?</color>","""Holy Voice"": 再提醒我一下：关于<color=#a33345>暴力</color>，钢铁圣母是如何教导我们的？"
+line:0de0c11,Emissary_office_portrait,378,"Inquisitor: <i>I’m not a child, augur! I know this all by heart!</i>",Inquisitor: <i>我又不是三岁孩童，神谕使！这些诫律我早就烂熟于心了！</i>
+line:0e5f222,Emissary_office_portrait,379,"""Holy Voice"": Oh, come on! This is a teaching moment! Indulge me, Inquisitor.","""Holy Voice"": 噢，别这样嘛！这可是借事喻理的好时候！就依我一回吧，审判官。"
+line:07fe857,Emissary_office_portrait,380,"Inquisitor: <i>Ah, fine… <wave>“Violence is forbidden unless committed in the name of the Iron Mother.”</wave></i>",Inquisitor: <i>唉，好吧……<wave>“除奉钢铁圣母之名所行者外，禁止一切暴力。”</wave></i>
+line:0ea8fdd,Emissary_office_portrait,381,"""Holy Voice"": And so it is! All those bloody wars were led in her name!","""Holy Voice"": 这不就结了！所有那些血腥的战争，皆是奉祂之名而打响的！"
+line:08a8614,Emissary_office_portrait,382,"""Holy Voice"": If it’s for Her benefit, then wars are a good thing.","""Holy Voice"": 只要于祂有益，战争便是一件善事。"
+line:09c5a01,Emissary_office_portrait,383,Inquisitor: <i>Even the bloodiest ones?</i>,Inquisitor: <i>哪怕是最血腥的战争也是如此？</i>
+line:00b8e95,Emissary_office_portrait,384,"""Holy Voice"": The <shake>bloodier</shake> the better!","""Holy Voice"": 越<shake>血腥</shake>便越美妙！"
+line:0e0fbb0,Emissary_office_portrait,386,Inquisitor: <i>Hm… An interesting perspective. I have not considered it.</i>,Inquisitor: <i>唔……倒是个耐人寻味的视角。我此前从未往这方面想过。</i>
+line:0a73c70,Emissary_office_portrait,387,"""Holy Voice"": That’s the augur of Her Ironness for you and all that. Full of never ending wisdom. You’re welcome, pup!","""Holy Voice"": 瞧见没，这就是“钢铁圣驾”座下的神谕使，诸如此类云云。满肚子都是无穷无尽的智慧。不用谢啦，小家伙！"
+line:08821b0,Emissary_office_portrait,388,Inquisitor: <i>I must say it makes me view the Emperor in a whole new light.</i>,Inquisitor: <i>不得不说，这让我对先皇陛下有了一番截然不同的认识。</i>
+line:0ab2d0f,Emissary_office_portrait,389,Inquisitor: <i>Especially considering he got advice from His Holiness.</i>,Inquisitor: <i>更何况，他生前一直仰赖圣座大人的建言献策。</i>
+line:080c62a,Emissary_office_portrait,390,"""Holy Voice"": Oh yes, didn't the Emissary personally advocate for all the wars the Empire led?","""Holy Voice"": 噢，对了，帝国发动的每一场战争，不都是圣使亲自极力主张的吗？"
+line:05062ae,Emissary_office_portrait,391,"Inquisitor: <i>I’m not sure sanctioning them as holy is the same as endorsing them, but…</i>",Inquisitor: <i>我倒不确定将战争核准为圣战是否等同于亲自鼓吹开战，不过……</i>
+line:0642360,Emissary_office_portrait,393,Inquisitor: <i>That reminds me! The Emperor was a close friend of His Holiness.</i>,Inquisitor: <i>这倒提醒我了！先皇陛下曾是圣座大人的莫逆之交。</i>
+line:065accd,Emissary_office_portrait,395,Inquisitor: <i>I must express my condolences before giving the report.</i>,Inquisitor: <i>在呈报公务之前，我必须先向圣座大人谨致哀悼之词。</i>
+line:0f96d25,Emissary_office_portrait,405,Inquisitor: <i>The recently passed Emperor… May the Iron Mother welcome him into her Womb.</i>,Inquisitor: <i>新近驾崩的先皇陛下……愿钢铁圣母将他迎入自己的母胎之中。</i>
+line:0f42284,Emissary_office_portrait,407,Inquisitor: <i>Emissary was the Emperor’s closest friend and associate. His Holiness has been consulting the royal family for years.</i>,Inquisitor: <i>圣使大人曾是先皇最亲密的挚友与同僚。多年来，圣座大人一直为皇室提供顾问与建言。</i>
+line:00d59fe,Emissary_office_report,438,"""Holy Voice"": Your report is flawless, my child. No need to double-check anything.","""Holy Voice"": 你的报告已经无懈可击了，我的孩子。根本无需再反复核对。"
+line:07d4f08,Emissary_office_report,440,Inquisitor: <i>Only a quick look…</i>,Inquisitor: <i>就再快速看一眼……</i>
+line:0ad9e33,Emissary_office_report,441,"""Holy Voice"": You’ve been taking “quick looks” at it all night! Let it rest.","""Holy Voice"": 你这一整晚都在“快速看一眼”！快消停会儿吧。"
+line:027813d,Emissary_office_report,442,"Inquisitor: <i>Yes, but this report is of the utmost importance!</i>",Inquisitor: <i>话虽如此，可这份报告干系重大，容不得半点闪失！</i>
+line:06ae7c2,Emissary_office_report,444,Inquisitor: <i>The Emperor’s death has shaken the Empire. The Church is in disarray! Not to mention those government dogs have been...</i>,Inquisitor: <i>先皇驾崩震动了整个帝国，教会内部也乱作一团！更别提官府那帮走狗近来一直在……</i>
+line:082cd9b,Emissary_office_report,445,"""Holy Voice"": Oh please! Spare me another round of this!","""Holy Voice"": 噢，饶了我吧！可别再跟我念叨这一套了！"
+line:01f0fd3,Emissary_office_report,446,"""Holy Voice"": It <i>is</i> flawless and His Holiness would no doubt express the same sentiment.","""Holy Voice"": 这份报告<i>确实</i>完美无瑕，圣座大人看了也必定会深有同感的。"
+line:046112b,Emissary_office_report,448,"Inquisitor: <i>…You really believe so, augur?</i>",Inquisitor: <i>……您当真这么认为吗，神谕使？</i>
+line:0815f1b,Emissary_office_report,449,"""Holy Voice"": When did I ever deceive you, pup?","""Holy Voice"": 我几时骗过你呀，小家伙？"
+line:0f6cf98,Emissary_office_report,452,Inquisitor: ...,Inquisitor: ……
+line:0655155,Emissary_office_report,453,"""Holy Voice"": Fine, scratch that. But you know I’m right!","""Holy Voice"": 行行行，算我没说。但你心里清楚我是对的！"
+line:00fb95e,Emissary_office_report,455,Inquisitor: <i>…I do hope His Holiness would make a note of my efforts.</i>,Inquisitor: <i>……但愿圣座大人能看到我付出的心血。</i>
+line:0ade5d4,Emissary_office_report,456,"""Holy Voice"": He’ll shower you with praise! Now let go of the damned papers already!","""Holy Voice"": 他定会对你赞不绝口的！快把手头那堆该死的纸页放下吧！"
+line:0f3182c,Emissary_office_report,465,Inquisitor: <i>I spent all night double-checking the report…</i>,Inquisitor: <i>我花了一整晚反复核对这份报告……</i>
+line:021b128,Emissary_office_report,466,Inquisitor: <i>I hope everything is in order and His Holiness will be satisfied.</i>,Inquisitor: <i>但愿一切稳妥无虞，能让圣座大人满意。</i>
+line:0250dcb,Emissary_office_start,493,Inquisitor: <i>Ugh… I barely slept…</i>,Inquisitor: <i>呃……我昨晚几乎没合过眼……</i>
+line:0dd4921,Emissary_office_start,494,Inquisitor: <i>All because of that <shake>awful nightmare</shake>… When will it stop haunting me?!</i>,Inquisitor: <i>全怪那场<shake>可怕的噩梦</shake>……它究竟要纠缠我到几时？！</i>
+line:0be8a35,Emissary_office_start,496,Inquisitor: <i>But this is no time for self-pity! I have to concentrate!</i>,Inquisitor: <i>但眼下可不是自怨自艾的时候！我必须集中精神！</i>
+line:0938e87,Emissary_office_start,498,Inquisitor: <i>It’s not every day that I get a private audience with His Holiness.</i>,Inquisitor: <i>能获圣座大人私下召见的机会可不是天天都有的。</i>
+line:06ef6a8,Emissary_office_start,499,Inquisitor: <i>I can’t disappoint him!</i>,Inquisitor: <i>我绝不能让他失望！</i>
+line:098cdfc,Emissary_office_start,502,Inquisitor: <i>Oh! There he comes…</i>,Inquisitor: <i>噢！他老人家来了……</i>
+line:089b4b3,Emissary_office_start,506,Inquisitor: Your Holiness! May the Iron Mother’s unyielding love guide us.,Inquisitor: 圣座大人！愿钢铁圣母那坚不可摧的慈爱指引我们。
+line:088661d,Emissary_office_start,516,"Emissary: Ah, Inquisitor. May <wave>She</wave> show us the way… You have something to share, my child?",Emissary: 啊，是审判官。愿<wave>祂</wave>为我们指明前路……你有什么事要禀报吗，我的孩子？
+line:097ce61,Emissary_office_start,520,Inquisitor: I’m here to provide a report you requested.,Inquisitor: 属下特来呈交您此前索要的调查报告。
+line:09d7778,Emissary_office_start,522,"Emissary: A report… Ah! On the consequences of the Emperor’s passing, yes-yes.",Emissary: 报告……啊！关于先皇驾崩后各方动向的那份报告，是极是极。
+line:0f819b7,Emissary_office_start,524,Inquisitor: The very one! You see the situation in the Capital is…,Inquisitor: 正是那份！您看，眼下帝都的局势……
+line:0f34c20,Emissary_office_start,526,"Emissary: Patience, Inquisitor. I have a few urgent things to attend to first.",Emissary: 稍安勿躁，审判官。我手头还有几桩燃眉之急要先处理。
+line:0fd375f,Emissary_office_start,527,Emissary: The report will have to wait. And so will you.,Emissary: 报告的事且缓一缓。你也且候着吧。
+line:0982e10,Emissary_office_start,531,"Inquisitor: ...Naturally, Your Holiness.",Inquisitor: ……谨遵钧命，圣座大人。
+line:0b20751,Emissary_office_start,535,Inquisitor: <i>His Holiness didn’t even look at the report…</i>,Inquisitor: <i>圣座大人甚至连看都没看那份报告一眼……</i>
+line:00741c3,Emissary_office_start,537,Inquisitor: <i>Did I say something wrong?</i>,Inquisitor: <i>莫非是我方才失言了？</i>
+line:08e5c30,Emissary_office_start,544,"""Holy Voice"": <wave>Don’t feel discouraged yet, oh eager soul!</wave>","""Holy Voice"": <wave>莫要这么快就灰心丧气嘛，热忱的灵魂哟！</wave>"
+line:0000b84,Emissary_office_start,546,"""Holy Voice"": His Holiness is a busy man. Especially since the Emperor’s demise hit us so suddenly.","""Holy Voice"": 圣座大人可是个大忙人。更何况先皇猝然驾崩，打得我们所有人措手不及。"
+line:0ed4d9b,Emissary_office_start,551,"Inquisitor: <i>I know that, augur! I know, but… he didn’t give the report even a passing glance!</i>",Inquisitor: <i>这我岂会不知，神谕使！我虽明白，可……他竟连看都没往报告上扫一眼！</i>
+line:00980cb,Emissary_office_start,552,"""Holy Voice"": Hush! Do you suppose the Emissary of the Iron Mother would let your efforts be in vain?","""Holy Voice"": 噤声！你莫非以为，钢铁圣母座下的圣使会让你的一番心血付诸东流不成？"
+line:0a1fca8,Emissary_office_start,553,"""Holy Voice"": <wave>To doubt him is to doubt <speed=0.8><color=#a33345>Her</color>!</wave><speed=1>","""Holy Voice"": <wave>怀疑他，便是怀疑<speed=0.8><color=#a33345>祂</color>！</wave><speed=1>"
+line:0e6177f,Emissary_office_start,555,Inquisitor: <i>I suppose so.</i>,Inquisitor: <i>想来也是。</i>
+line:0601c0d,Emissary_office_start,556,"""Holy Voice"": See? Don’t start sulking now, you hear me?","""Holy Voice"": 这不就对了？可别再闷闷不乐了，听见没有？"
+line:0120935,Emissary_office_start,557,"""Holy Voice"": Besides… It’s not every day that you get to visit the parlor of His Holiness, right?","""Holy Voice"": 再说了……能踏入圣座大人私室的机会，可不是天天都有的，对吧？"
+line:058c4f9,Emissary_office_start,558,"""Holy Voice"": <speed=0.8><wave>The Iron Mother encourages us</wave><speed=1> to eh… <speed=0.8><wave>pursue sacred knowledge</wave> <speed=1>about her um… holy nature and such…","""Holy Voice"": <speed=0.8><wave>钢铁圣母亦鼓励我等</wave><speed=1>去，呃……<speed=0.8><wave>追寻神圣的真知</wave><speed=1>，以参悟祂那，唔……神圣的本性与诸如此类……"
+line:01b1e4d,Emissary_office_start,560,Inquisitor: <i>…And such?</i>,Inquisitor: <i>……诸如此类？</i>
+line:03abca3,Emissary_office_start,561,Inquisitor: <i>Surely you mean to say the Iron Mother encourages pursuit of knowledge that deepens the understanding of her teachings?</i>,Inquisitor: <i>您想说的，想必是钢铁圣母鼓励能够加深对祂教义之领悟的求知吧？</i>
+line:0da26f7,Emissary_office_start,562,"""Holy Voice"": Erm, yes! Exactly that! What I mean is—lighten up, pup!","""Holy Voice"": 呃，对！正是此意！我的意思是——放轻松点嘛，小家伙！"
+line:018caa1,Emissary_office_start,565,Inquisitor: <i>Again with the <shake>pup</shake>?</i>,Inquisitor: <i>怎么又叫我<shake>小家伙</shake>？</i>
+line:00ec7ad,Emissary_office_start,566,"""Holy Voice"": My child! Look around you! Such a gaudy— I mean gorgeous parlor is one of a kind.","""Holy Voice"": 我的孩子哟！看看你的四周吧！如此花哨——我是说如此华美绝伦的会客室，天下可找不出第二间来。"
+line:08ab864,Emissary_office_start,567,"""Holy Voice"": Better take a look while we’re here. It’s more exciting than being stuck inside your head, no?","""Holy Voice"": 趁咱们还在这儿，不如四下逛逛。总比闷在你自个儿脑壳里胡思乱想要有趣得多吧？"
+line:01a0da6,Emissary_office_start,570,Inquisitor: <i>Hm… You’re right. There’s no harm in looking around while His Holiness is busy.</i>,Inquisitor: <i>唔……您说得也是。趁圣座大人正在忙，我四下瞻仰一番也无妨。</i>
+line:0cc3571,Emissary_office_statue,597,Inquisitor: <i>Ah… The Iron Mother’s image always fills my heart with peace.</i>,Inquisitor: <i>啊……每当瞻仰钢铁圣母的圣像，我的心中总会充满宁静。</i>
+line:0145ad7,Emissary_office_statue,598,"Inquisitor: <i>Astounding work! Perfectly conveys Her ephemeral nature. Don’t you agree, augur?</i>",Inquisitor: <i>真是鬼斧神工之作！将祂那超凡缥缈的神韵展现得淋漓尽致。神谕使，您说是不是？</i>
+line:0a4036a,Emissary_office_statue,606,"""Holy Voice"": What? Uh, right… The statue is… humbling indeed.","""Holy Voice"": 啥？呃，对……这尊雕像确实……叫人肃然起敬呢。"
+line:02a4d44,Emissary_office_statue,608,Inquisitor: <i>Most divine! I’ll pray diligently tonight and give thanks for witnessing Her glory.</i>,Inquisitor: <i>当真神圣无比！今夜我定要虔诚祈祷，叩谢得见祂荣光的恩典。</i>
+line:032819e,Emissary_office_statue,609,Inquisitor: <i>And for the generous advice spoken through Her Holy Voice.</i>,Inquisitor: <i>亦要叩谢祂借由“神圣之声”赐予我的慷慨指引。</i>
+line:0cc98a1,Emissary_office_statue,611,"Inquisitor: <i>To think Iron Mother would send Her augur to me. Truly, I have been blessed!</i>",Inquisitor: <i>谁能想到钢铁圣母竟会遣祂的神谕使降临于我。我当真是蒙受了天大的恩宠！</i>
+line:0e06927,Emissary_office_statue,613,"""Holy Voice"": Eh, no need to fret it…","""Holy Voice"": 哎，倒也不必如此大惊小怪……"
+line:06ea7e6,Emissary_office_statue,616,Inquisitor: ...,Inquisitor: ……
+line:0aa542a,Emissary_office_statue,617,"""Holy Voice"": I mean to say… It is Iron Mother’s wish to bestow this gift upon you. I am merely an augur of Her will.","""Holy Voice"": 我是说……将这份恩赐降予你，本就是钢铁圣母的旨意。我不过是传达祂圣意的神谕使罢了。"
+line:0be66c1,Emissary_office_statue,618,"""Holy Voice"": …But don’t forget: you’d be wise to keep my presence a secret.","""Holy Voice"": ……不过切莫忘记：你若聪明，最好将我的存在严格保密。"
+line:048040d,Emissary_office_statue,619,"""Holy Voice"": The only true messenger of the Iron Mother is the Emissary.","""Holy Voice"": 钢铁圣母在人世间唯一公认的真命使者，唯有圣使一人。"
+line:0cb3778,Emissary_office_statue,620,"""Holy Voice"": To declare that you too were offered Her guidance…","""Holy Voice"": 倘若宣称你也同样蒙受了祂的亲自指引……"
+line:0e7ffd2,Emissary_office_statue,621,"""Holy Voice"": An outrageous claim like that could be considered heretical.","""Holy Voice"": 这等骇人听闻的狂言，只怕会被视作异端邪说。"
+line:0d1d15f,Emissary_office_statue,623,Inquisitor: <i>Surely His Holiness would understand.</i>,Inquisitor: <i>圣座大人想必会理解的。</i>
+line:087341d,Emissary_office_statue,624,"""Holy Voice"": No! No! You really can’t tell him! Because… Um… Because…","""Holy Voice"": 不行！万万不可！你绝不能告诉他！因为……唔……因为……"
+line:0dc4aa1,Emissary_office_statue,626,Inquisitor: <i>…Because it is the Iron Mother’s wish?</i>,Inquisitor: <i>……因为这是钢铁圣母的旨意？</i>
+line:0fcfa4a,Emissary_office_statue,627,"""Holy Voice"": Yes! Indeed it is. She specifically asked me not to disclose this information.","""Holy Voice"": 对极了！正是如此。祂曾特意嘱咐我不得将此事泄露出去。"
+line:0cfd9c3,Emissary_office_statue,628,"""Holy Voice"": I did not have the audacity to ask why, of course.","""Holy Voice"": 当然啦，我可没那个胆子去追问缘由。"
+line:00d2609,Emissary_office_statue,629,"""Holy Voice"": You know how it is! The wisdom of the Iron Mother is inconceivable. Her will—absolute, etcetera-etcetera.","""Holy Voice"": 你也是知道的嘛！钢铁圣母的智慧深不可测，祂的意志至高无上，诸如此类云云。"
+line:0a1c8d0,Emissary_office_statue,631,Inquisitor: ...,Inquisitor: ……
+line:05c0a42,Emissary_office_statue,632,"""Holy Voice"": …Besides, it’s a little odd to talk to a voice in your head. He-he! Everyone will think you’re crazy!","""Holy Voice"": ……再说了，跟自己脑壳里的声音搭话，终归有些古怪。嘻嘻！旁人定会把你当成疯子的！"
+line:0836b71,Emissary_office_statue,634,Inquisitor: <i>Fine… It stays between us then.</i>,Inquisitor: <i>好吧……那此事便只有你知我知。</i>
+line:06815c8,Emissary_office_statue,635,"Inquisitor: <i>Still, the path of Her servant is a lonely one… I wonder if His Holiness feels the same way.</i>",Inquisitor: <i>只是，侍奉祂的道路终归是孤独的……不知圣座大人是否也怀有同样的感触。</i>
+line:05f35ad,Emissary_office_statue,645,Inquisitor: <i>The statue perfectly captures Iron Mother’s divine ephemeral beauty.</i>,Inquisitor: <i>这尊雕像将钢铁圣母那神圣而又缥缈的绝美神韵捕捉得淋漓尽致。</i>
+line:07f6f6f,Emissary_office_statue,647,"Inquisitor: <i>It’s an honor to commune with the Holy Voice—her augur,—but I hope one day She Herself will grace me with Her presence.</i>",Inquisitor: <i>能与祂的神谕使“神圣之声”交感已是莫大的荣幸——但我仍期盼有朝一日，圣母本尊能亲自向我显圣，赐下恩泽。</i>
+line:0ad6c2e,Portal,663,Stay Here,留在此处
+line:019e09c,Portal,666,To Court Exterior,前往法院外庭
+line:0f4fdd2,Portal,669,To Court Interior,前往法院内庭
+line:08cd90f,Portal,672,To Emissar's Office,前往圣使公署
+line:0f712f4,Portal,675,More Options,更多选项
+line:0fc615b,Portal,676,Set Court State to 2 (works only in Court),将法院状态设为 2（仅在法院内生效）
+line:0483962,Portal,680,To Suspect Choice,前往指认嫌犯
+line:0f3b6f3,Portal,704,To Procurator's Torture,前往总检察长受刑场景
+line:08fde5e,Portal,732,"To Procurator's Torture (without some evidence, to check rare states)",前往总检察长受刑场景（缺失部分证据，用于测试罕见分支）
+line:034ad08,Portal,760,To Procurator's Torture (without evidence),前往总检察长受刑场景（无证据）
+line:0be805f,Portal,769,To Procurator's Execution,前往总检察长处决场景
+line:0a5f4fb,Portal,770,To Procurator's Execution (without torture),前往总检察长处决场景（未经拷问）
+line:05a51e7,Portal,774,To Procurator's Execution (with torture),前往总检察长处决场景（历经拷问）
+line:036f296,Portal,778,Back,返回
+line:094f134,Portal,780,Add Time,增加时间
+line:073ec70,Portal,782,Back,返回
+line:03ee289,Precook,839,Dummy: <speed=100>loading da game,Dummy: <speed=100>正在加载游戏

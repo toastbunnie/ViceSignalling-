@@ -16,12 +16,13 @@ try {
  if ($running) { throw '请先关闭游戏，再运行安装。' }
  $assembly = Join-Path $game 'Vice Signalling_Data\Managed\Assembly-CSharp.dll'
  if (-not (Test-Path -LiteralPath $assembly)) { throw '未找到游戏程序集，请检查游戏目录。' }
- $expected = '6A5158AAA2E06E4F7E9F133BFEC91F7AB3FCFCD7387736D2AC877FCC203B1B65'
- if ((Get-FileHash -LiteralPath $assembly -Algorithm SHA256).Hash -ne $expected) { throw '游戏版本与此补丁的测试版本不同，安装已停止。' }
+ $versions = Get-Content -LiteralPath (Join-Path $PSScriptRoot 'game-versions.json') -Raw -Encoding UTF8 | ConvertFrom-Json
+ $expected = @($versions.PSObject.Properties | ForEach-Object { $_.Value })
+ if ($expected -notcontains (Get-FileHash -LiteralPath $assembly -Algorithm SHA256).Hash) { throw '游戏版本与此补丁的测试版本不同，安装已停止。' }
  $markerDir = Join-Path $game 'ViceChinesePatch'
  $manifest = Join-Path $markerDir 'installed.json'
  if (Test-Path -LiteralPath $manifest) { throw '检测到此补丁的安装记录，请先运行卸载工具。' }
- $files = @(Get-ChildItem -LiteralPath $payload -File -Recurse)
+ $files = @(Get-ChildItem -LiteralPath $payload -File -Recurse -Force)
  $copy = New-Object System.Collections.ArrayList
  foreach ($f in $files) {
   $relative = $f.FullName.Substring($payload.Length).TrimStart('\','/')
@@ -43,5 +44,5 @@ try {
   Copy-Item -LiteralPath $item.Source -Destination $dest
  }
  Write-Host "安装完成。游戏目录：$game"
- Write-Host '通过 Steam 游戏属性设置启动参数 -force-d3d11，或使用游戏目录中的 Start Vice Signalling DX11.cmd。'
+ Write-Host '启动游戏后，在 Settings 中选择简体中文。遇到图形设备错误时，可尝试游戏目录中的 Start Vice Signalling DX11.cmd。'
 } catch { Write-Host "安装未完成：$($_.Exception.Message)" -ForegroundColor Red; if ($manifest -and (Test-Path -LiteralPath $manifest)) { Write-Host '已产生安装记录，可运行卸载工具清理已安装的文件。' }; exit 1 }

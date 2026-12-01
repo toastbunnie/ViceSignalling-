@@ -18,7 +18,7 @@ try {
  if ($running) { throw '请先关闭游戏，再运行卸载。' }
  $items = Get-Content -LiteralPath $manifest -Raw -Encoding UTF8 | ConvertFrom-Json
  $tracked = New-Object 'System.Collections.Generic.HashSet[string]' ([StringComparer]::OrdinalIgnoreCase)
- foreach ($entry in $items) { [void]$tracked.Add([string]$entry.Path) }
+ foreach ($entry in $items) { [void]$tracked.Add(([string]$entry.Path).Replace('/', '\')) }
  $otherPlugins = $false
  foreach ($folder in @('BepInEx\plugins','BepInEx\patchers')) {
   $pluginDir = Join-Path $game $folder
@@ -35,7 +35,8 @@ try {
   $dest = [IO.Path]::GetFullPath((Join-Path $game $item.Path))
   $prefix = $game.TrimEnd('\') + '\'
   if (-not $dest.StartsWith($prefix,[StringComparison]::OrdinalIgnoreCase)) { throw '安装记录中存在无效路径，已停止卸载。' }
-  $shared = $item.Path -match '^(BepInEx\\core\\|BepInEx\\plugins\\XUnity|BepInEx\\config\\AutoTranslatorConfig\.ini$|winhttp\.dll$|doorstop_config\.ini$|\.doorstop_version$)'
+  $relative = ([string]$item.Path).Replace('/', '\')
+  $shared = $relative -match '^(BepInEx\\core\\|BepInEx\\plugins\\XUnity|BepInEx\\config\\AutoTranslatorConfig\.ini$|winhttp\.dll$|doorstop_config\.ini$|\.doorstop_version$)'
   if ($otherPlugins -and $shared -and (Test-Path -LiteralPath $dest)) { [void]$remaining.Add($item); continue }
   if (Test-Path -LiteralPath $dest) {
    if ((Get-FileHash -LiteralPath $dest -Algorithm SHA256).Hash -eq $item.Hash) { Remove-Item -LiteralPath $dest -Force }

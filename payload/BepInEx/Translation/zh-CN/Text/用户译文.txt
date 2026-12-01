@@ -318,10 +318,10 @@ NPC: Ha-ha-ha! Be careful not to scare the newcomer, <color\=#ba2c7e>Stultus Fri
 <noparse></noparse>NPC: Ha-ha-ha! Be careful not to scare the newcomer, <color\=#ba2c7e>Stultus Frivolus</color>!=<noparse></noparse>NPC: 哈哈哈！当心别把新人吓着了，<color\=#ba2c7e>轻佻愚人</color>！
 Ha-ha-ha! Be careful not to scare the newcomer, <color\=#ba2c7e>Stultus Frivolus</color>!=哈哈哈！当心别把新人吓着了，<color\=#ba2c7e>轻佻愚人</color>！
 <noparse></noparse>Ha-ha-ha! Be careful not to scare the newcomer, <color\=#ba2c7e>Stultus Frivolus</color>!=<noparse></noparse>哈哈哈！当心别把新人吓着了，<color\=#ba2c7e>轻佻愚人</color>！
-NPC: Well, who am I to judge, ha-ha-ha!=NPC: 好吧，旁人的癖好我可就不妄加评判了，哈哈哈！
-<noparse></noparse>NPC: Well, who am I to judge, ha-ha-ha!=<noparse></noparse>NPC: 好吧，旁人的癖好我可就不妄加评判了，哈哈哈！
-Well, who am I to judge, ha-ha-ha!=好吧，旁人的癖好我可就不妄加评判了，哈哈哈！
-<noparse></noparse>Well, who am I to judge, ha-ha-ha!=<noparse></noparse>好吧，旁人的癖好我可就不妄加评判了，哈哈哈！
+NPC: Well, who am I to judge, ha-ha-ha!=NPC: 好吧，我哪有资格妄加评判呢，哈哈哈！
+<noparse></noparse>NPC: Well, who am I to judge, ha-ha-ha!=<noparse></noparse>NPC: 好吧，我哪有资格妄加评判呢，哈哈哈！
+Well, who am I to judge, ha-ha-ha!=好吧，我哪有资格妄加评判呢，哈哈哈！
+<noparse></noparse>Well, who am I to judge, ha-ha-ha!=<noparse></noparse>好吧，我哪有资格妄加评判呢，哈哈哈！
 NPC: Yes-yes.=NPC: 是极，是极。
 <noparse></noparse>NPC: Yes-yes.=<noparse></noparse>NPC: 是极，是极。
 Yes-yes.=是极，是极。
@@ -1102,10 +1102,10 @@ NPC: Do you believe the Emperor should be retired?=NPC: 你认为皇帝陛下应
 <noparse></noparse>NPC: Do you believe the Emperor should be retired?=<noparse></noparse>NPC: 你认为皇帝陛下应当“被退位”吗？
 Do you believe the Emperor should be retired?=你认为皇帝陛下应当“被退位”吗？
 <noparse></noparse>Do you believe the Emperor should be retired?=<noparse></noparse>你认为皇帝陛下应当“被退位”吗？
-NPC: Well, I am positively famished…=NPC: 唉，我真是饿得前胸贴后背了……
-<noparse></noparse>NPC: Well, I am positively famished…=<noparse></noparse>NPC: 唉，我真是饿得前胸贴后背了……
-Well, I am positively famished…=唉，我真是饿得前胸贴后背了……
-<noparse></noparse>Well, I am positively famished…=<noparse></noparse>唉，我真是饿得前胸贴后背了……
+NPC: Well, I am positively famished…=NPC: 唉，我真是饥肠辘辘了……
+<noparse></noparse>NPC: Well, I am positively famished…=<noparse></noparse>NPC: 唉，我真是饥肠辘辘了……
+Well, I am positively famished…=唉，我真是饥肠辘辘了……
+<noparse></noparse>Well, I am positively famished…=<noparse></noparse>唉，我真是饥肠辘辘了……
 NPC: How about a little break to clear our minds?=NPC: 不如稍事歇息，醒醒脑子如何？
 <noparse></noparse>NPC: How about a little break to clear our minds?=<noparse></noparse>NPC: 不如稍事歇息，醒醒脑子如何？
 How about a little break to clear our minds?=不如稍事歇息，醒醒脑子如何？
@@ -1496,38 +1496,38 @@ Inquisitor: <i>Let’s hope he is the right choice!</i>=Inquisitor: <i>但愿我
 <noparse></noparse>Inquisitor: <i>Let’s hope he is the right choice!</i>=<noparse></noparse>Inquisitor: <i>但愿我没有找错目标！</i>
 <i>Let’s hope he is the right choice!</i>=<i>但愿我没有找错目标！</i>
 <noparse></noparse><i>Let’s hope he is the right choice!</i>=<noparse></noparse><i>但愿我没有找错目标！</i>
-Inquisitor: Inquisitor: Away from prying eyes at last…=Inquisitor: Inquisitor: 总算避开所有耳目了……
-<noparse></noparse>Inquisitor: Inquisitor: Away from prying eyes at last…=<noparse></noparse>Inquisitor: Inquisitor: 总算避开所有耳目了……
-Inquisitor: Away from prying eyes at last…=Inquisitor: 总算避开所有耳目了……
-<noparse></noparse>Inquisitor: Away from prying eyes at last…=<noparse></noparse>Inquisitor: 总算避开所有耳目了……
-Inquisitor: Inquisitor: Die, you foul conspirator! You shall not harm the Emperor!=Inquisitor: Inquisitor: 受死吧，你这卑劣的逆贼！休想伤及皇帝陛下分毫！
-<noparse></noparse>Inquisitor: Inquisitor: Die, you foul conspirator! You shall not harm the Emperor!=<noparse></noparse>Inquisitor: Inquisitor: 受死吧，你这卑劣的逆贼！休想伤及皇帝陛下分毫！
-Inquisitor: Die, you foul conspirator! You shall not harm the Emperor!=Inquisitor: 受死吧，你这卑劣的逆贼！休想伤及皇帝陛下分毫！
-<noparse></noparse>Inquisitor: Die, you foul conspirator! You shall not harm the Emperor!=<noparse></noparse>Inquisitor: 受死吧，你这卑劣的逆贼！休想伤及皇帝陛下分毫！
-Inquisitor: Inquisitor: Whew… The danger has passed.=Inquisitor: Inquisitor: 呼……危机总算解除了。
-<noparse></noparse>Inquisitor: Inquisitor: Whew… The danger has passed.=<noparse></noparse>Inquisitor: Inquisitor: 呼……危机总算解除了。
-Inquisitor: Whew… The danger has passed.=Inquisitor: 呼……危机总算解除了。
-<noparse></noparse>Inquisitor: Whew… The danger has passed.=<noparse></noparse>Inquisitor: 呼……危机总算解除了。
-Inquisitor: Inquisitor: Thanks to my swift actions, the conspirator was timely disposed of.=Inquisitor: Inquisitor: 幸得我果断出手，及时除掉了这名逆贼。
-<noparse></noparse>Inquisitor: Inquisitor: Thanks to my swift actions, the conspirator was timely disposed of.=<noparse></noparse>Inquisitor: Inquisitor: 幸得我果断出手，及时除掉了这名逆贼。
-Inquisitor: Thanks to my swift actions, the conspirator was timely disposed of.=Inquisitor: 幸得我果断出手，及时除掉了这名逆贼。
-<noparse></noparse>Inquisitor: Thanks to my swift actions, the conspirator was timely disposed of.=<noparse></noparse>Inquisitor: 幸得我果断出手，及时除掉了这名逆贼。
-Inquisitor: Inquisitor: I wonder what that vile bastard looked like…=Inquisitor: Inquisitor: 我倒要瞧瞧，这个卑鄙的混账究竟长什么模样……
-<noparse></noparse>Inquisitor: Inquisitor: I wonder what that vile bastard looked like…=<noparse></noparse>Inquisitor: Inquisitor: 我倒要瞧瞧，这个卑鄙的混账究竟长什么模样……
-Inquisitor: I wonder what that vile bastard looked like…=Inquisitor: 我倒要瞧瞧，这个卑鄙的混账究竟长什么模样……
-<noparse></noparse>Inquisitor: I wonder what that vile bastard looked like…=<noparse></noparse>Inquisitor: 我倒要瞧瞧，这个卑鄙的混账究竟长什么模样……
-Inquisitor: Inquisitor: This can’t be… <shake>The Emperor</shake>?!=Inquisitor: Inquisitor: 怎么可能……<shake>皇帝陛下</shake>？！
-<noparse></noparse>Inquisitor: Inquisitor: This can’t be… <shake>The Emperor</shake>?!=<noparse></noparse>Inquisitor: Inquisitor: 怎么可能……<shake>皇帝陛下</shake>？！
-Inquisitor: This can’t be… <shake>The Emperor</shake>?!=Inquisitor: 怎么可能……<shake>皇帝陛下</shake>？！
-<noparse></noparse>Inquisitor: This can’t be… <shake>The Emperor</shake>?!=<noparse></noparse>Inquisitor: 怎么可能……<shake>皇帝陛下</shake>？！
-Inquisitor: Inquisitor: This can’t be… The Emperor?!=Inquisitor: Inquisitor: 怎么可能……皇帝陛下？！
-<noparse></noparse>Inquisitor: Inquisitor: This can’t be… The Emperor?!=<noparse></noparse>Inquisitor: Inquisitor: 怎么可能……皇帝陛下？！
-Inquisitor: This can’t be… The Emperor?!=Inquisitor: 怎么可能……皇帝陛下？！
-<noparse></noparse>Inquisitor: This can’t be… The Emperor?!=<noparse></noparse>Inquisitor: 怎么可能……皇帝陛下？！
-Inquisitor: Inquisitor: Oh no…=Inquisitor: Inquisitor: 糟了……
-<noparse></noparse>Inquisitor: Inquisitor: Oh no…=<noparse></noparse>Inquisitor: Inquisitor: 糟了……
-Inquisitor: Oh no…=Inquisitor: 糟了……
-<noparse></noparse>Inquisitor: Oh no…=<noparse></noparse>Inquisitor: 糟了……
+Inquisitor: Inquisitor: Away from prying eyes at last…=Inquisitor: 总算避开所有耳目了……
+<noparse></noparse>Inquisitor: Inquisitor: Away from prying eyes at last…=<noparse></noparse>Inquisitor: 总算避开所有耳目了……
+Inquisitor: Away from prying eyes at last…=总算避开所有耳目了……
+<noparse></noparse>Inquisitor: Away from prying eyes at last…=<noparse></noparse>总算避开所有耳目了……
+Inquisitor: Inquisitor: Die, you foul conspirator! You shall not harm the Emperor!=Inquisitor: 受死吧，你这卑劣的逆贼！休想伤及皇帝陛下分毫！
+<noparse></noparse>Inquisitor: Inquisitor: Die, you foul conspirator! You shall not harm the Emperor!=<noparse></noparse>Inquisitor: 受死吧，你这卑劣的逆贼！休想伤及皇帝陛下分毫！
+Inquisitor: Die, you foul conspirator! You shall not harm the Emperor!=受死吧，你这卑劣的逆贼！休想伤及皇帝陛下分毫！
+<noparse></noparse>Inquisitor: Die, you foul conspirator! You shall not harm the Emperor!=<noparse></noparse>受死吧，你这卑劣的逆贼！休想伤及皇帝陛下分毫！
+Inquisitor: Inquisitor: Whew… The danger has passed.=Inquisitor: 呼……危机总算解除了。
+<noparse></noparse>Inquisitor: Inquisitor: Whew… The danger has passed.=<noparse></noparse>Inquisitor: 呼……危机总算解除了。
+Inquisitor: Whew… The danger has passed.=呼……危机总算解除了。
+<noparse></noparse>Inquisitor: Whew… The danger has passed.=<noparse></noparse>呼……危机总算解除了。
+Inquisitor: Inquisitor: Thanks to my swift actions, the conspirator was timely disposed of.=Inquisitor: 幸得我果断出手，及时除掉了这名逆贼。
+<noparse></noparse>Inquisitor: Inquisitor: Thanks to my swift actions, the conspirator was timely disposed of.=<noparse></noparse>Inquisitor: 幸得我果断出手，及时除掉了这名逆贼。
+Inquisitor: Thanks to my swift actions, the conspirator was timely disposed of.=幸得我果断出手，及时除掉了这名逆贼。
+<noparse></noparse>Inquisitor: Thanks to my swift actions, the conspirator was timely disposed of.=<noparse></noparse>幸得我果断出手，及时除掉了这名逆贼。
+Inquisitor: Inquisitor: I wonder what that vile bastard looked like…=Inquisitor: 我倒要瞧瞧，这个卑鄙的混账究竟长什么模样……
+<noparse></noparse>Inquisitor: Inquisitor: I wonder what that vile bastard looked like…=<noparse></noparse>Inquisitor: 我倒要瞧瞧，这个卑鄙的混账究竟长什么模样……
+Inquisitor: I wonder what that vile bastard looked like…=我倒要瞧瞧，这个卑鄙的混账究竟长什么模样……
+<noparse></noparse>Inquisitor: I wonder what that vile bastard looked like…=<noparse></noparse>我倒要瞧瞧，这个卑鄙的混账究竟长什么模样……
+Inquisitor: Inquisitor: This can’t be… <shake>The Emperor</shake>?!=Inquisitor: 怎么可能……<shake>皇帝陛下</shake>？！
+<noparse></noparse>Inquisitor: Inquisitor: This can’t be… <shake>The Emperor</shake>?!=<noparse></noparse>Inquisitor: 怎么可能……<shake>皇帝陛下</shake>？！
+Inquisitor: This can’t be… <shake>The Emperor</shake>?!=怎么可能……<shake>皇帝陛下</shake>？！
+<noparse></noparse>Inquisitor: This can’t be… <shake>The Emperor</shake>?!=<noparse></noparse>怎么可能……<shake>皇帝陛下</shake>？！
+Inquisitor: Inquisitor: This can’t be… The Emperor?!=Inquisitor: 怎么可能……皇帝陛下？！
+<noparse></noparse>Inquisitor: Inquisitor: This can’t be… The Emperor?!=<noparse></noparse>Inquisitor: 怎么可能……皇帝陛下？！
+Inquisitor: This can’t be… The Emperor?!=怎么可能……皇帝陛下？！
+<noparse></noparse>Inquisitor: This can’t be… The Emperor?!=<noparse></noparse>怎么可能……皇帝陛下？！
+Inquisitor: Inquisitor: Oh no…=Inquisitor: 糟了……
+<noparse></noparse>Inquisitor: Inquisitor: Oh no…=<noparse></noparse>Inquisitor: 糟了……
+Inquisitor: Oh no…=糟了……
+<noparse></noparse>Inquisitor: Oh no…=<noparse></noparse>糟了……
 Inquisitor: Regrettably… the Inquisition had failed its secret mission…=Inquisitor: 遗憾的是……异端审判庭的秘密任务终究以失败告终……
 <noparse></noparse>Inquisitor: Regrettably… the Inquisition had failed its secret mission…=<noparse></noparse>Inquisitor: 遗憾的是……异端审判庭的秘密任务终究以失败告终……
 Regrettably… the Inquisition had failed its secret mission…=遗憾的是……异端审判庭的秘密任务终究以失败告终……
@@ -1552,10 +1552,10 @@ Stultus Frivolus: <color\=#ba2c7e>Stultus Frivolus</color>: I’m not a conspira
 <noparse></noparse>Stultus Frivolus: <color\=#ba2c7e>Stultus Frivolus</color>: I’m not a conspirator, you moron! I’m with the Inquisition!=<noparse></noparse>Stultus Frivolus: <color\=#ba2c7e>轻佻愚人</color>：我可不是什么逆贼，你这蠢货！我是异端审判庭的人！
 <color\=#ba2c7e>Stultus Frivolus</color>: I’m not a conspirator, you moron! I’m with the Inquisition!=<color\=#ba2c7e>轻佻愚人</color>：我可不是什么逆贼，你这蠢货！我是异端审判庭的人！
 <noparse></noparse><color\=#ba2c7e>Stultus Frivolus</color>: I’m not a conspirator, you moron! I’m with the Inquisition!=<noparse></noparse><color\=#ba2c7e>轻佻愚人</color>：我可不是什么逆贼，你这蠢货！我是异端审判庭的人！
-Inquisitor: Inquisitor: That can’t be! I’m with the Inquisition too!=Inquisitor: Inquisitor: 怎么可能！我也是异端审判庭的人！
-<noparse></noparse>Inquisitor: Inquisitor: That can’t be! I’m with the Inquisition too!=<noparse></noparse>Inquisitor: Inquisitor: 怎么可能！我也是异端审判庭的人！
-Inquisitor: That can’t be! I’m with the Inquisition too!=Inquisitor: 怎么可能！我也是异端审判庭的人！
-<noparse></noparse>Inquisitor: That can’t be! I’m with the Inquisition too!=<noparse></noparse>Inquisitor: 怎么可能！我也是异端审判庭的人！
+Inquisitor: Inquisitor: That can’t be! I’m with the Inquisition too!=Inquisitor: 怎么可能！我也是异端审判庭的人！
+<noparse></noparse>Inquisitor: Inquisitor: That can’t be! I’m with the Inquisition too!=<noparse></noparse>Inquisitor: 怎么可能！我也是异端审判庭的人！
+Inquisitor: That can’t be! I’m with the Inquisition too!=怎么可能！我也是异端审判庭的人！
+<noparse></noparse>Inquisitor: That can’t be! I’m with the Inquisition too!=<noparse></noparse>怎么可能！我也是异端审判庭的人！
 Stultus Frivolus: <color\=#ba2c7e>Stultus Frivolus</color>: But I thought you were a conspirator!=Stultus Frivolus: <color\=#ba2c7e>轻佻愚人</color>：可我还以为你才是逆贼呢！
 <noparse></noparse>Stultus Frivolus: <color\=#ba2c7e>Stultus Frivolus</color>: But I thought you were a conspirator!=<noparse></noparse>Stultus Frivolus: <color\=#ba2c7e>轻佻愚人</color>：可我还以为你才是逆贼呢！
 <color\=#ba2c7e>Stultus Frivolus</color>: But I thought you were a conspirator!=<color\=#ba2c7e>轻佻愚人</color>：可我还以为你才是逆贼呢！
@@ -1584,10 +1584,10 @@ Stultus Сapriciosus: <color\=#39a5a8>Stultus Сapriciosus</color>: Had you been
 <noparse></noparse>Stultus Сapriciosus: <color\=#39a5a8>Stultus Сapriciosus</color>: Had you been just a bit cleverer, you wouldn’t have meddled in my affairs.=<noparse></noparse>Stultus Сapriciosus: <color\=#39a5a8>怪诞愚人</color>：倘若你还能再聪明那么一点点，当初就不该多管我的闲事。
 <color\=#39a5a8>Stultus Сapriciosus</color>: Had you been just a bit cleverer, you wouldn’t have meddled in my affairs.=<color\=#39a5a8>怪诞愚人</color>：倘若你还能再聪明那么一点点，当初就不该多管我的闲事。
 <noparse></noparse><color\=#39a5a8>Stultus Сapriciosus</color>: Had you been just a bit cleverer, you wouldn’t have meddled in my affairs.=<noparse></noparse><color\=#39a5a8>怪诞愚人</color>：倘若你还能再聪明那么一点点，当初就不该多管我的闲事。
-Inquisitor: Inquisitor: Gah! Oh no…=Inquisitor: Inquisitor: 呃啊！不好……
-<noparse></noparse>Inquisitor: Inquisitor: Gah! Oh no…=<noparse></noparse>Inquisitor: Inquisitor: 呃啊！不好……
-Inquisitor: Gah! Oh no…=Inquisitor: 呃啊！不好……
-<noparse></noparse>Inquisitor: Gah! Oh no…=<noparse></noparse>Inquisitor: 呃啊！不好……
+Inquisitor: Inquisitor: Gah! Oh no…=Inquisitor: 呃啊！不好……
+<noparse></noparse>Inquisitor: Inquisitor: Gah! Oh no…=<noparse></noparse>Inquisitor: 呃啊！不好……
+Inquisitor: Gah! Oh no…=呃啊！不好……
+<noparse></noparse>Inquisitor: Gah! Oh no…=<noparse></noparse>呃啊！不好……
 Inquisitor: <i>The Emissary's library is so vast and rich… A genuine marvel!</i>=Inquisitor: <i>圣使大人的藏书室如此浩瀚丰赡……当真是一大奇观！</i>
 <noparse></noparse>Inquisitor: <i>The Emissary's library is so vast and rich… A genuine marvel!</i>=<noparse></noparse>Inquisitor: <i>圣使大人的藏书室如此浩瀚丰赡……当真是一大奇观！</i>
 <i>The Emissary's library is so vast and rich… A genuine marvel!</i>=<i>圣使大人的藏书室如此浩瀚丰赡……当真是一大奇观！</i>
@@ -1798,10 +1798,10 @@ Inquisitor: What’s even more suspicious is that the mere rookie is trialled by
 <noparse></noparse>Inquisitor: What’s even more suspicious is that the mere rookie is trialled by none other than <dangle><color\=#a33345>Procurator General</color></dangle> and <dangle><color\=#a33345>Chief Justice</color></dangle>.=<noparse></noparse>Inquisitor: 更令人起疑的是，负责审理这区区一名新人的，竟是<dangle><color\=#a33345>总检察长</color></dangle>与<dangle><color\=#a33345>首席大法官</color></dangle>这两位本人。
 What’s even more suspicious is that the mere rookie is trialled by none other than <dangle><color\=#a33345>Procurator General</color></dangle> and <dangle><color\=#a33345>Chief Justice</color></dangle>.=更令人起疑的是，负责审理这区区一名新人的，竟是<dangle><color\=#a33345>总检察长</color></dangle>与<dangle><color\=#a33345>首席大法官</color></dangle>这两位本人。
 <noparse></noparse>What’s even more suspicious is that the mere rookie is trialled by none other than <dangle><color\=#a33345>Procurator General</color></dangle> and <dangle><color\=#a33345>Chief Justice</color></dangle>.=<noparse></noparse>更令人起疑的是，负责审理这区区一名新人的，竟是<dangle><color\=#a33345>总检察长</color></dangle>与<dangle><color\=#a33345>首席大法官</color></dangle>这两位本人。
-Inquisitor: A bit too much for a routine trial of a third-rate servant of the Church, in my humble opinion.=Inquisitor: 依属下愚见，审理一名三流教会仆役的寻常案件，居然劳动这两尊大佛亲自坐镇，未免太兴师动众了。
-<noparse></noparse>Inquisitor: A bit too much for a routine trial of a third-rate servant of the Church, in my humble opinion.=<noparse></noparse>Inquisitor: 依属下愚见，审理一名三流教会仆役的寻常案件，居然劳动这两尊大佛亲自坐镇，未免太兴师动众了。
-A bit too much for a routine trial of a third-rate servant of the Church, in my humble opinion.=依属下愚见，审理一名三流教会仆役的寻常案件，居然劳动这两尊大佛亲自坐镇，未免太兴师动众了。
-<noparse></noparse>A bit too much for a routine trial of a third-rate servant of the Church, in my humble opinion.=<noparse></noparse>依属下愚见，审理一名三流教会仆役的寻常案件，居然劳动这两尊大佛亲自坐镇，未免太兴师动众了。
+Inquisitor: A bit too much for a routine trial of a third-rate servant of the Church, in my humble opinion.=Inquisitor: 依属下愚见，不过是一桩审理三流教会仆役的寻常案件，未免有些兴师动众了。
+<noparse></noparse>Inquisitor: A bit too much for a routine trial of a third-rate servant of the Church, in my humble opinion.=<noparse></noparse>Inquisitor: 依属下愚见，不过是一桩审理三流教会仆役的寻常案件，未免有些兴师动众了。
+A bit too much for a routine trial of a third-rate servant of the Church, in my humble opinion.=依属下愚见，不过是一桩审理三流教会仆役的寻常案件，未免有些兴师动众了。
+<noparse></noparse>A bit too much for a routine trial of a third-rate servant of the Church, in my humble opinion.=<noparse></noparse>依属下愚见，不过是一桩审理三流教会仆役的寻常案件，未免有些兴师动众了。
 Emissary: Hm...=Emissary: 唔……
 <noparse></noparse>Emissary: Hm...=<noparse></noparse>Emissary: 唔……
 Hm...=唔……
@@ -2738,6 +2738,8 @@ I am interested in you.=我对你很感兴趣。
 <noparse></noparse>I am interested in you.=<noparse></noparse>我对你很感兴趣。
 I shall be your opponent.=我将成为你的对手。
 <noparse></noparse>I shall be your opponent.=<noparse></noparse>我将成为你的对手。
+I shall be you opponent.=我将成为你的对手。
+<noparse></noparse>I shall be you opponent.=<noparse></noparse>我将成为你的对手。
 I accept the challenge.=我接受挑战。
 <noparse></noparse>I accept the challenge.=<noparse></noparse>我接受挑战。
 I am disappointed.=我很失望。
@@ -2750,6 +2752,8 @@ I'm having the best schadenfreude.=我正幸灾乐祸得起劲呢。
 <noparse></noparse>I'm having the best schadenfreude.=<noparse></noparse>我正幸灾乐祸得起劲呢。
 This is so embarrassing!=真是令人难堪！
 <noparse></noparse>This is so embarrassing!=<noparse></noparse>真是令人难堪！
+This is so embarassing!=真是令人难堪！
+<noparse></noparse>This is so embarassing!=<noparse></noparse>真是令人难堪！
 I hate you! Please die! Waaah!=我恨死你了！去死吧！哇啊啊！
 <noparse></noparse>I hate you! Please die! Waaah!=<noparse></noparse>我恨死你了！去死吧！哇啊啊！
 This is preposterous!=简直荒天下之大谬！
