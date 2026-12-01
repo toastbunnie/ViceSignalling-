@@ -31,6 +31,16 @@ Steam 版从 Steam 启动，itch.io 版双击 `Vice Signalling.exe`。在 **Sett
 - 若已安装其他 BepInEx、翻译器或汉化补丁，请先确认兼容性。
 - 相关组件和字体许可证随包提供，见 `licenses` 目录。
 
+## 仓库文件说明
+
+- `translations/`：三张译文 CSV，是译文的唯一来源，修改译文只改这里。
+- `payload/`：补丁本体（BepInEx、插件、字体），打包时原样收进成品。
+- `install.ps1` / `uninstall.ps1`：Windows 安装与卸载脚本，`Install.cmd` / `Uninstall.cmd` 是它们的双击入口。
+- `steam_deck.py`：Steam Deck / Linux 的安装与卸载逻辑，`Install-SteamDeck.sh` / `Uninstall-SteamDeck.sh` 是它的命令行入口。
+- `build.py` / `Build.cmd`：打包脚本，把译文和本体打成发布用的 ZIP。
+- `game-versions.json`：受支持的游戏程序集校验值。
+- `licenses/`：第三方组件与字体的许可证。
+
 ## 修改译文与打包
 
 在源码仓库的 `translations` 目录维护三张 CSV 的「中文译文」列。请保留列名、编号、原文、变量、富文本标签和原有换行。保存后双击 `Build.cmd`，或在终端运行 `python3 build.py`。构建需要 Python 3.8 或更新版，仅使用标准库。
